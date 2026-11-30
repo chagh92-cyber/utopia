@@ -1241,6 +1241,122 @@
       "pending_channels": [],
       "voice": true,
       "note": "음성판 재검수 대기. 통과 전까지 인스타·X 예약은 이전 무음판(검수 통과본) 그대로."
+    },
+    {
+      "title": "무료 체험 끝나고 자동결제, 이제 30일 전 동의가 필요해요",
+      "source": "대한민국 정책브리핑(공정위)",
+      "share_reason": "구독 서비스를 쓰는 거의 모든 사람에게 해당돼서 \"이거 알아?\" 하고 보내기 좋다.",
+      "score": {
+        "share": 4,
+        "audience": 4,
+        "effort": 5,
+        "trend": 4,
+        "total": 17
+      },
+      "channels": [
+        "instagram",
+        "x"
+      ],
+      "format": "reel",
+      "pillar": "함정 경고",
+      "referral": false,
+      "id": "20261130-01",
+      "status": "drafted",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "brief": "content/20261130-01/brief.md",
+      "remake_of": "20261124-01",
+      "planned_at": "2026-12-07T18:00:00+09:00",
+      "voice": true,
+      "pending_channels": [],
+      "posts": []
+    },
+    {
+      "title": "직구, 200달러 넘으면 전부 세금",
+      "source": "관세청 기준 정리 자료",
+      "share_reason": "블랙프라이데이(11/27) 직전, 직구하는 친구에게 보내기 좋은 시의성 정보.",
+      "score": {
+        "share": 4,
+        "audience": 4,
+        "effort": 5,
+        "trend": 4,
+        "total": 17
+      },
+      "channels": [
+        "instagram",
+        "x"
+      ],
+      "format": "reel",
+      "pillar": "함정 경고",
+      "referral": false,
+      "id": "20261130-02",
+      "status": "drafted",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "brief": "content/20261130-02/brief.md",
+      "remake_of": "20261124-03",
+      "planned_at": "2026-12-08T18:00:00+09:00",
+      "voice": true,
+      "pending_channels": [],
+      "posts": []
+    },
+    {
+      "title": "챗GPT 유료, 한국에서 얼마일까",
+      "source": "AI 구독 가격 정리",
+      "share_reason": "AI 구독을 고민하는 사람이 많아 댓글·공유가 기대되는 주제.",
+      "score": {
+        "share": 4,
+        "audience": 4,
+        "effort": 5,
+        "trend": 4,
+        "total": 17
+      },
+      "channels": [
+        "instagram",
+        "x"
+      ],
+      "format": "reel",
+      "pillar": "요금·구독 비교",
+      "referral": false,
+      "id": "20261130-03",
+      "status": "drafted",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "brief": "content/20261130-03/brief.md",
+      "remake_of": "20261124-06",
+      "planned_at": "2026-12-09T18:00:00+09:00",
+      "voice": true,
+      "pending_channels": [],
+      "posts": []
+    },
+    {
+      "title": "결제 화면에서 돈 더 내게 만드는 6가지 수법",
+      "source": "뉴시스, 법률신문",
+      "share_reason": "누구나 겪어 본 일이라 공감 댓글과 공유가 기대된다.",
+      "score": {
+        "share": 4,
+        "audience": 4,
+        "effort": 5,
+        "trend": 4,
+        "total": 17
+      },
+      "channels": [
+        "instagram",
+        "x"
+      ],
+      "format": "reel",
+      "pillar": "함정 경고",
+      "referral": false,
+      "id": "20261130-04",
+      "status": "drafted",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "brief": "content/20261130-04/brief.md",
+      "remake_of": "20261124-07",
+      "planned_at": "2026-12-10T18:00:00+09:00",
+      "voice": true,
+      "pending_channels": [],
+      "posts": []
     }
   ]
 }
