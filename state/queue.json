@@ -1261,19 +1261,45 @@
       "pillar": "함정 경고",
       "referral": false,
       "id": "20261130-01",
-      "status": "approved",
+      "status": "scheduled",
       "review": {
         "result": "passed",
         "notes": "음성판 검수 통과(원본 20261124-01). 화면 글자 원본과 같음, say 5줄 모두 화면·브리프와 같은 방향, 출처 줄 낭독 없음, 1372는 상담 안내만. 캡션 'AI 음성' 줄, X '(영상 해설: AI 음성)' 있음, X 가중 269. 조건: IG isAiGenerated:true·X made_with_ai:true를 예약 결과에서 확인(못 받으면 approved에서 멈춤), say·화면 변경 시 재검수, 소개글 표시 유지·프로필 링크 유도 금지. 상세: content/20261130-01/review.md"
       },
       "created": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "brief": "content/20261130-01/brief.md",
       "remake_of": "20261124-01",
       "planned_at": "2026-12-07T18:00:00+09:00",
       "voice": true,
       "pending_channels": [],
-      "posts": [],
+      "posts": [
+        {
+          "channel": "instagram",
+          "type": "REEL",
+          "scheduled_at": "2026-12-07T18:00:00+09:00",
+          "post_id": "447428968",
+          "metricool_uuid": "3321035028907114716",
+          "auto_publish": true,
+          "ai_label": true,
+          "voice": "ko-KR-Chirp3-HD-Aoede",
+          "media_commit": "ce34161c45448383ac7ce468f2b1855369192cfc",
+          "url": null,
+          "planner_url": "https://app.metricool.com/planner/calendar?blogId=8202229&openWithPostUuid=3321035028907114716"
+        },
+        {
+          "channel": "x",
+          "via": "buffer",
+          "type": "video",
+          "scheduled_at": "2026-12-07T21:00:00+09:00",
+          "post_id": null,
+          "buffer_post_id": "6b0eabb41aaeadf702c97731",
+          "ai_label": true,
+          "voice": "ko-KR-Chirp3-HD-Aoede",
+          "media_commit": "ce34161c45448383ac7ce468f2b1855369192cfc",
+          "url": null
+        }
+      ],
       "approval": {
         "by": "auto",
         "date": "2026-11-30",
@@ -1299,19 +1325,45 @@
       "pillar": "함정 경고",
       "referral": false,
       "id": "20261130-02",
-      "status": "approved",
+      "status": "scheduled",
       "review": {
         "result": "passed",
         "notes": "음성판 검수 통과(원본 20261124-03). 블프 틀 제거 확인(장면1·cover '직구,', 캡션 '연말 직구', #연말직구), 통관 기준은 날짜와 무관해 12/8에도 유효. say 5줄 화면·브리프와 같음, 출처 줄 낭독 없음. AI 음성 문구 있음, X 가중 235. 조건: IG isAiGenerated:true·X made_with_ai:true 예약 결과 확인, say·화면 변경 시 재검수, 소개글 표시 유지·프로필 링크 유도 금지. 권고: 브리프 제목·요약·공유 이유와 큐 title·share_reason에 남은 블프/200달러 전부 문구 정리, X 출처 한 줄. 상세: content/20261130-02/review.md"
       },
       "created": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "brief": "content/20261130-02/brief.md",
       "remake_of": "20261124-03",
       "planned_at": "2026-12-08T18:00:00+09:00",
       "voice": true,
       "pending_channels": [],
-      "posts": [],
+      "posts": [
+        {
+          "channel": "instagram",
+          "type": "REEL",
+          "scheduled_at": "2026-12-08T18:00:00+09:00",
+          "post_id": "447429057",
+          "metricool_uuid": "-9118704470532011285",
+          "auto_publish": true,
+          "ai_label": true,
+          "voice": "ko-KR-Chirp3-HD-Aoede",
+          "media_commit": "ce34161c45448383ac7ce468f2b1855369192cfc",
+          "url": null,
+          "planner_url": "https://app.metricool.com/planner/calendar?blogId=8202229&openWithPostUuid=-9118704470532011285"
+        },
+        {
+          "channel": "x",
+          "via": "buffer",
+          "type": "video",
+          "scheduled_at": "2026-12-08T21:00:00+09:00",
+          "post_id": null,
+          "buffer_post_id": "6b0eabf4db751e14bf51748b",
+          "ai_label": true,
+          "voice": "ko-KR-Chirp3-HD-Aoede",
+          "media_commit": "ce34161c45448383ac7ce468f2b1855369192cfc",
+          "url": null
+        }
+      ],
       "approval": {
         "by": "auto",
         "date": "2026-11-30",
@@ -1370,19 +1422,45 @@
       "pillar": "함정 경고",
       "referral": false,
       "id": "20261130-04",
-      "status": "approved",
+      "status": "scheduled",
       "review": {
         "result": "passed",
         "notes": "음성판 검수 통과(원본 20261124-07). 화면 글자 원본과 같음, say 5줄 6개 유형·2025년 2월 규제와 같음('금지' 아닌 '규제' 유지), 출처 줄 낭독 없음. AI 음성 문구 있음, X 가중 198. 조건: IG isAiGenerated:true·X made_with_ai:true 예약 결과 확인, say·화면 변경 시 재검수, 소개글 표시 유지·프로필 링크 유도 금지. 권고: X 출처 한 줄. 상세: content/20261130-04/review.md"
       },
       "created": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "brief": "content/20261130-04/brief.md",
       "remake_of": "20261124-07",
       "planned_at": "2026-12-10T18:00:00+09:00",
       "voice": true,
       "pending_channels": [],
-      "posts": [],
+      "posts": [
+        {
+          "channel": "instagram",
+          "type": "REEL",
+          "scheduled_at": "2026-12-10T18:00:00+09:00",
+          "post_id": "447429141",
+          "metricool_uuid": "480923341287344739",
+          "auto_publish": true,
+          "ai_label": true,
+          "voice": "ko-KR-Chirp3-HD-Aoede",
+          "media_commit": "ce34161c45448383ac7ce468f2b1855369192cfc",
+          "url": null,
+          "planner_url": "https://app.metricool.com/planner/calendar?blogId=8202229&openWithPostUuid=480923341287344739"
+        },
+        {
+          "channel": "x",
+          "via": "buffer",
+          "type": "video",
+          "scheduled_at": "2026-12-10T21:00:00+09:00",
+          "post_id": null,
+          "buffer_post_id": "6b0eabfb1aaeadf702c9998b",
+          "ai_label": true,
+          "voice": "ko-KR-Chirp3-HD-Aoede",
+          "media_commit": "ce34161c45448383ac7ce468f2b1855369192cfc",
+          "url": null
+        }
+      ],
       "approval": {
         "by": "auto",
         "date": "2026-11-30",
