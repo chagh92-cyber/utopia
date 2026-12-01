@@ -1,0 +1,51 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "scenes": [
+    {
+      "title": "UFC 10승까지\n딱 1승",
+      "seconds": 2.4,
+      "icon": "🇰🇷",
+      "say": "박준용, UFC 10승까지 딱 1승 남았어요."
+    },
+    {
+      "kicker": "박준용 · 미들급",
+      "title": "UFC 9승 4패",
+      "body": "통산 19승 7패",
+      "seconds": 2.8,
+      "icon": "🥋",
+      "say": "박준용은 UFC에서 9승 4패, 통산 19승 7패예요."
+    },
+    {
+      "kicker": "상대 · 마르쿠 툴리우",
+      "title": "14승 중 10번 KO",
+      "body": "통산 14승 3패 · UFC 2승 2패",
+      "seconds": 3,
+      "icon": "💣",
+      "say": "상대 툴리우는 14승 중 10번을 KO로 끝낸 브라질 타격가예요."
+    },
+    {
+      "kicker": "한국인 UFC 최다승",
+      "title": "김동현 13승",
+      "body": "이기면 3승 차",
+      "seconds": 2.6,
+      "icon": "📈",
+      "say": "한국인 UFC 최다승은 김동현의 13승. 이기면 3승 차로 좁혀요."
+    },
+    {
+      "kicker": "12월 6일(한국시간) · UFC 리야드",
+      "title": "응원 한마디\n남겨 주세요",
+      "body": "출처: 마이데일리·스포츠월드(2026.11)",
+      "seconds": 2.8,
+      "icon": "📣",
+      "say": "12월 6일 한국시간, UFC 리야드. 응원 한마디 남겨 주세요."
+    }
+  ],
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Fenrir",
+  "speakingRate": 1.12
+}

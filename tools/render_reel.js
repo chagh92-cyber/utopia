@@ -14,8 +14,11 @@
 //   "notice": "표시 문구(선택)",
 //   "theme": "dark" | "light",
 //   "accent": "#5b8cff",
+//   "bg": "#0d1117", "accent2": "#c0392b",  // 선택: 배경색, 보조 색(움직이는 원)
 //   "voice": true,                       // 선택, 기본 true. 해설 음성 사용
 //   "voiceName": "ko-KR-Chirp3-HD-Aoede", // 선택(기본: 사용자가 고른 목소리)
+//   "speakingRate": 1.12,                // 선택, 말 빠르기
+//   "style": "hype",                     // 선택: 충격 연출(제목 쾅, 화면 흔들림, 번쩍임, 속도선)
 //   "scenes": [
 //     {
 //       "icon": "📺",                     // 선택. 이모지 그림(튀어나오며 등장, 둥실 움직임)
@@ -55,7 +58,8 @@ function fontFaces() {
 
 function sceneHtml(spec, scene, index, total, duration) {
   const dark = spec.theme !== 'light';
-  const bg = dark ? '#121216' : '#f7f5f0';
+  const isHex = (v) => /^#[0-9a-fA-F]{3,8}$/.test(v || '');
+  const bg = isHex(spec.bg) ? spec.bg : (dark ? '#121216' : '#f7f5f0');
   const fg = dark ? '#f4f4f6' : '#16161a';
   const sub = dark ? '#c2c2cf' : '#45454f';
   const accent = /^#[0-9a-fA-F]{3,8}$/.test(spec.accent || '') ? spec.accent : '#5b8cff';
@@ -70,7 +74,7 @@ html,body{width:${W}px;height:${H}px;overflow:hidden}
 body{background:${bg};color:${fg};font-family:"Pretendard","Noto Color Emoji",sans-serif;word-break:keep-all;overflow-wrap:anywhere;position:relative}
 .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:${dark ? 0.35 : 0.25}}
 .b1{width:760px;height:760px;background:${accent};left:-220px;top:220px;animation:drift1 6s ease-in-out infinite alternate}
-.b2{width:620px;height:620px;background:${dark ? '#8a5cff' : '#ffb35c'};right:-200px;top:900px;animation:drift2 7s ease-in-out infinite alternate}
+.b2{width:620px;height:620px;background:${isHex(spec.accent2) ? spec.accent2 : (dark ? '#8a5cff' : '#ffb35c')};right:-200px;top:900px;animation:drift2 7s ease-in-out infinite alternate}
 @keyframes drift1{to{transform:translate(160px,120px) scale(1.1)}}
 @keyframes drift2{to{transform:translate(-140px,-160px) scale(0.92)}}
 .wrap{position:absolute;inset:0;padding:0 96px 0 84px;display:flex;flex-direction:column;
@@ -95,9 +99,22 @@ body{background:${bg};color:${fg};font-family:"Pretendard","Noto Color Emoji",sa
 @keyframes up{from{opacity:0;transform:translateY(46px)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 #count{color:${accent}}
+${spec.style === 'hype' ? `
+.speed{position:absolute;inset:-40%;background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.045) 46px 50px);animation:rush .9s linear infinite}
+@keyframes rush{to{transform:translate(-200px,90px)}}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(0,0,0,.75) 100%);pointer-events:none}
+.flash{position:absolute;inset:0;background:${isHex(spec.accent2) ? spec.accent2 : accent};mix-blend-mode:screen;animation:flash .28s ease-out both;pointer-events:none}
+@keyframes flash{from{opacity:.7}to{opacity:0}}
+.main{animation:shake .32s linear .05s both}
+@keyframes shake{0%{transform:translate(0,0)}20%{transform:translate(-14px,8px)}40%{transform:translate(12px,-10px)}60%{transform:translate(-8px,6px)}80%{transform:translate(6px,-4px)}100%{transform:none}}
+.title{font-weight:900;text-shadow:4px 0 0 ${isHex(spec.accent2) ? spec.accent2 : '#c0392b'},-3px 0 0 rgba(0,200,255,.55);animation:slam .26s cubic-bezier(.2,1.4,.4,1) ${hook ? '0s' : '.08s'} both, zoom ${duration}s linear .3s both}
+@keyframes slam{from{opacity:0;transform:scale(1.9);filter:blur(10px)}to{opacity:1;transform:scale(1);filter:none}}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.06)}}
+.kicker{text-transform:uppercase;letter-spacing:.02em}
+` : ''}
 .foot{position:absolute;left:84px;bottom:${Math.round(H * 0.25) - 90}px;font-size:34px;font-weight:700;color:${sub}}
 </style></head><body>
-<div class="blob b1"></div><div class="blob b2"></div>
+<div class="blob b1"></div><div class="blob b2"></div>${spec.style === 'hype' ? '<div class="speed"></div><div class="vig"></div><div class="flash"></div>' : ''}
 <div class="wrap">
 ${spec.notice ? `<div class="notice">${esc(spec.notice)}</div>` : ''}
 <div class="prog">${Array.from({ length: total }, (_, i) => `<i class="${i < index ? 'done' : i === index ? 'now' : ''}"></i>`).join('')}</div>
@@ -155,7 +172,7 @@ async function main() {
     try {
       for (let i = 0; i < spec.scenes.length; i++) {
         const mp3 = path.join(outDir, `voice-${i}.mp3`);
-        synthesize(sayText(spec.scenes[i]), mp3, { voiceName: spec.voiceName });
+        synthesize(sayText(spec.scenes[i]), mp3, { voiceName: spec.voiceName, speakingRate: spec.speakingRate });
         audio.push({ file: mp3, seconds: probeSeconds(mp3) });
       }
       voiced = true;

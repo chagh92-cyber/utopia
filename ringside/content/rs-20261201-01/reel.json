@@ -1,0 +1,51 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "scenes": [
+    {
+      "title": "두 번 챔피언이었던 남자,\n지금 4연패 중",
+      "seconds": 2.4,
+      "icon": "🥊",
+      "say": "UFC 챔피언을 두 번이나 했던 아데산야가, 지금 4연패 중이에요."
+    },
+    {
+      "kicker": "상대 · 샤라 마고메도프",
+      "title": "17승 1패",
+      "body": "17승 중 12번이 KO",
+      "seconds": 3,
+      "icon": "💥",
+      "say": "상대는 17승 1패의 마고메도프. 그중 12번을 KO로 끝냈어요."
+    },
+    {
+      "kicker": "이스라엘 아데산야",
+      "title": "24승 중 16번 KO",
+      "body": "미들급 랭킹 9위",
+      "seconds": 3,
+      "icon": "🔥",
+      "say": "아데산야도 24승 중 16번이 KO예요. 둘이 합치면 KO만 28번."
+    },
+    {
+      "kicker": "이번에 지면",
+      "title": "5연패",
+      "body": "전 챔피언, 벼랑 끝 경기",
+      "seconds": 2.6,
+      "icon": "⚠️",
+      "say": "이번에 지면 5연패. 전 챔피언에게 벼랑 끝 경기예요."
+    },
+    {
+      "kicker": "12월 6일(한국시간) · 리야드",
+      "title": "UFC 메인이벤트\n누가 이길까요?",
+      "body": "댓글로 예측 남겨 주세요\n\n출처: UFC.com, 스포츠월드(2026.11)",
+      "seconds": 3,
+      "icon": "🏆",
+      "say": "12월 6일 한국시간, 리야드 메인이벤트. 누가 이길지 댓글로 남겨 주세요."
+    }
+  ],
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Fenrir",
+  "speakingRate": 1.12
+}
