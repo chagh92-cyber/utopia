@@ -1289,15 +1289,17 @@
         },
         {
           "channel": "x",
-          "via": "buffer",
+          "via": "typefully",
           "type": "video",
           "scheduled_at": "2026-12-07T21:00:00+09:00",
           "post_id": null,
-          "buffer_post_id": "6b0eabb41aaeadf702c97731",
           "ai_label": true,
           "voice": "ko-KR-Chirp3-HD-Aoede",
           "media_commit": "ce34161c45448383ac7ce468f2b1855369192cfc",
-          "url": null
+          "url": null,
+          "typefully_draft_id": 12327064,
+          "planner_url": "https://typefully.com/?d=12327064&a=371858",
+          "note": "12/1 Buffer 채널 교체로 Buffer 예약이 사라져 Typefully로 다시 예약"
         }
       ],
       "approval": {
@@ -1353,15 +1355,17 @@
         },
         {
           "channel": "x",
-          "via": "buffer",
+          "via": "typefully",
           "type": "video",
           "scheduled_at": "2026-12-08T21:00:00+09:00",
           "post_id": null,
-          "buffer_post_id": "6b0eabf4db751e14bf51748b",
           "ai_label": true,
           "voice": "ko-KR-Chirp3-HD-Aoede",
           "media_commit": "ce34161c45448383ac7ce468f2b1855369192cfc",
-          "url": null
+          "url": null,
+          "typefully_draft_id": 12327066,
+          "planner_url": "https://typefully.com/?d=12327066&a=371858",
+          "note": "12/1 Buffer 채널 교체로 Buffer 예약이 사라져 Typefully로 다시 예약"
         }
       ],
       "approval": {
@@ -1450,15 +1454,17 @@
         },
         {
           "channel": "x",
-          "via": "buffer",
+          "via": "typefully",
           "type": "video",
           "scheduled_at": "2026-12-10T21:00:00+09:00",
           "post_id": null,
-          "buffer_post_id": "6b0eabfb1aaeadf702c9998b",
           "ai_label": true,
           "voice": "ko-KR-Chirp3-HD-Aoede",
           "media_commit": "ce34161c45448383ac7ce468f2b1855369192cfc",
-          "url": null
+          "url": null,
+          "typefully_draft_id": 12327068,
+          "planner_url": "https://typefully.com/?d=12327068&a=371858",
+          "note": "12/1 Buffer 채널 교체로 Buffer 예약이 사라져 Typefully로 다시 예약"
         }
       ],
       "approval": {
