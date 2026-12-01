@@ -10,3 +10,4 @@
 - UFC.com Fight By Fight Preview: UFC Saudi Arabia
 - 스포츠월드·로이슈(2026.11.17) 코메인 개리(웰터급 1위) vs 아모소우(12위)
 - 아모소우 벨라토르 웰터급 챔피언 경력: Bellator 기록(위키백과 Yaroslav Amosov)
+- 시작 시간: UFC.com 이벤트 페이지(ufc-fight-night-december-05-2026) 프릴림 10:00 ET, 메인카드 13:00 ET = 한국시간 12/5(토) 밤 12시(12/6 0시), 12/6(일) 새벽 3시. ESPN Deportes·Sportsnaut 동일

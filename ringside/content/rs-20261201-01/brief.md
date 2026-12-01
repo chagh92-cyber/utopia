@@ -11,3 +11,4 @@
 - 스포츠월드(2026.11.17) "KO승만 합쳐 28번 아데산야-마고메도프"
 - Bloody Elbow(2026.11.30) UFC Saudi Arabia preview: 아데산야 4연패
 - 두 차례 UFC 미들급 챔피언: 스포츠월드·로이슈(2026.11.17) "아데산야는 두 차례 UFC 미들급 챔피언에 오른 타격가"
+- 시작 시간: UFC.com 이벤트 페이지(ufc-fight-night-december-05-2026) 프릴림 10:00 ET, 메인카드 13:00 ET = 한국시간 12/5(토) 밤 12시(12/6 0시), 12/6(일) 새벽 3시. ESPN Deportes·Sportsnaut 동일
