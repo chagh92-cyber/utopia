@@ -1,8 +1,38 @@
 {
-  "rs-20261201-01": {"status": "published", "published_at": "2026-12-01T21:37+09:00", "ai_label": true, "voice": "ko-KR-Chirp3-HD-Algenib", "media_commit": "bf5004e68c3c66e01ef39834ab6c5e3325268ab8",
-    "buffer": {"instagram": "6b0ebf77c5b42f2b218ea5f6", "x": "6b0ebf81c5b42f2b218eae03", "youtube": "6b0ebf88c5b42f2b218eafe3"}},
-  "rs-20261201-02": {"status": "scheduled", "scheduled_at": "2026-12-02T19:30+09:00", "ai_label": true, "voice": "ko-KR-Chirp3-HD-Algenib", "media_commit": "bf5004e68c3c66e01ef39834ab6c5e3325268ab8",
-    "buffer": {"instagram": "6b0ebf9460a475d574d2059c", "x": "6b0ebf97c5b42f2b218eb359", "youtube": "6b0ebf9cae63d4b0f7cf50dd"}},
-  "rs-20261201-03": {"status": "scheduled", "scheduled_at": "2026-12-03T19:30+09:00", "ai_label": true, "voice": "ko-KR-Chirp3-HD-Algenib", "media_commit": "bf5004e68c3c66e01ef39834ab6c5e3325268ab8",
-    "buffer": {"instagram": "6b0ebfa02379d3e619cd5f63", "x": "6b0ebfa3ae63d4b0f7cf6087", "youtube": "6b0ebfa894f1326fb5a33885"}}
+  "rs-20261201-01": {
+    "status": "published",
+    "published_at": "2026-12-01T21:37+09:00",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "media_commit": "bf5004e68c3c66e01ef39834ab6c5e3325268ab8",
+    "buffer": {
+      "instagram": "6b0ebf77c5b42f2b218ea5f6",
+      "x": "6b0ebf81c5b42f2b218eae03",
+      "youtube": "6b0ebf88c5b42f2b218eafe3"
+    }
+  },
+  "rs-20261201-02": {
+    "status": "published",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "media_commit": "bf5004e68c3c66e01ef39834ab6c5e3325268ab8",
+    "buffer": {
+      "instagram": "6b0ebf9460a475d574d2059c",
+      "x": "6b0ebf97c5b42f2b218eb359",
+      "youtube": "6b0ebf9cae63d4b0f7cf50dd"
+    },
+    "published_at": "2026-12-01T21:39+09:00"
+  },
+  "rs-20261201-03": {
+    "status": "scheduled",
+    "scheduled_at": "2026-12-02T19:30+09:00",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "media_commit": "bf5004e68c3c66e01ef39834ab6c5e3325268ab8",
+    "buffer": {
+      "instagram": "6b0ebfa02379d3e619cd5f63",
+      "x": "6b0ebfa3ae63d4b0f7cf6087",
+      "youtube": "6b0ebfa894f1326fb5a33885"
+    }
+  }
 }
