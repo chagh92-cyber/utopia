@@ -15,10 +15,9 @@
     {
       "kicker": "이안 마샤두 개리",
       "title": "웰터급 랭킹 1위",
-      "body": "타이틀전 바로 앞 순위",
       "seconds": 2.8,
       "icon": "🥇",
-      "say": "이안 마샤두 개리는 웰터급 랭킹 1위. 타이틀전 바로 앞에 있는 선수예요."
+      "say": "이안 마샤두 개리는 웰터급 랭킹 1위예요."
     },
     {
       "kicker": "야로슬라우 아모소우",
@@ -38,13 +37,13 @@
     {
       "kicker": "12월 6일(한국시간) · 코메인이벤트",
       "title": "업셋 나올까요?",
-      "body": "댓글로 예측 남겨 주세요\n\n출처: UFC.com, 언론 보도(2026.11)",
+      "body": "댓글로 예측 남겨 주세요\n\n출처: UFC.com, 스포츠월드·로이슈(2026.11)",
       "seconds": 3,
       "icon": "🎯",
       "say": "12월 6일 한국시간 코메인이벤트. 업셋이 나올지 댓글로 남겨 주세요."
     }
   ],
   "style": "hype",
-  "voiceName": "ko-KR-Chirp3-HD-Fenrir",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
   "speakingRate": 1.12
 }

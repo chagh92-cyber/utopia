@@ -23,7 +23,7 @@
     {
       "kicker": "이스라엘 아데산야",
       "title": "24승 중 16번 KO",
-      "body": "미들급 랭킹 9위",
+      "body": "미들급 랭킹 9위\n둘이 합쳐 KO 28번",
       "seconds": 3,
       "icon": "🔥",
       "say": "아데산야도 24승 중 16번이 KO예요. 둘이 합치면 KO만 28번."
@@ -39,13 +39,13 @@
     {
       "kicker": "12월 6일(한국시간) · 리야드",
       "title": "UFC 메인이벤트\n누가 이길까요?",
-      "body": "댓글로 예측 남겨 주세요\n\n출처: UFC.com, 스포츠월드(2026.11)",
+      "body": "댓글로 예측 남겨 주세요\n\n출처: UFC.com, 스포츠월드(2026.11), Bloody Elbow",
       "seconds": 3,
       "icon": "🏆",
       "say": "12월 6일 한국시간, 리야드 메인이벤트. 누가 이길지 댓글로 남겨 주세요."
     }
   ],
   "style": "hype",
-  "voiceName": "ko-KR-Chirp3-HD-Fenrir",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
   "speakingRate": 1.12
 }

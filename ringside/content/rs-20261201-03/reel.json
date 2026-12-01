@@ -26,7 +26,7 @@
       "body": "통산 14승 3패 · UFC 2승 2패",
       "seconds": 3,
       "icon": "💣",
-      "say": "상대 툴리우는 14승 중 10번을 KO로 끝낸 브라질 타격가예요."
+      "say": "상대 툴리우는 14승 중 10번을 KO로 끝냈어요."
     },
     {
       "kicker": "한국인 UFC 최다승",
@@ -46,6 +46,6 @@
     }
   ],
   "style": "hype",
-  "voiceName": "ko-KR-Chirp3-HD-Fenrir",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
   "speakingRate": 1.12
 }
