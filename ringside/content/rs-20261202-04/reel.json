@@ -1,0 +1,50 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.12,
+  "scenes": [
+    {
+      "title": "정찬성이 만든 무대,\nUFC 랭커가 온다",
+      "seconds": 2.4,
+      "icon": "🧟",
+      "say": "정찬성이 만든 무대에, UFC 랭커가 와요."
+    },
+    {
+      "kicker": "ZFN 05",
+      "title": "12월 19일(토)\n인천 인스파이어 아레나",
+      "seconds": 2.8,
+      "icon": "🏟️",
+      "say": "ZFN 공오, 12월 19일 토요일, 인천 인스파이어 아레나."
+    },
+    {
+      "kicker": "메인이벤트",
+      "title": "UFC 13위 출전",
+      "body": "보도 기준",
+      "seconds": 2.4,
+      "icon": "🔥",
+      "say": "메인이벤트에는 UFC 랭킹 13위 선수가 나온다는 보도가 나왔어요."
+    },
+    {
+      "kicker": "일정",
+      "title": "언더카드 오후 3시~\n메인카드 오후 6시",
+      "body": "총 11경기",
+      "seconds": 2.8,
+      "icon": "⏰",
+      "say": "언더카드 다섯 경기는 오후 세 시부터, 메인카드 여섯 경기는 오후 여섯 시부터."
+    },
+    {
+      "kicker": "중계",
+      "title": "UFC 파이트패스 · 치지직",
+      "body": "링사이드노트가 매일 대진 정리합니다\n\n출처: MK스포츠(2026.11)",
+      "seconds": 3,
+      "icon": "📺",
+      "say": "중계는 UFC 파이트패스와 치지직. 링사이드노트가 매일 대진을 정리할게요."
+    }
+  ]
+}

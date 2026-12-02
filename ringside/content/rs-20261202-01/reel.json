@@ -1,0 +1,48 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.12,
+  "scenes": [
+    {
+      "title": "이번 주말 UFC,\n6경기 전부 정리",
+      "seconds": 2.2,
+      "icon": "📋",
+      "say": "이번 주말 UFC 리야드, 메인카드 여섯 경기 전부 정리했어요."
+    },
+    {
+      "kicker": "메인 · 코메인",
+      "title": "아데산야 vs 마고메도프\n개리 vs 아모소우",
+      "seconds": 3,
+      "icon": "🔥",
+      "say": "메인은 아데산야 대 마고메도프, 코메인은 개리 대 아모소우."
+    },
+    {
+      "kicker": "메인카드",
+      "title": "라일리 vs 산투스\n초켈리 vs 둘라토프",
+      "seconds": 2.8,
+      "icon": "🥊",
+      "say": "이어서 라일리 대 가브리에우 산투스, 초켈리 대 둘라토프."
+    },
+    {
+      "kicker": "메인카드",
+      "title": "압둘라에프 vs 마이롱 산투스\n쿠텔라바 vs 투찰로프",
+      "seconds": 3,
+      "icon": "💥",
+      "say": "압둘라에프 대 마이롱 산투스, 쿠텔라바 대 투찰로프까지 여섯 경기예요."
+    },
+    {
+      "kicker": "한국시간",
+      "title": "언더카드 토요일 밤 12시\n메인카드 일요일 새벽 3시",
+      "body": "박준용은 언더카드 출전\n\n출처: UFC.com, Bloody Elbow, 스포츠월드",
+      "seconds": 3.4,
+      "icon": "⏰",
+      "say": "언더카드는 토요일 밤 열두 시, 박준용 선수도 여기 나와요. 메인카드는 일요일 새벽 세 시예요."
+    }
+  ]
+}

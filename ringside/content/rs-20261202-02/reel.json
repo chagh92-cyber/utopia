@@ -1,0 +1,50 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.12,
+  "scenes": [
+    {
+      "title": "한 달에 경기\n6번 무산",
+      "seconds": 2.2,
+      "icon": "🚑",
+      "say": "한국 UFC 선수들, 한 달 사이에 경기가 여섯 번이나 무산됐어요."
+    },
+    {
+      "kicker": "2026년 봄",
+      "title": "부상 병동이 된\n한국 UFC",
+      "body": "부상·계체 실패·상대 은퇴",
+      "seconds": 3,
+      "icon": "🩹",
+      "say": "부상, 계체 실패, 상대 은퇴까지. 올봄 한국 UFC는 부상 병동이라는 말까지 나왔어요."
+    },
+    {
+      "kicker": "지금 현역",
+      "title": "박준용 · 최두호 · 고석현\n유수영 · 박현성",
+      "seconds": 3,
+      "icon": "🇰🇷",
+      "say": "지금 현역은 박준용, 최두호, 고석현, 유수영, 박현성."
+    },
+    {
+      "kicker": "이번 주말",
+      "title": "박준용이 먼저 나간다",
+      "body": "UFC 10승까지 1승",
+      "seconds": 2.6,
+      "icon": "🔥",
+      "say": "이번 주말, 박준용이 먼저 나가요. UFC 10승까지 딱 1승."
+    },
+    {
+      "kicker": "12월 5일(토) 밤 12시 · 한국시간",
+      "title": "분위기 바꿀 수 있을까?",
+      "body": "댓글로 응원 남겨 주세요\n\n출처: 뉴스1·Daum(2026.03~04), 마이데일리",
+      "seconds": 3,
+      "icon": "📣",
+      "say": "토요일 밤 열두 시, 한국 UFC 분위기를 바꿀 수 있을지. 댓글로 응원 남겨 주세요."
+    }
+  ]
+}

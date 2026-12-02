@@ -1,0 +1,51 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.12,
+  "scenes": [
+    {
+      "title": "UFC까지\n딱 한 경기",
+      "seconds": 2.2,
+      "icon": "🚪",
+      "say": "UFC 진출까지 딱 한 경기 남은 한국 여자 선수가 있어요."
+    },
+    {
+      "kicker": "박보현 · 26세",
+      "title": "로드 투 UFC\n결승 진출",
+      "body": "여성 스트로급",
+      "seconds": 2.8,
+      "icon": "🥋",
+      "say": "스물여섯 살 박보현. 로드 투 UFC 여성 스트로급 결승에 올랐어요."
+    },
+    {
+      "kicker": "준결승",
+      "title": "아브두에바를 꺾고",
+      "body": "3라운드까지 압박",
+      "seconds": 2.6,
+      "icon": "💪",
+      "say": "준결승에서 파리다 아브두에바를 꺾고 올라왔어요."
+    },
+    {
+      "kicker": "결승 상대",
+      "title": "중국의 멍보",
+      "body": "30세 베테랑",
+      "seconds": 2.6,
+      "icon": "🇨🇳",
+      "say": "결승 상대는 중국의 서른 살 베테랑, 멍보."
+    },
+    {
+      "kicker": "이기면",
+      "title": "한국 여자\n4번째 UFC 파이터",
+      "body": "댓글로 응원 남겨 주세요\n\n출처: Star News Korea, UFC.com(2026)",
+      "seconds": 3,
+      "icon": "🏆",
+      "say": "이기면 한국 여자 선수로는 네 번째 UFC 파이터가 돼요. 댓글로 응원 남겨 주세요."
+    }
+  ]
+}
