@@ -1,0 +1,51 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.12,
+  "scenes": [
+    {
+      "title": "S석 20만 vs A석 18만\n뭐가 달라?",
+      "seconds": 2.4,
+      "icon": "🤔",
+      "say": "ZFN 공오 S석 이십만 원, A석 십팔만 원. 뭐가 다를까요?"
+    },
+    {
+      "kicker": "같은 점",
+      "title": "둘 다 1층 수납식\n단차 있음",
+      "body": "공식 안내 기준",
+      "seconds": 2.6,
+      "icon": "🟰",
+      "say": "둘 다 1층 수납식 좌석이고, 단차가 있어요."
+    },
+    {
+      "kicker": "차이 1",
+      "title": "S석만 스티커팩",
+      "body": "A석은 특전 안내 없음",
+      "seconds": 2.6,
+      "icon": "🎁",
+      "say": "첫째, S석에만 스티커팩 특전이 있어요."
+    },
+    {
+      "kicker": "차이 2",
+      "title": "S석은 티켓링크 전용",
+      "body": "NOL 화면엔 S석이 안 보여요",
+      "seconds": 2.8,
+      "icon": "👀",
+      "say": "둘째, S석은 티켓링크에서만 팔아서 NOL 화면엔 아예 안 보여요."
+    },
+    {
+      "kicker": "고르는 법",
+      "title": "특전 필요 없으면 A\n원하는 구역이 S면 S",
+      "body": "예매처 두 곳 다 확인\n\n출처: 공식 안내·티켓링크 공지(11.19)",
+      "seconds": 3.2,
+      "icon": "🎯",
+      "say": "특전이 필요 없으면 A석, 원하는 구역이 S석에 있으면 S석. 예매처 두 곳을 다 확인하세요."
+    }
+  ]
+}

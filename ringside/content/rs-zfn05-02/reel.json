@@ -1,0 +1,51 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.12,
+  "scenes": [
+    {
+      "title": "C석 놓쳤다면\n+4만 원",
+      "seconds": 2.2,
+      "icon": "😮‍💨",
+      "say": "ZFN 공오 C석 놓쳤다면, 사만 원만 더 보세요."
+    },
+    {
+      "kicker": "3층 C석 3.5만",
+      "title": "12/2 기준\n거의 매진",
+      "body": "NOL 전용 등급",
+      "seconds": 2.6,
+      "icon": "🔥",
+      "say": "삼만 오천 원 C석은 12월 2일 기준 거의 매진이에요."
+    },
+    {
+      "kicker": "바로 위 가격",
+      "title": "2층 B석 7.5만",
+      "body": "남은 좌석이 가장 많은 등급",
+      "seconds": 2.6,
+      "icon": "⬆️",
+      "say": "바로 위 가격은 2층 B석 칠만 오천 원. 남은 좌석이 가장 많아요."
+    },
+    {
+      "kicker": "R석 1장 값 28만이면",
+      "title": "B석 3장 22.5만",
+      "body": "셋이 가면 11경기를 현장에서",
+      "seconds": 3,
+      "icon": "👥",
+      "say": "R석 한 장 값이면 B석 세 장. 셋이 같이 열한 경기를 현장에서 볼 수 있어요."
+    },
+    {
+      "kicker": "B석 예매",
+      "title": "NOL · 티켓링크\n구역이 달라요",
+      "body": "둘 다 확인하세요\n언더카드 15:00 · 메인카드 18:00\n\n출처: 티켓링크·NOL 공지, 예매창 12/2",
+      "seconds": 3.2,
+      "icon": "🗺️",
+      "say": "B석은 NOL과 티켓링크가 구역을 나눠 팔아요. 둘 다 확인하세요."
+    }
+  ]
+}
