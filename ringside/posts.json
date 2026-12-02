@@ -109,7 +109,7 @@
       "youtube": "6b0f7fdec64318af525cf3cc"
     }
   },
-  "_limits": "Buffer: 유튜브 하루 3건(채널당 대기 10건). 하루 4칸(12:30/15:30/19:30/22:30) 중 유튜브는 3칸만.",
+  "_limits": "Buffer 유튜브 \"예약\"은 하루 3건까지지만, 즉시 게시(shareNow)는 이 한도에 걸리지 않음(12/2 확인: 예약 3건 + 즉시 2건 게시 성공). 인스타·X는 3시간 간격 권장.",
   "rs-zfn05-01": {
     "status": "published(ig,x)/scheduled(yt)",
     "ai_label": true,
@@ -181,38 +181,30 @@
     "published_at": "2026-12-02T14:08+09:00 (IG·X 즉시 게시)"
   },
   "rs-zfn05-05": {
-    "status": "scheduled",
+    "status": "published",
     "ai_label": true,
     "voice": "ko-KR-Chirp3-HD-Algenib",
     "media_commit": "f751db50962fd19d3ccc4ae3df88c93779955b91",
     "campaign": "ZFN 05 쇼츠 우선",
-    "scheduled_at": {
-      "youtube": "2026-12-03T19:30+09:00",
-      "instagram": "2026-12-03T22:30+09:00",
-      "x": "2026-12-03T22:30+09:00"
-    },
     "buffer": {
       "youtube": "6b10105fc8fd4a300f3cae70",
       "instagram": "6b10106360f4a9e9a548a52e",
       "x": "6b101066e982dcd4e481d711"
-    }
+    },
+    "published_at": "2026-12-02T22:06+09:00 (세 채널 즉시 게시)"
   },
   "rs-zfn05-07": {
-    "status": "scheduled",
+    "status": "published",
     "ai_label": true,
     "voice": "ko-KR-Chirp3-HD-Algenib",
     "media_commit": "f751db50962fd19d3ccc4ae3df88c93779955b91",
     "campaign": "ZFN 05 쇼츠 우선",
-    "scheduled_at": {
-      "youtube": "2026-12-04T19:30+09:00",
-      "instagram": "2026-12-04T12:30+09:00",
-      "x": "2026-12-04T12:30+09:00"
-    },
     "buffer": {
       "youtube": "6b10106c60f4a9e9a548a8c4",
       "instagram": "6b101070c8fd4a300f3cb41d",
       "x": "6b10107360f4a9e9a548aade"
-    }
+    },
+    "published_at": "2026-12-02T22:06+09:00 (세 채널 즉시 게시)"
   },
   "rs-zfn05-06": {
     "status": "held",
