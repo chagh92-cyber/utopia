@@ -113,21 +113,22 @@
   },
   "_limits": "Buffer: 유튜브 하루 3건(채널당 대기 10건). 하루 4칸(12:30/15:30/19:30/22:30) 중 유튜브는 3칸만.",
   "rs-zfn05-01": {
-    "status": "scheduled",
+    "status": "published(ig,x)/scheduled(yt)",
     "ai_label": true,
     "voice": "ko-KR-Chirp3-HD-Algenib",
     "media_commit": "b9ca4559bc68a65a4b643fbe8378c2e44b110f5e",
     "campaign": "ZFN 05 팬 바이럴(ringside/plans/zfn05-fan-viral-plan.pdf)",
     "scheduled_at": {
-      "instagram": "2026-12-02T22:30+09:00",
-      "x": "2026-12-02T22:30+09:00",
+      "instagram": "게시됨 12/2 14:08",
+      "x": "게시됨 12/2 14:08",
       "youtube": "2026-12-04T12:30+09:00"
     },
     "buffer": {
       "instagram": "6b0f981ec64318af5266d64a",
       "x": "6b0f98214d8d8b8a736002f7",
       "youtube": "6b0f9828a547c92df83c8cb3"
-    }
+    },
+    "published_at": "2026-12-02T14:08+09:00 (IG·X 즉시 게시)"
   },
   "rs-zfn05-02": {
     "status": "scheduled",
@@ -136,7 +137,9 @@
     "media_commit": "b9ca4559bc68a65a4b643fbe8378c2e44b110f5e",
     "campaign": "ZFN 05 팬 바이럴(ringside/plans/zfn05-fan-viral-plan.pdf)",
     "scheduled_at": {
-      "all": "2026-12-03T15:30+09:00"
+      "instagram": "2026-12-02T22:30+09:00",
+      "x": "2026-12-02T22:30+09:00",
+      "youtube": "2026-12-03T15:30+09:00"
     },
     "buffer": {
       "instagram": "6b0f982d4d8d8b8a73600812",
@@ -151,8 +154,8 @@
     "media_commit": "b9ca4559bc68a65a4b643fbe8378c2e44b110f5e",
     "campaign": "ZFN 05 팬 바이럴(ringside/plans/zfn05-fan-viral-plan.pdf)",
     "scheduled_at": {
-      "instagram": "2026-12-03T22:30+09:00",
-      "x": "2026-12-03T22:30+09:00",
+      "instagram": "2026-12-03T15:30+09:00",
+      "x": "2026-12-03T15:30+09:00",
       "youtube": "2026-12-04T15:30+09:00"
     },
     "buffer": {
@@ -162,20 +165,21 @@
     }
   },
   "rs-zfn05-04": {
-    "status": "scheduled",
+    "status": "published(ig,x)/scheduled(yt)",
     "ai_label": true,
     "voice": "ko-KR-Chirp3-HD-Algenib",
     "media_commit": "b177eb265a20a2070fe03168412dba3467f75cd6",
     "campaign": "ZFN 05 팬 바이럴",
     "scheduled_at": {
-      "instagram": "2026-12-04T12:30+09:00",
-      "x": "2026-12-04T12:30+09:00",
+      "instagram": "게시됨 12/2 14:08",
+      "x": "게시됨 12/2 14:08",
       "youtube": "2026-12-05T12:30+09:00"
     },
     "buffer": {
       "instagram": "6b0fa775667b9591ec10a0e3",
       "x": "6b0fa7784d8d8b8a736631ec",
       "youtube": "6b0fa77fa547c92df84295ec"
-    }
+    },
+    "published_at": "2026-12-02T14:08+09:00 (IG·X 즉시 게시)"
   }
 }
