@@ -7,4 +7,4 @@ ZFN 05 좌석 한 장 정리
 
 https://www.ticketlink.co.kr/product/66997
 #ZFN05
-(비공식 팬 계정 · 협찬 아님 · 영상 해설 AI 음성)
+(비공식 팬 계정 · 광고·협찬 아님 · 영상 해설 AI 음성)
