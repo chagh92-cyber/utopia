@@ -109,7 +109,7 @@
       "youtube": "6b0f7fdec64318af525cf3cc"
     }
   },
-  "_limits": "Buffer 유튜브 \"예약\"은 하루 3건까지지만, 즉시 게시(shareNow)는 이 한도에 걸리지 않음(12/2 확인: 예약 3건 + 즉시 2건 게시 성공). 인스타·X는 3시간 간격 권장.",
+  "_limits": "Buffer 유튜브: 하루 게시 한도가 있음. 12/2 예약 3건+즉시 2건(총 5건)은 성공, 12/3 06:27 즉시 게시 6번째는 \"daily posting limit reached\"로 실패 → 24시간 기준 약 5건으로 추정. 즉시 게시도 한도에 포함됨.",
   "rs-zfn05-01": {
     "status": "published(ig,x)/scheduled(yt)",
     "ai_label": true,
