@@ -14,4 +14,6 @@ NOL: https://nol.yanolja.com/ticket/products/26016582
 가격·특전은 11/19 공식 안내, 잔여는 12/2 예매창 기준이에요. 최종 조건은 예매처에서 확인하세요.
 비공식 팬 계정이에요. 광고·협찬 아님. 해설은 AI 음성이에요.
 
+@zfn_official
+
 #ZFN05 #ZFN #인스파이어아레나 #격투기 #MMA

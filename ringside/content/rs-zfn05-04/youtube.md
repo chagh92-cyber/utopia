@@ -18,4 +18,6 @@ NOL: https://nol.yanolja.com/ticket/products/26016582
 대진은 ZFN 공식 발표 기준이에요. 변경은 공식 계정에서 확인하세요.
 비공식 팬 계정이에요. 광고·협찬 아님. 해설은 AI 음성이에요.
 
+@ZFN_official
+
 #ZFN05 #ZFN #황인수 #함서희 #박찬수
