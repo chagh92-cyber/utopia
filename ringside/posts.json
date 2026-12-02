@@ -160,5 +160,22 @@
       "x": "6b0f983f667b9591ec0ab464",
       "youtube": "6b0f9844a547c92df83c98df"
     }
+  },
+  "rs-zfn05-04": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "media_commit": "b177eb265a20a2070fe03168412dba3467f75cd6",
+    "campaign": "ZFN 05 팬 바이럴",
+    "scheduled_at": {
+      "instagram": "2026-12-04T12:30+09:00",
+      "x": "2026-12-04T12:30+09:00",
+      "youtube": "2026-12-05T12:30+09:00"
+    },
+    "buffer": {
+      "instagram": "6b0fa775667b9591ec10a0e3",
+      "x": "6b0fa7784d8d8b8a736631ec",
+      "youtube": "6b0fa77fa547c92df84295ec"
+    }
   }
 }
