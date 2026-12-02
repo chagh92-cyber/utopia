@@ -1,0 +1,50 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.2,
+  "scenes": [
+    {
+      "title": "UFC 출신 세계 1위가\n인천에 온다",
+      "seconds": 2.2,
+      "icon": "👑",
+      "say": "UFC 출신 세계 1위가, 인천에 와요."
+    },
+    {
+      "kicker": "함서희",
+      "title": "2014년 UFC 진출",
+      "body": "48kg급이 없어 52kg에서 싸웠어요",
+      "seconds": 2.8,
+      "icon": "🥋",
+      "say": "함서희는 2014년 UFC에 진출했어요. 사십팔 킬로그램급이 없어서 오십이 킬로그램 선수들과 싸웠죠."
+    },
+    {
+      "kicker": "그 뒤",
+      "title": "아톰급 세계 1위\n로드FC 챔피언",
+      "body": "(보도 기준)",
+      "seconds": 2.6,
+      "icon": "🏆",
+      "say": "그 뒤 아톰급 세계 1위, 로드FC 챔피언까지 올랐어요."
+    },
+    {
+      "kicker": "ZFN 05 상대",
+      "title": "오야마 게이토\n(케이트 로터스)",
+      "seconds": 2.4,
+      "icon": "🥊",
+      "say": "ZFN 공오 상대는 오야마 게이토, 케이트 로터스."
+    },
+    {
+      "kicker": "12월 19일(토) · 인스파이어 아레나",
+      "title": "레전드의 경기,\n현장에서",
+      "body": "메인카드 18:00\n\n출처: MK스포츠(2026.11), 스포츠경향, 인사이트",
+      "seconds": 2.6,
+      "icon": "🎟️",
+      "say": "12월 19일, 레전드의 경기를 현장에서 보세요."
+    }
+  ]
+}
