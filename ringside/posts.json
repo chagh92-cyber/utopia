@@ -61,5 +61,56 @@
       "x": "6b0ec68641a1bafe838be05d",
       "youtube": "6b0ec68cccf97bc066de3762"
     }
-  }
+  },
+  "rs-20261202-01": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "scheduled_at": "2026-12-02T12:30+09:00",
+    "media_commit": "93a04b87637bd85853b9b520e128531b89fd2be4",
+    "buffer": {
+      "instagram": "6b0f7e60667b9591ec001b0f",
+      "x": "6b0f7e63667b9591ec001b97",
+      "youtube": "6b0f7e694d8d8b8a7355ba89"
+    }
+  },
+  "rs-20261202-02": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "scheduled_at": "2026-12-02T15:30+09:00",
+    "media_commit": "624135019ab08fcc46d6b15bd79408e72794213d",
+    "buffer": {
+      "instagram": "6b0f7fbd4d8d8b8a735636f5",
+      "x": "6b0f7fbfc64318af525ce33c",
+      "youtube": "6b0f7fc6c64318af525ce4fd"
+    }
+  },
+  "rs-20261202-03": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "scheduled_at": "2026-12-02T22:30+09:00",
+    "media_commit": "624135019ab08fcc46d6b15bd79408e72794213d",
+    "note": "유튜브는 Buffer 하루 3건 한도로 12/3 15:30",
+    "buffer": {
+      "instagram": "6b0f7fc9f77e1a4f4aa19a38",
+      "x": "6b0f7fcca547c92df832b118",
+      "youtube": "6b0f7fe9a547c92df832b7d8"
+    },
+    "youtube_scheduled_at": "2026-12-03T15:30+09:00"
+  },
+  "rs-20261202-04": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "scheduled_at": "2026-12-03T12:30+09:00",
+    "media_commit": "624135019ab08fcc46d6b15bd79408e72794213d",
+    "buffer": {
+      "instagram": "6b0f7fd6f77e1a4f4aa19da1",
+      "x": "6b0f7fd95cc14d2c86b8a717",
+      "youtube": "6b0f7fdec64318af525cf3cc"
+    }
+  },
+  "_limits": "Buffer: 유튜브 하루 3건(채널당 대기 10건). 하루 4칸(12:30/15:30/19:30/22:30) 중 유튜브는 3칸만."
 }
