@@ -18,6 +18,7 @@
 //   "voice": true,                       // 선택, 기본 true. 해설 음성 사용
 //   "voiceName": "ko-KR-Chirp3-HD-Aoede", // 선택(기본: 사용자가 고른 목소리)
 //   "speakingRate": 1.12,                // 선택, 말 빠르기
+//   장면에 "image": "photos/a.jpg"(reel.json 기준 경로), "credit": "사진: ..." 를 넣으면 실사 배경(천천히 확대) + 출처 표기
 //   "style": "hype",                     // 선택: 충격 연출(제목 쾅, 화면 흔들림, 번쩍임, 속도선)
 //   "scenes": [
 //     {
@@ -99,6 +100,10 @@ body{background:${bg};color:${fg};font-family:"Pretendard","Noto Color Emoji",sa
 @keyframes up{from{opacity:0;transform:translateY(46px)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 #count{color:${accent}}
+.photo{position:absolute;inset:0;background-size:cover;background-position:center;transform-origin:50% 40%;animation:kb ${duration}s linear both}
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1.22) translate(-1.5%,-1.5%)}}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.15) 35%,rgba(0,0,0,.78) 70%,rgba(0,0,0,.92) 100%)}
+.credit{position:absolute;right:40px;bottom:${Math.round(H * 0.25) - 92}px;font-size:24px;color:rgba(255,255,255,.75);max-width:560px;text-align:right}
 ${spec.style === 'hype' ? `
 .speed{position:absolute;inset:-40%;background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.045) 46px 50px);animation:rush .9s linear infinite}
 @keyframes rush{to{transform:translate(-200px,90px)}}
@@ -114,7 +119,7 @@ ${spec.style === 'hype' ? `
 ` : ''}
 .foot{position:absolute;left:84px;bottom:${Math.round(H * 0.25) - 90}px;font-size:34px;font-weight:700;color:${sub}}
 </style></head><body>
-<div class="blob b1"></div><div class="blob b2"></div>${spec.style === 'hype' ? '<div class="speed"></div><div class="vig"></div><div class="flash"></div>' : ''}
+${scene.image ? `<div class="photo" style="background-image:url('${scene.imageUrl}')"></div><div class="shade"></div>` : '<div class="blob b1"></div><div class="blob b2"></div>'}${spec.style === 'hype' ? '<div class="speed"></div><div class="vig"></div><div class="flash"></div>' : ''}
 <div class="wrap">
 ${spec.notice ? `<div class="notice">${esc(spec.notice)}</div>` : ''}
 <div class="prog">${Array.from({ length: total }, (_, i) => `<i class="${i < index ? 'done' : i === index ? 'now' : ''}"></i>`).join('')}</div>
@@ -125,6 +130,7 @@ ${spec.notice ? `<div class="notice">${esc(spec.notice)}</div>` : ''}
   ${bodyLines.length ? `<div class="body">${bodyLines.map((l, i) => `<div style="animation-delay:${(0.55 + i * 0.28).toFixed(2)}s">${esc(l) || '&nbsp;'}</div>`).join('')}</div>` : ''}
 </div>
 <div class="foot">${esc(spec.brand)}</div>
+${scene.credit ? `<div class="credit">${esc(scene.credit)}</div>` : ''}
 </div>
 <script>
 const C = ${JSON.stringify(scene.count || null)};
@@ -159,6 +165,11 @@ async function main() {
   spec.scenes.forEach((s, i) => {
     if (!s.title) throw new Error(`${i + 1}번 장면에 title이 없습니다.`);
     if (!(s.seconds > 0)) s.seconds = 2.5;
+    if (s.image) {
+      const img = path.resolve(path.dirname(path.resolve(input)), s.image);
+      if (!fs.existsSync(img)) throw new Error(`${i + 1}번 장면 이미지가 없습니다: ${img}`);
+      s.imageUrl = pathToFileURL(img).href;
+    }
   });
 
   const outDir = path.join(path.dirname(path.resolve(input)), 'reel');
