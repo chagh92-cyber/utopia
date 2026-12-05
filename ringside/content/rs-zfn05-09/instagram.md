@@ -5,7 +5,7 @@
 · ZFN 05 메인이벤트 상대: 미셸 페레이라(UFC 미들급 13위·웰터급 14위 출신)
 
 12월 19일(토) 인천 인스파이어 아레나 · 메인카드 18:00
-이 경기로 다시 UFC에 갈 수 있을까요?
+이 경기로 UFC의 문을 다시 두드릴까요?
 
 티켓링크: https://www.ticketlink.co.kr/product/66997
 NOL: https://nol.yanolja.com/ticket/products/26016582
