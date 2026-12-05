@@ -238,5 +238,39 @@
       "instagram": "6b1359bb553e4aa09cd19245",
       "x": "6b1359bc791eaf0af2371fd7"
     }
+  },
+  "rs-zfn05-10": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "campaign": "ZFN 05 쇼츠 우선",
+    "media_commit": "1fefc136f535fd7e28280d1fefb52a44c15da490",
+    "scheduled_at": {
+      "instagram": "2026-12-05T15:30+09:00",
+      "x": "2026-12-05T15:30+09:00",
+      "youtube": "2026-12-06T12:30+09:00"
+    },
+    "buffer": {
+      "instagram": "6b136f8c553e4aa09cdb1ef7",
+      "x": "6b136f8d440ea314294fdbb0",
+      "youtube": "6b136fa4440ea314294fe8e2"
+    }
+  },
+  "rs-zfn05-11": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "campaign": "ZFN 05 쇼츠 우선",
+    "media_commit": "3abe332caf2fda106d91b32d5276eff8ff420550",
+    "scheduled_at": {
+      "instagram": "2026-12-05T19:30+09:00",
+      "x": "2026-12-05T19:30+09:00",
+      "youtube": "2026-12-06T15:30+09:00"
+    },
+    "buffer": {
+      "instagram": "6b136f8e791eaf0af2408158",
+      "x": "6b136f907dfe7571aa1b7cd0",
+      "youtube": "6b136fa5791eaf0af24087f6"
+    }
   }
 }
