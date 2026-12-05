@@ -1,0 +1,57 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.2,
+  "scenes": [
+    {
+      "title": "ZFN 역사상\n첫 번째 벨트",
+      "seconds": 2.2,
+      "icon": "🏆",
+      "image": "photos/belt_v.jpg",
+      "credit": "일러스트(실제 ZFN 벨트 아님)",
+      "say": "ZFN 역사상 첫 번째 챔피언 벨트, 주인이 정해져요."
+    },
+    {
+      "kicker": "2024년",
+      "title": "정찬성이 만든 ZFN",
+      "body": "UFC 타이틀전에 두 번 선 '코리안 좀비'",
+      "seconds": 2.8,
+      "icon": "🧟",
+      "say": "ZFN은 UFC 타이틀전에 두 번 섰던 코리안 좀비, 정찬성이 이천이십사 년에 만든 대회예요."
+    },
+    {
+      "kicker": "12월 19일 · ZFN 05",
+      "title": "초대 페더급\n챔피언결정전",
+      "body": "66kg",
+      "seconds": 2.4,
+      "icon": "🥇",
+      "image": "photos/belt_v.jpg",
+      "credit": "일러스트(실제 ZFN 벨트 아님)",
+      "say": "12월 19일 ZFN 공오, 초대 페더급 챔피언결정전이 열려요."
+    },
+    {
+      "kicker": "첫 벨트 후보",
+      "title": "박찬수 vs\n헤이날도 엑손",
+      "body": "윤창민 불참으로 상대 교체",
+      "seconds": 2.6,
+      "icon": "🥊",
+      "say": "첫 벨트를 두고 박찬수와 헤이날도 엑손이 맞붙어요."
+    },
+    {
+      "kicker": "12월 19일(토) · 인스파이어 아레나",
+      "title": "첫 벨트,\n누가 감을까?",
+      "body": "메인카드 18:00\n\n출처: 노컷뉴스(2024), MK스포츠·네이트(2026.11)",
+      "seconds": 2.8,
+      "icon": "👑",
+      "image": "photos/belt_v.jpg",
+      "credit": "일러스트(실제 ZFN 벨트 아님)",
+      "say": "ZFN 첫 벨트, 누가 감을까요? 댓글로 예측해 주세요."
+    }
+  ]
+}
