@@ -1,0 +1,53 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.2,
+  "scenes": [
+    {
+      "title": "해외 단체 챔피언이\n한국 벨트를 노린다",
+      "seconds": 2.4,
+      "icon": "🌍",
+      "say": "해외 단체 챔피언 출신이, 한국 첫 벨트를 노려요."
+    },
+    {
+      "kicker": "헤이날도 엑손",
+      "title": "EFC 챔피언 출신",
+      "body": "(Sherdog 보도)",
+      "seconds": 2.6,
+      "icon": "🏆",
+      "say": "헤이날도 엑손은 EFC 챔피언 출신이에요."
+    },
+    {
+      "kicker": "2022년",
+      "title": "PFL 정규시즌\n출전",
+      "body": "미국 메이저 단체 PFL 무대를 밟았다",
+      "seconds": 2.8,
+      "icon": "🇺🇸",
+      "say": "이천이십이 년에는 미국 메이저 단체 PFL 정규시즌 무대도 밟았어요."
+    },
+    {
+      "kicker": "ZFN 05 초대 페더급 타이틀전",
+      "title": "상대는 박찬수",
+      "body": "더블지FC 2체급 챔피언",
+      "seconds": 2.6,
+      "icon": "⚔️",
+      "say": "상대는 더블지FC 2체급 챔피언, 박찬수."
+    },
+    {
+      "kicker": "12월 19일(토) · 인스파이어 아레나",
+      "title": "한국 챔피언 vs\n해외 챔피언",
+      "body": "첫 벨트는 누구에게?\n\n출처: Sherdog, PFL 공식, ZFN 메인카드 발표",
+      "seconds": 2.8,
+      "icon": "👑",
+      "image": "photos/belt_v.jpg",
+      "credit": "일러스트(실제 ZFN 벨트 아님)",
+      "say": "한국 챔피언 대 해외 챔피언. 첫 벨트는 누구에게 갈까요?"
+    }
+  ]
+}
