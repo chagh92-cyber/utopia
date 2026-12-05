@@ -207,8 +207,36 @@
     "published_at": "2026-12-02T22:06+09:00 (세 채널 즉시 게시)"
   },
   "rs-zfn05-06": {
-    "status": "held",
+    "status": "superseded by rs-zfn05-09",
     "note": "검수 보류: ZFN 04 황인수 승리·상대 미확인(검색상 상대가 알렉스 폴리지로 변경된 기록). 확인 전 게시 안 함"
   },
-  "_strategy": "2026-12-02 사용자 요청: 유튜브 조회수가 높아 쇼츠(세로 영상) 위주. 유튜브 하루 3칸(Buffer 한도)을 새 영상으로 우선 채우고, 중복 영상은 유튜브에 올리지 않음. 영상은 20~25초, 장면 5개, 말 속도 1.2."
+  "_strategy": "2026-12-02 사용자 요청: 유튜브 조회수가 높아 쇼츠(세로 영상) 위주. 유튜브 하루 3칸(Buffer 한도)을 새 영상으로 우선 채우고, 중복 영상은 유튜브에 올리지 않음. 영상은 20~25초, 장면 5개, 말 속도 1.2.",
+  "rs-zfn05-08": {
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "campaign": "ZFN 05 쇼츠 우선",
+    "status": "published",
+    "published_at": "2026-12-05T09:19+09:00",
+    "media_commit": "091e6785c76c9f5f59f37cb4458dbc77d1c9f4d5",
+    "note": "벨트는 직접 만든 일러스트(실제 벨트 아님) 표기",
+    "buffer": {
+      "youtube": "6b135898553e4aa09cd1245b",
+      "instagram": "6b13589beaa13026b6233112",
+      "x": "6b1358a6eaa13026b62333a2"
+    }
+  },
+  "rs-zfn05-09": {
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "campaign": "ZFN 05 쇼츠 우선",
+    "status": "scheduled",
+    "scheduled_at": "2026-12-05T11:30+09:00",
+    "media_commit": "a359ed7a681aae8d2e6864fc39f86d2e46dd0d4c",
+    "note": "rs-zfn05-06(보류)을 대체. ZFN 04·DWCS 결과는 쓰지 않음",
+    "buffer": {
+      "youtube": "6b1359bb440ea31429468451",
+      "instagram": "6b1359bb553e4aa09cd19245",
+      "x": "6b1359bc791eaf0af2371fd7"
+    }
+  }
 }
