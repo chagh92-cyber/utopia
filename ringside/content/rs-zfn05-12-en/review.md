@@ -1,6 +1,13 @@
 # 검수: rs-zfn05-12-en (ZFN 05 full card, English, X only)
 
-판정: **held** (2026-12-06)
+판정: **passed** (2026-12-06 재검수, 처음 판정은 held)
+
+## 재검수 (2026-12-06)
+- 장면 9: 제목 "Nearly 2x the seats\nof ZFN 04", 본문 "9,914 seats on sale\nvs 5,003 at ZFN 04", 음성 "And nearly twice the seats. Nine thousand nine hundred fourteen seats on sale, compared with about five thousand at ZFN zero four." 판매 좌석끼리 비교해 계획서 p.4와 맞고(1.98배), 경기장 수용 인원을 단정하지 않는다. 화면과 음성이 같다. 해소.
+- X: 바뀌지 않았다(276자). 통과.
+- 남은 사항: 게시할 때 X made_with_ai를 켤 것. 렌더 파일(reel/reel.mp4)은 재렌더됐다는 코디네이터 보고를 따랐고, 영상을 프레임 단위로 다시 보지는 않았다. 아래는 처음 검수 기록이다.
+
+## 처음 검수 (held)
 
 1. 광고 표시: 비공식 팬 계정이고 협찬이 없다. x.md에 "(Unofficial fan account, not sponsored, AI voice)"가 있다. 통과.
 2. 사실: 나머지는 한국어판(passed)과 같은 출처와 같은 강도다. 18:00 KST = 09:00 UTC = 04:00 EST이고 날짜도 12/19로 같다. 프렐림 15:00 KST도 맞다. "Founded by The Korean Zombie"는 계획서 p.7(정찬성 2024년 설립)과 맞는다. Pereira #13 MW/#14 WW는 p.7-8, p.12와 맞는다. "Two-division Double G champ"는 한국어판과 같은 표현이고 잠정 타이틀 포함은 MK 2024를 근거로 한국어판에서 이미 받아들였다. Ham "reported former #1 atomweight"에는 한정어가 남아 있다. Kate Lotus는 p.12와 맞는다.
