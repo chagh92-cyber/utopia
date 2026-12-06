@@ -85,12 +85,12 @@
     }
   },
   "rs-20261202-03": {
-    "status": "scheduled",
+    "status": "cancelled",
     "ai_label": true,
     "voice": "ko-KR-Chirp3-HD-Algenib",
     "scheduled_at": "2026-12-07T22:30+09:00",
     "media_commit": "624135019ab08fcc46d6b15bd79408e72794213d",
-    "note": "ZFN 05 우선 편성으로 12/7 22:30(세 채널)으로 이동",
+    "note": "12/6 사용자 요청(ZFN 위주)으로 세 채널 예약 삭제",
     "buffer": {
       "instagram": "6b0f7fc9f77e1a4f4aa19a38",
       "x": "6b0f7fcca547c92df832b118",
@@ -179,7 +179,7 @@
       "youtube": "6b0fa77fa547c92df84295ec"
     },
     "published_at": "2026-12-02T14:08+09:00 (IG·X 즉시 게시)",
-    "note": " / 유튜브 한도 실패 → 12/7 13:00 재예약"
+    "note": " / 유튜브 한도 실패 → 12/7 13:00 재예약 / 12/6 유튜브 재예약분 삭제(긴 대진 해부 rs-zfn05-12로 대체)"
   },
   "rs-zfn05-05": {
     "status": "published",
@@ -287,5 +287,33 @@
     "instagram_views_typical": "100~150",
     "x_impressions_typical": "0~2",
     "source": "Buffer 통계, 2026-12-06 17:30 KST"
+  },
+  "rs-zfn05-12": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "media_commit": "17528abcca3815dfd5531223544de63540592d2c",
+    "campaign": "ZFN 05 긴 쇼츠",
+    "scheduled_at": "2026-12-07T13:00+09:00",
+    "duration_s": 78,
+    "buffer": {
+      "youtube": "6b1522b81c202fc1dc6cdbe6",
+      "instagram": "6b1522b9b4760ec00e607d67",
+      "x": "6b1522b91835e1e9e930965d"
+    }
+  },
+  "rs-zfn05-13": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "media_commit": "17528abcca3815dfd5531223544de63540592d2c",
+    "campaign": "ZFN 05 긴 쇼츠",
+    "scheduled_at": "2026-12-07T18:00+09:00",
+    "duration_s": 59,
+    "buffer": {
+      "youtube": "6b1522ba6f7991d6c52ae681",
+      "instagram": "6b1522bb8f3fff7d72d56df8",
+      "x": "6b1522bc8f3fff7d72d56f10"
+    }
   }
 }
