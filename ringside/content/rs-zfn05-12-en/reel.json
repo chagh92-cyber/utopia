@@ -1,0 +1,92 @@
+{
+  "brand": "@ringsidenote",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "en-US-Chirp3-HD-Algenib",
+  "speakingRate": 1.1,
+  "scenes": [
+    {
+      "title": "ZFN 05:\nDon't sleep on this card",
+      "seconds": 2.4,
+      "icon": "🔥",
+      "say": "Korean Zombie's promotion, ZFN zero five. Here's the full card in one minute."
+    },
+    {
+      "kicker": "Sat, Dec 19 · Incheon, South Korea",
+      "title": "Main card on\nUFC Fight Pass",
+      "body": "6PM KST · 4AM ET\nPrelims 3PM KST",
+      "seconds": 3,
+      "icon": "📺",
+      "say": "Saturday, December nineteenth, in Incheon, South Korea. The main card streams on UFC Fight Pass at six PM Korea time. That's four AM Eastern."
+    },
+    {
+      "kicker": "Main event · Middleweight",
+      "title": "Hwang In-su vs\nMichel Pereira",
+      "body": "Former Road FC middleweight champion\nvs former UFC #13 middleweight, #14 welterweight",
+      "seconds": 3.4,
+      "icon": "🥊",
+      "say": "The main event is at middleweight. Former Road FC champion Hwang In-su takes on Michel Pereira, who was ranked thirteenth at middleweight and fourteenth at welterweight in the UFC."
+    },
+    {
+      "kicker": "The storyline",
+      "title": "Korean champ who reached\nthe Contender Series",
+      "body": "vs a former UFC-ranked fighter",
+      "seconds": 3,
+      "icon": "🎯",
+      "say": "Hwang went as far as Dana White's Contender Series. Now he faces a former UFC ranked fighter on home soil."
+    },
+    {
+      "kicker": "Inaugural featherweight title · 66 kg",
+      "title": "Park Chan-su vs\nReinaldo Ekson",
+      "body": "The first belt in ZFN history",
+      "seconds": 3,
+      "icon": "🏆",
+      "image": "photos/belt_v.jpg",
+      "credit": "Illustration (not the actual ZFN belt)",
+      "say": "Then, the first belt in ZFN history. The inaugural featherweight title, Park Chan-su versus Reinaldo Ekson."
+    },
+    {
+      "kicker": "Champion vs champion",
+      "title": "Two-division Double G champ\nvs former EFC champ",
+      "body": "Ekson fought in the 2022 PFL season",
+      "seconds": 3,
+      "icon": "⚔️",
+      "say": "Park is a two division champion in Double G F C. Ekson is a former E F C champion who also fought in the twenty twenty two P F L season."
+    },
+    {
+      "kicker": "A legend returns",
+      "title": "Seohee Ham vs\nKate Lotus",
+      "body": "UFC veteran, reported former #1 atomweight",
+      "seconds": 2.8,
+      "icon": "👑",
+      "say": "UFC veteran Seohee Ham, reported as a former number one atomweight, faces Kate Lotus."
+    },
+    {
+      "kicker": "Also on the main card",
+      "title": "Kang Ji-won vs Lee Seung-jun\nJang Yoon-seong vs Yusaku Kinoshita",
+      "seconds": 2.8,
+      "icon": "💥",
+      "say": "Also on the main card, Kang Ji-won versus Lee Seung-jun, and Jang Yoon-seong versus Yusaku Kinoshita."
+    },
+    {
+      "kicker": "Founded by The Korean Zombie",
+      "title": "Nearly 2x the\nlast ZFN venue",
+      "body": "9,914-seat Inspire Arena\nZFN 04: 5,003 seats",
+      "seconds": 2.8,
+      "icon": "🏟️",
+      "say": "And the venue nearly doubles. The nine thousand nine hundred fourteen seat Inspire Arena, up from about five thousand seats at ZFN zero four."
+    },
+    {
+      "kicker": "Dec 19 · ZFN 05",
+      "title": "Which fight are you\nmost excited for?",
+      "body": "Tell us in the replies\n\nSources: ZFN/ticketing notices, UFC.com, Sherdog, PFL, Korean media",
+      "seconds": 2.8,
+      "icon": "💬",
+      "say": "Which fight are you most excited for? Let us know."
+    }
+  ]
+}
