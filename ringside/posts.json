@@ -320,14 +320,58 @@
     "status": "scheduled",
     "ai_label": true,
     "voice": "ko-KR-Chirp3-HD-Algenib",
-    "media_commit": "ff142ecdda9ba043caacd3666c57c4fe735005b2",
+    "media_commit": "3201d12688a0b4f67cd441bf7fd6b54101089af9",
     "campaign": "ZFN 05 긴 쇼츠",
     "scheduled_at": "2026-12-07T22:30+09:00",
-    "duration_s": 57,
+    "duration_s": 62.6,
     "buffer": {
       "youtube": "6b155b0c1835e1e9e94de0ab",
       "instagram": "6b155b0c6f7991d6c548494e",
       "x": "6b155b0db4760ec00e7d70a8"
-    }
+    },
+    "review": "passed (재검수 2026-12-06)"
+  },
+  "rs-zfn05-12-en": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "en-US-Chirp3-HD-Algenib",
+    "media_commit": "3201d12688a0b4f67cd441bf7fd6b54101089af9",
+    "campaign": "ZFN 05 해외 X",
+    "scheduled_at": "2026-12-07T13:00+09:00",
+    "duration_s": 73,
+    "buffer": {
+      "x": "6b1522b91835e1e9e930965d"
+    },
+    "note": "기존 12/7 13:00 X 게시물을 영어판으로 교체"
+  },
+  "rs-zfn05-15": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "media_commit": "e8d62820fd30a225d316030e8eda4b20deaa21f9",
+    "campaign": "황인수 유튜브 집중",
+    "scheduled_at": "2026-12-08T13:00+09:00",
+    "duration_s": 63.6,
+    "review": "passed (재검수 2026-12-06)",
+    "buffer": {
+      "youtube": "6b157aa40d042fd288c384d6",
+      "instagram": "6b157aa44fccdeeaa88aad99"
+    },
+    "watch": "페레이라 바쿠 패배 이의 제기 결과가 바뀌면 방출 장면 수정"
+  },
+  "rs-zfn05-16": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "media_commit": "e8d62820fd30a225d316030e8eda4b20deaa21f9",
+    "campaign": "황인수 유튜브 집중",
+    "scheduled_at": "2026-12-08T18:00+09:00",
+    "duration_s": 51.4,
+    "review": "passed (재검수 2026-12-06)",
+    "buffer": {
+      "youtube": "6b157aa5ea578d0eb9a96499",
+      "instagram": "6b157aa6c6ec56036c7a3f15"
+    },
+    "watch": "페레이라 바쿠 패배 이의 제기 결과가 바뀌면 방출 장면 수정"
   }
 }
