@@ -1,4 +1,4 @@
-Korean Zombie's promotion ZFN 05, Dec 19 in Incheon
+Korean Zombie's ZFN 05, Dec 19, Incheon
 
 Main: Hwang In-su vs Michel Pereira (ex-UFC #13 MW)
 First FW title: Park Chan-su vs Reinaldo Ekson
