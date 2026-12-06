@@ -315,5 +315,19 @@
       "instagram": "6b1522bb8f3fff7d72d56df8",
       "x": "6b1522bc8f3fff7d72d56f10"
     }
+  },
+  "rs-zfn05-14": {
+    "status": "scheduled",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "media_commit": "ff142ecdda9ba043caacd3666c57c4fe735005b2",
+    "campaign": "ZFN 05 긴 쇼츠",
+    "scheduled_at": "2026-12-07T22:30+09:00",
+    "duration_s": 57,
+    "buffer": {
+      "youtube": "6b155b0c1835e1e9e94de0ab",
+      "instagram": "6b155b0c6f7991d6c548494e",
+      "x": "6b155b0db4760ec00e7d70a8"
+    }
   }
 }
