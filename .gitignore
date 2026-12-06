@@ -5,3 +5,10 @@ content/*/reel/voice-*.mp3
 content/*/reel/pad-*.wav
 content/*/reel/voice.wav
 content/*/reel/audio.txt
+
+# 렌더 중간 파일(모든 위치)
+**/reel/video.mp4
+**/reel/voice-*.mp3
+**/reel/pad-*.wav
+**/reel/voice.wav
+**/reel/audio.txt
