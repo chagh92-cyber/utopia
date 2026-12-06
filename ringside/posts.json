@@ -109,7 +109,7 @@
       "youtube": "6b0f7fdec64318af525cf3cc"
     }
   },
-  "_limits": "Buffer 유튜브: 하루 게시 한도가 있음. 12/2 예약 3건+즉시 2건(총 5건)은 성공, 12/3 06:27 즉시 게시 6번째는 \"daily posting limit reached\"로 실패 → 24시간 기준 약 5건으로 추정. 즉시 게시도 한도에 포함됨.",
+  "_limits": "Buffer 유튜브: 최근 24시간 기준 3건이 사실상 한도(예약·즉시 게시 모두 포함). 초과분은 \"daily posting limit reached\" 오류로 남음. 12/2~12/5 유튜브 5건 실패(부상병동, 박준용 UFC, C석→B석, 황인수, 메인카드).",
   "rs-zfn05-01": {
     "status": "published(ig,x)/scheduled(yt)",
     "ai_label": true,
@@ -178,7 +178,8 @@
       "x": "6b0fa7784d8d8b8a736631ec",
       "youtube": "6b0fa77fa547c92df84295ec"
     },
-    "published_at": "2026-12-02T14:08+09:00 (IG·X 즉시 게시)"
+    "published_at": "2026-12-02T14:08+09:00 (IG·X 즉시 게시)",
+    "note": " / 유튜브 한도 실패 → 12/7 13:00 재예약"
   },
   "rs-zfn05-05": {
     "status": "published",
@@ -232,7 +233,7 @@
     "status": "scheduled",
     "scheduled_at": "2026-12-05T11:30+09:00",
     "media_commit": "a359ed7a681aae8d2e6864fc39f86d2e46dd0d4c",
-    "note": "rs-zfn05-06(보류)을 대체. ZFN 04·DWCS 결과는 쓰지 않음",
+    "note": "rs-zfn05-06(보류)을 대체. ZFN 04·DWCS 결과는 쓰지 않음 / 유튜브 12/5 한도 실패 → 12/6 21:00 재예약",
     "buffer": {
       "youtube": "6b1359bb440ea31429468451",
       "instagram": "6b1359bb553e4aa09cd19245",
@@ -272,5 +273,19 @@
       "x": "6b136f907dfe7571aa1b7cd0",
       "youtube": "6b136fa5791eaf0af24087f6"
     }
+  },
+  "_metrics_2026-12-06": {
+    "youtube_views": {
+      "UFC 리야드 메인카드": 1206,
+      "함서희": 1089,
+      "ZFN 05 예고": 1088,
+      "S석 vs A석": 588,
+      "좌석 정리": 565,
+      "3천만 원 도발": 499,
+      "첫 번째 벨트": 285
+    },
+    "instagram_views_typical": "100~150",
+    "x_impressions_typical": "0~2",
+    "source": "Buffer 통계, 2026-12-06 17:30 KST"
   }
 }
