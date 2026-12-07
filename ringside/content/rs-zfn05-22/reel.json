@@ -1,0 +1,89 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "ZFN 05에 뜨는\nUFC 출신 3인",
+      "seconds": 2.4,
+      "icon": "🌟",
+      "say": "ZFN 공오에 UFC 출신이 세 명이나 떠요."
+    },
+    {
+      "title": "미셸 페레이라",
+      "seconds": 3,
+      "icon": "🇧🇷",
+      "say": "첫 번째, 메인이벤트의 미셸 페레이라. UFC에서 열여섯 경기, 10승 6패를 기록했어요.",
+      "kicker": "1 · 메인이벤트",
+      "body": "UFC 16경기 10승 6패"
+    },
+    {
+      "title": "UFC 미들급 13위\n웰터급 14위 출신",
+      "seconds": 2.6,
+      "icon": "📈",
+      "say": "UFC 미들급 13위, 웰터급 14위까지 올랐던 선수예요.",
+      "kicker": "페레이라"
+    },
+    {
+      "title": "황인수",
+      "seconds": 2.4,
+      "icon": "🇰🇷",
+      "say": "상대는 전 로드FC 미들급 챔피언 황인수예요.",
+      "kicker": "상대",
+      "body": "전 로드FC 미들급 챔피언"
+    },
+    {
+      "title": "기노시타 유사쿠",
+      "seconds": 2.8,
+      "icon": "🇯🇵",
+      "say": "두 번째, 이천이십삼 년 UFC에서 뛴 일본의 기노시타 유사쿠.",
+      "kicker": "2 · 웰터급",
+      "body": "2023년 UFC 출전"
+    },
+    {
+      "title": "장윤성",
+      "seconds": 2.8,
+      "icon": "🥋",
+      "say": "상대는 정찬성의 제자 장윤성. UFC 출신을 상대로 2연승 중이에요.",
+      "kicker": "상대",
+      "body": "정찬성의 제자 · UFC 출신 상대 2연승"
+    },
+    {
+      "title": "함서희",
+      "seconds": 2.8,
+      "icon": "🇰🇷",
+      "say": "세 번째는 한국의 함서희. UFC, 라이진, 원챔피언십을 모두 뛰었어요.",
+      "kicker": "3 · 스트로급",
+      "body": "UFC·라이진·원챔피언십 출전"
+    },
+    {
+      "title": "1,177일 만의 복귀전",
+      "seconds": 2.6,
+      "icon": "⏳",
+      "say": "천백칠십칠 일 만의 복귀전, 상대는 케이트 로터스예요.",
+      "kicker": "함서희",
+      "body": "상대: 케이트 로터스"
+    },
+    {
+      "title": "UFC 출신 3명",
+      "seconds": 2.6,
+      "icon": "🔥",
+      "say": "한 대회에 UFC 출신이 셋. 이번 ZFN 공오가 남다른 이유예요.",
+      "kicker": "한 대회에"
+    },
+    {
+      "title": "누가 가장 기대돼요?",
+      "seconds": 3,
+      "icon": "💬",
+      "say": "세 경기 중 어떤 경기가 가장 기대되는지 댓글로 알려 주세요.",
+      "kicker": "12월 19일(토) · ZFN 05",
+      "body": "댓글로 알려주세요\n\n출처: 헤럴드경제, MK스포츠, Sherdog"
+    }
+  ]
+}
