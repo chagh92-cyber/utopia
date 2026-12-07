@@ -1,4 +1,4 @@
-Three ex-UFC fighters on ZFN 05
+3 ex-UFC fighters to watch at ZFN 05
 
 Michel Pereira (10-6 in UFC) vs Hwang In-su
 Yusaku Kinoshita (UFC 2023) vs Yun-seong Jang

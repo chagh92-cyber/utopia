@@ -1,6 +1,6 @@
-Who gets ZFN's first-ever belt?
+Who gets ZFN's first belt?
 
-Park Chan-su: Double G FC interim FW and LW champ, beat U23 world wrestling gold medalist Masuto Kawana
+Park Chan-su: Double G FC interim FW and LW champ, beat U23 Greco-Roman world gold medalist Masuto Kawana
 Reinaldo Ekson: ex-EFC champ, 2022 PFL
 
 FW (66kg) title, Dec 19
