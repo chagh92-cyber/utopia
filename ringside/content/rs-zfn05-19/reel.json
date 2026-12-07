@@ -1,0 +1,86 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "ZFN 05\n헤비급 매치",
+      "seconds": 2.4,
+      "icon": "🦍",
+      "say": "ZFN 공오의 헤비급 매치. 주인공은 강지원이에요."
+    },
+    {
+      "title": "원챔피언십 출신\n헤비급",
+      "seconds": 2.6,
+      "icon": "🌏",
+      "say": "강지원은 원챔피언십에서 뛴 헤비급 파이터예요.",
+      "kicker": "강지원"
+    },
+    {
+      "title": "4번째 승리도 KO",
+      "seconds": 2.6,
+      "icon": "💥",
+      "say": "원챔피언십에서 거둔 네 번째 승리도 KO였어요.",
+      "kicker": "원챔피언십",
+      "body": "싱글리스트 보도"
+    },
+    {
+      "title": "이나다 마사시\n1라운드 TKO",
+      "seconds": 3,
+      "icon": "🔨",
+      "say": "올해 8월 ZFN 오리진 공오에선 일본의 이나다 마사시를 1라운드 TKO로 눌렀죠.",
+      "kicker": "2026년 8월 · ZFN 오리진 05",
+      "body": "그라운드 앤드 파운드"
+    },
+    {
+      "title": "라이진\n1승 1패",
+      "seconds": 2.4,
+      "icon": "🇯🇵",
+      "say": "이나다는 라이진에서 1승 1패를 기록한 선수였어요.",
+      "kicker": "상대 이나다"
+    },
+    {
+      "title": "ZFN 2연승",
+      "seconds": 2.2,
+      "icon": "📈",
+      "say": "이 승리로 ZFN 2연승이에요.",
+      "kicker": "결과"
+    },
+    {
+      "title": "8월 'ZFN 오리진 05'\n≠ 12월 'ZFN 05'",
+      "seconds": 3,
+      "icon": "⚠️",
+      "say": "참고로 8월 대회는 ZFN 오리진 공오, 12월 대회는 ZFN 공오. 서로 다른 대회예요.",
+      "kicker": "헷갈리지 마세요"
+    },
+    {
+      "title": "이승준",
+      "seconds": 2.4,
+      "icon": "🥊",
+      "say": "이번 상대는 이승준. 헤비급 맞대결이에요.",
+      "kicker": "ZFN 05 상대",
+      "body": "헤비급"
+    },
+    {
+      "title": "ZFN 3연승?",
+      "seconds": 2.4,
+      "icon": "🔥",
+      "say": "강지원이 ZFN 3연승을 이어 갈 수 있을까요?",
+      "kicker": "관전 포인트"
+    },
+    {
+      "title": "강지원 vs 이승준",
+      "seconds": 3,
+      "icon": "💬",
+      "say": "강지원이냐, 이승준이냐. 승자를 댓글로 예측해 주세요.",
+      "kicker": "12월 19일(토) · ZFN 05",
+      "body": "댓글로 승자 예측\n\n출처: MK스포츠, 무진, 싱글리스트, 공식 안내"
+    }
+  ]
+}

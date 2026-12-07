@@ -1,0 +1,90 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "UFC 출신만\n골라 잡는다",
+      "seconds": 2.4,
+      "icon": "🎯",
+      "say": "정찬성의 제자 장윤성. 또 UFC 출신을 상대해요."
+    },
+    {
+      "title": "정찬성의 제자\n장윤성",
+      "seconds": 2.8,
+      "icon": "🥋",
+      "say": "장윤성은 정찬성 대표의 코리안좀비 엠엠에이 제자예요.",
+      "kicker": "코리안좀비MMA",
+      "body": "웰터급"
+    },
+    {
+      "title": "UFC 7경기 출전\n사토 다카시 격파",
+      "seconds": 3,
+      "icon": "1️⃣",
+      "say": "이천이십사 년 12월, UFC에서 일곱 경기를 뛴 사토 다카시를 판정으로 꺾었어요.",
+      "kicker": "2024년 12월 · ZFN",
+      "body": "판정승"
+    },
+    {
+      "title": "UFC 출신\n아베 다이치 격파",
+      "seconds": 3,
+      "icon": "2️⃣",
+      "say": "이천이십오 년 4월엔 UFC 출신 아베 다이치까지. UFC 출신과의 한일전 2연승이에요.",
+      "kicker": "2025년 4월 · ZFN",
+      "body": "아베: UFC 1승 2패(2017~2018)"
+    },
+    {
+      "title": "Road to UFC\n시즌 4 출전",
+      "seconds": 2.6,
+      "icon": "🛣️",
+      "say": "그리고 UFC로 가는 길, 로드 투 UFC 시즌 4에도 나섰어요.",
+      "kicker": "2025년",
+      "body": "웰터급"
+    },
+    {
+      "title": "\"화끈하게 끝내면\n계약서 올 것\"",
+      "seconds": 2.8,
+      "icon": "🎙️",
+      "say": "당시 장윤성은 이렇게 말했어요. 화끈하게 끝내면 계약서가 올 거라고.",
+      "kicker": "장윤성 (2025.8 인터뷰)",
+      "body": "일간스포츠"
+    },
+    {
+      "title": "기노시타 유사쿠",
+      "seconds": 2.6,
+      "icon": "🇯🇵",
+      "say": "이번 상대는 일본의 기노시타 유사쿠. 역시 UFC 출신이에요.",
+      "kicker": "ZFN 05 상대",
+      "body": "UFC 출신 일본 파이터"
+    },
+    {
+      "title": "웰터급\n5분 3라운드",
+      "seconds": 2.6,
+      "icon": "🥊",
+      "say": "경기는 웰터급, 오 분 삼 라운드로 열려요.",
+      "kicker": "경기",
+      "body": "12월 19일(토) 인스파이어 아레나"
+    },
+    {
+      "title": "UFC 출신 상대\n세 번째 승리?",
+      "seconds": 2.6,
+      "icon": "🔥",
+      "say": "UFC 출신을 상대로 세 번째 승리를 따낼 수 있을까요?",
+      "kicker": "관전 포인트"
+    },
+    {
+      "title": "장윤성 vs 기노시타",
+      "seconds": 3,
+      "icon": "💬",
+      "say": "장윤성이냐, 기노시타냐. 승자를 댓글로 예측해 주세요.",
+      "kicker": "12월 19일(토) · ZFN 05",
+      "body": "댓글로 승자 예측\n\n출처: MK스포츠, 일간스포츠, 공식 안내"
+    }
+  ]
+}
