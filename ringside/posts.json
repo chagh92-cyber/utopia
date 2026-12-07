@@ -482,5 +482,23 @@
       "x": "6b16b68c66b08b6acaae9b57",
       "youtube": "6b16b6969d5edcdc743a87ae"
     }
+  },
+  "rs-zfn05-20": {
+    "status": "published(ig)/scheduled(x,yt)",
+    "ai_label": true,
+    "media_commit": "601b2cfca0e09b95766d6fa6ccf89ac26f07c825",
+    "campaign": "최대 게시(12/7)",
+    "scheduled_at": {
+      "instagram": "게시 12/7 22:41",
+      "x": "2026-12-08T09:00+09:00 (즉시 게시 2회 오류 → 재예약)",
+      "youtube": "2026-12-10T18:10+09:00"
+    },
+    "duration_s": 44.4,
+    "review": "passed(검수 반영 후)",
+    "buffer": {
+      "instagram": "6b16b775a69bda72a9d165d1",
+      "x": "6b16b7801479745dce584215",
+      "youtube": "6b16b78755cdef4d6c394a09"
+    }
   }
 }
