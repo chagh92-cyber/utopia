@@ -446,5 +446,41 @@
     "notes": [
       "X 영어 캡션 게시 12/7 22:05(sent)"
     ]
+  },
+  "rs-zfn05-21": {
+    "status": "published(ig,x)/scheduled(yt)",
+    "ai_label": true,
+    "media_commit": "708b78dd3ab2f178227ffd524d52f6d463698f32",
+    "campaign": "최대 게시(12/7)",
+    "scheduled_at": {
+      "instagram": "게시 12/7 22:36",
+      "x": "게시 12/7 22:37(sent)",
+      "youtube": "2026-12-09T22:40+09:00"
+    },
+    "duration_s": 50.3,
+    "review": "passed",
+    "buffer": {
+      "instagram": "6b16b66e068eed2d776f7210",
+      "x": "6b16b684068eed2d776f7d80",
+      "youtube": "6b16b69566b08b6acaaea1df"
+    }
+  },
+  "rs-zfn05-22": {
+    "status": "published(ig,x)/scheduled(yt)",
+    "ai_label": true,
+    "media_commit": "708b78dd3ab2f178227ffd524d52f6d463698f32",
+    "campaign": "최대 게시(12/7)",
+    "scheduled_at": {
+      "instagram": "게시 12/7 22:36",
+      "x": "게시 12/7 22:37(sent)",
+      "youtube": "2026-12-10T13:10+09:00"
+    },
+    "duration_s": 53.9,
+    "review": "passed(검수 반영 후)",
+    "buffer": {
+      "instagram": "6b16b67944b720ee925f6265",
+      "x": "6b16b68c66b08b6acaae9b57",
+      "youtube": "6b16b6969d5edcdc743a87ae"
+    }
   }
 }
