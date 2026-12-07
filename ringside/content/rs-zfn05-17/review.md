@@ -21,3 +21,18 @@
 9. 톤: hype 톤이고 존중을 지킨다. 통과.
 
 게시 전 확인: reel/voice-0~2.mp3는 고치기 전 문구로 만든 파일이다. 지금 reel.json(8장면)으로 음성과 영상을 다시 렌더하고, 화면과 음성에 RTU·인용 장면이 남아 있지 않은지 확인한 뒤 올릴 것.
+
+## X 영어 캡션 검수 (2026-12-07)
+
+판정: **passed**
+
+대조: x.md, brief.md, reel.json, 위 검수. 길이 280자 이하는 요청자가 확인했다.
+
+- 표시: "(Unofficial fan account · not sponsored · AI voice)"가 있다. 게시할 때 X `made_with_ai`를 켤 것. 통과.
+- 태그: @ZFN_official, 해시태그 2개, URL 없음. 통과.
+- "Korean Zombie's student": 브리프 10행(코리안좀비MMA 제자)과 맞다. 통과.
+- "ex-UFC Takashi Sato (7 UFC fights)": 브리프 9행과 맞다. Sherdog에서 Yun Seong Jang이 Z-Fight Night 2(2024.12.14)에서 Sato에게 만장일치 판정승한 기록도 확인했다. 통과.
+- "Daichi Abe": 브리프 10행과 맞다. 통과.
+- "Third ex-UFC foe from Japan": 사토, 아베, 기노시타 셋 다 일본 UFC 출신이라 맞다. 위 검수의 정정("UFC 출신만" 삭제)을 따랐다. 통과.
+- "ex-UFC Yusaku Kinoshita", "Welterweight, ZFN 05, Dec 19": 브리프 13·22행과 맞다. 경기 수·전적은 쓰지 않았다. 통과.
+- 이름 표기: "Yun-seong Jang"은 Sherdog의 "Yun Seong Jang"과 맞다. 통과.

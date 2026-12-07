@@ -20,3 +20,21 @@
 9. 톤: 복귀 서사에 hype 톤이고 존중을 지킨다. 통과.
 
 게시 전 확인: 지금 reel.json(9장면)으로 다시 렌더하고, 화면과 음성에 "5분 3라운드"와 MMA PLANET 인용이 남아 있지 않은지 확인한 뒤 올릴 것.
+
+## X 영어 캡션 검수 (2026-12-07)
+
+판정: **held**
+
+대조: x.md, brief.md, reel.json, 위 검수. 길이 280자 이하는 요청자가 확인했다.
+
+- 표시: "(Unofficial fan account · not sponsored · AI voice)"가 있다. 게시할 때 X `made_with_ai`를 켤 것. 통과.
+- 태그: @ZFN_official, 해시태그 2개, URL 없음. 통과.
+- "returns after 1,177 days": 브리프 9·10·20행과 맞다. 통과.
+- "Fought in the UFC, RIZIN and ONE": 브리프 11행과 맞다. 통과.
+- "Former #1 atomweight (Fight Matrix)": 브리프 11행은 "파이트 매트릭스 여자 아톰급 세계 1위 여러 차례"다. 순위 출처를 괄호로 밝혀 챔피언으로 읽히지 않는다. 원문보다 강하지 않다. 통과.
+- "Now: strawweight vs Kate Lotus, ZFN 05, Dec 19": 브리프 10·12·13행과 맞다. 통과.
+- **문제: "Last fight: ONE title bout, Sep 2023."** 실제 경기는 2023.9.29 ONE Fight Night 14 스탬프전, 잠정(interim) 아톰급 타이틀전이다(브리프 20행). 영어권 격투기 팬에게 "title bout"는 정식 타이틀전으로 읽히고, 체급도 빠졌다. 원문보다 강한 주장이라 보류한다.
+  - 고칠 방법: "Last fight: ONE interim atomweight title bout, Sep 2023."로 바꾼다(늘어나는 글자는 20자 정도라 280자 안).
+- 참고: 한국어 영상과 캡션도 "아톰급 타이틀전"이라고만 썼다. 이미 게시·예약된 건이라 이번 판정은 바꾸지 않지만, 다음 함서희 글부터는 "잠정"을 붙일 것.
+
+검수자는 초안을 직접 고치지 않았다. 위 한 줄을 고치면 통과로 본다.

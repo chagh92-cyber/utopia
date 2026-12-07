@@ -355,9 +355,14 @@
     "review": "passed (재검수 2026-12-06)",
     "buffer": {
       "youtube": "6b157aa40d042fd288c384d6",
-      "instagram": "6b157aa44fccdeeaa88aad99"
+      "instagram": "6b157aa44fccdeeaa88aad99",
+      "x": "6b16af258c7ac14f0dcbdaa4"
     },
-    "watch": "페레이라 바쿠 패배 이의 제기 결과가 바뀌면 방출 장면 수정"
+    "watch": "페레이라 바쿠 패배 이의 제기 결과가 바뀌면 방출 장면 수정",
+    "notes": [
+      "X 영어 캡션 게시 12/7 22:05(sent)",
+      "IG 예약을 당겨 12/7 22:02 즉시 게시"
+    ]
   },
   "rs-zfn05-16": {
     "status": "scheduled",
@@ -370,9 +375,14 @@
     "review": "passed (재검수 2026-12-06)",
     "buffer": {
       "youtube": "6b157aa5ea578d0eb9a96499",
-      "instagram": "6b157aa6c6ec56036c7a3f15"
+      "instagram": "6b157aa6c6ec56036c7a3f15",
+      "x": "6b16af2e4f61affd2002bea8"
     },
-    "watch": "페레이라 바쿠 패배 이의 제기 결과가 바뀌면 방출 장면 수정"
+    "watch": "페레이라 바쿠 패배 이의 제기 결과가 바뀌면 방출 장면 수정",
+    "notes": [
+      "X 영어 캡션 게시 12/7 22:05(sent)",
+      "IG 예약을 당겨 12/7 22:02 즉시 게시"
+    ]
   },
   "rs-zfn05-17": {
     "status": "published(ig)/scheduled(yt)",
@@ -388,8 +398,12 @@
     "review": "passed",
     "buffer": {
       "instagram": "6b16ad74fc1c5fcb1c3fa7b8",
-      "youtube": "6b16ad950ca02bf033a0e78c"
-    }
+      "youtube": "6b16ad950ca02bf033a0e78c",
+      "x": "6b16af380fbab4e7e1bbbb34"
+    },
+    "notes": [
+      "X 영어 캡션 게시 12/7 22:05(sent)"
+    ]
   },
   "rs-zfn05-18": {
     "status": "published(ig)/scheduled(yt)",
@@ -405,8 +419,12 @@
     "review": "passed",
     "buffer": {
       "instagram": "6b16ad7ffc1c5fcb1c3face4",
-      "youtube": "6b16ad96bdbc5be186d183a8"
-    }
+      "youtube": "6b16ad96bdbc5be186d183a8",
+      "x": "6b16af42ade6f29473fa5af5"
+    },
+    "notes": [
+      "X 영어 캡션 게시 12/7 22:05(sent)"
+    ]
   },
   "rs-zfn05-19": {
     "status": "published(ig)/scheduled(yt)",
@@ -422,7 +440,11 @@
     "review": "passed",
     "buffer": {
       "instagram": "6b16ad8aade6f29473f8bd7c",
-      "youtube": "6b16ad960ca02bf033a0e807"
-    }
+      "youtube": "6b16ad960ca02bf033a0e807",
+      "x": "6b16af4b67b5bdf13534505e"
+    },
+    "notes": [
+      "X 영어 캡션 게시 12/7 22:05(sent)"
+    ]
   }
 }

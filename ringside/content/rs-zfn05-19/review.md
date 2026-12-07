@@ -23,3 +23,19 @@
 9. 톤: hype 톤이고 존중을 지킨다. 통과.
 
 게시 전 확인: 이 판정은 지금의 reel.json을 기준으로 했다. 새로 렌더한 영상의 화면과 음성이 이 reel.json과 같은지 확인한 뒤 올릴 것.
+
+## X 영어 캡션 검수 (2026-12-07)
+
+판정: **passed**
+
+대조: x.md, brief.md, reel.json, 위 검수. 길이 280자 이하는 요청자가 확인했다.
+
+- 표시: "(Unofficial fan account · not sponsored · AI voice)"가 있다. 게시할 때 X `made_with_ai`를 켤 것. 통과.
+- 태그: @ZFN_official, 해시태그 2개, URL 없음. 통과.
+- "Ex-ONE heavyweight": 브리프 10행과 위 검수(ONE 공식 페이지, ESPN)와 맞다. 통과.
+- "goes for three straight in ZFN": 영상 장면 6·9의 "ZFN 2연승", "ZFN 3연승?"과 같은 주장이다. Sherdog에 Z-Fight Night 4(2026.5, 성준협 판정승)와 ZFN Origin 5(2026.8, 이나다 1R TKO승)가 이어져 있어 ZFN 단체 안에서 2연승이 맞다. "goes for"는 도전한다는 뜻이라 단정이 아니다. 통과.
+- "First-round TKO of Masashi Inada (RIZIN 1-1) in Aug 2026": 브리프 9·10행과 맞다. 시간은 쓰지 않았다. 통과.
+- "Next: Seung-jun Lee, ZFN 05, Dec 19, Incheon": 대진은 브리프 12행과 맞다.
+  - "Incheon"은 이 브리프에 없지만, 같은 대회의 rs-zfn05-17 브리프 13행(MK스포츠 12212936)에 인스파이어 아레나가 나오고 이 경기장은 인천 영종도에 있다. 통과.
+  - "Seung-jun Lee"는 국어의 로마자 표기법에 맞는 표기다. 다만 선수 본인이나 ZFN의 영문 표기는 확인하지 못했다(Sherdog 등에서도 찾지 못함). 이력을 쓰지 않는다는 브리프 6행의 방침은 지켰다. 차단 사유는 아니다. 권고: ZFN 공식 영문 대진표가 나오면 그 표기에 맞출 것.
+- 이름 표기: "Ji-won Kang"은 Sherdog·ESPN의 "Ji Won Kang", ONE의 "Kang Ji Won"과 같은 사람이다. 통과.

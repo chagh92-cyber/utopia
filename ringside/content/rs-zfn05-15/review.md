@@ -19,3 +19,21 @@
 9. 톤: 서사형 hype 톤이고 비하가 없다. 통과.
 
 게시 전 확인: 이 판정은 지금의 reel.json을 기준으로 했다. reel/voice-0.mp3 등 이전 렌더 산출물이 남아 있으니, 새로 렌더한 영상의 화면과 음성이 이 reel.json과 같은지 확인한 뒤 올릴 것.
+
+## X 영어 캡션 검수 (2026-12-07)
+
+판정: **held**
+
+대조: x.md, brief.md, reel.json, 위 검수. 길이 280자 이하는 요청자가 확인했다.
+
+- 표시: "(Unofficial fan account · not sponsored · AI voice)"가 있다. 게시할 때 X `made_with_ai`를 켤 것. 통과.
+- 태그: @ZFN_official, 해시태그 2개, URL 없음. 통과.
+- "Ex-Road FC MW champ": 브리프 9행과 맞다. 통과.
+- "Lost at Dana White's Contender Series (2025)": 브리프 10·11행(2025년 9월 DWCS, 패디 맥코리에게 판정패)과 맞다. 패배 방식을 뺀 것은 약하게 쓴 것이라 문제없다. 통과.
+- "ex-UFC #13 MW Michel Pereira": 브리프 17행(UFC 미들급 13위 출신)과 맞다. 통과.
+- **문제: "TKO'd Alex Aaron Pulliam"**. 상대 영문 이름이 틀렸다. Sherdog의 ZFN Z-Fight Night 4: Blood Moon(2026.5.9) 기록은 "Alex Polizzi"(3R 2:02 펀치 TKO)다. 한국어 "펄리지"는 Polizzi의 표기이고 "Pulliam"(풀리엄)은 다른 이름이다. 실존 인물 이름을 틀리게 쓰면 사실 오류라 보류한다.
+  - 고칠 방법: "TKO'd Alex Polizzi at ZFN 04."로 바꾼다(더 짧아져 280자 안). 브리프 12행에 영문 표기 "Alex Polizzi (Sherdog)"를 더해 둘 것.
+- 참고: Sherdog은 "In Su Hwang", ESPN은 "In Soo Hwang"으로 쓴다. "Hwang In-su"도 통용 표기라 그대로 둬도 된다.
+- 계속 유효: 페레이라 바쿠 패배 이의 제기 결과가 바뀌면 다시 볼 것.
+
+검수자는 초안을 직접 고치지 않았다. 위 한 줄을 고치면 통과로 본다.

@@ -21,3 +21,18 @@
 9. 톤: 비교형 hype 톤이고 균형이 있다. 통과.
 
 게시 전 확인: 이 판정은 지금의 reel.json을 기준으로 했다. reel/reel.mp4와 cover.png는 이전 렌더 결과다. 새로 렌더한 영상의 화면과 음성이 이 reel.json과 같은지, 장면 7에 "84kg·5분 3라운드"가 남아 있지 않은지 확인한 뒤 올릴 것.
+
+## X 영어 캡션 검수 (2026-12-07)
+
+판정: **passed**
+
+대조: x.md, brief.md, reel.json, 위 검수. 길이 280자 이하는 요청자가 확인했다.
+
+- 표시: "(Unofficial fan account · not sponsored · AI voice)"가 있다. 게시할 때 X `made_with_ai`를 켤 것. 통과.
+- 태그: @ZFN_official, 해시태그 2개, URL 없음. 통과.
+- "Hwang: 9-2, ex-Road FC MW champ": 브리프 9·11행과 맞다. 통과.
+- "Pereira: 10-6 in 16 UFC fights": 브리프 11행과 맞다. 통과.
+- "released July 2026 (per SI)": 브리프 14행(SI 등 2026.7 중순 방출 보도)과 맞다. "(per SI)"가 영상의 "보도가 있어요"와 같은 수준으로 한정해 원문보다 강하지 않다. 바쿠 패배를 빼고 방출만 적은 것도 사실을 더하지 않는다. 통과.
+- "Experience or momentum? ZFN 05 main event, Dec 19": 영상 장면 9의 "경험이냐, 흐름이냐", "ZFN 05 메인이벤트"와 같다. 통과.
+- 권고(차단 사유 아님): "released" 앞에 "UFC"를 넣으면("UFC-released" 또는 "released by UFC") 뜻이 더 분명하다. 280자 안에 들어간다.
+- 계속 유효: 페레이라 바쿠 패배 이의 제기 결과가 바뀌면 방출 줄을 다시 볼 것.
