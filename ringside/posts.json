@@ -373,5 +373,56 @@
       "instagram": "6b157aa6c6ec56036c7a3f15"
     },
     "watch": "페레이라 바쿠 패배 이의 제기 결과가 바뀌면 방출 장면 수정"
+  },
+  "rs-zfn05-17": {
+    "status": "published(ig)/scheduled(yt)",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "media_commit": "4540473dfe0bfac31bdae4db3d1ee4a33d568a82",
+    "campaign": "유튜브 위주 바이럴(12/7)",
+    "scheduled_at": {
+      "instagram": "게시 12/7 21:58",
+      "youtube": "2026-12-08T22:35+09:00"
+    },
+    "duration_s": 40.6,
+    "review": "passed",
+    "buffer": {
+      "instagram": "6b16ad74fc1c5fcb1c3fa7b8",
+      "youtube": "6b16ad950ca02bf033a0e78c"
+    }
+  },
+  "rs-zfn05-18": {
+    "status": "published(ig)/scheduled(yt)",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "media_commit": "4540473dfe0bfac31bdae4db3d1ee4a33d568a82",
+    "campaign": "유튜브 위주 바이럴(12/7)",
+    "scheduled_at": {
+      "instagram": "게시 12/7 21:58",
+      "youtube": "2026-12-09T13:05+09:00"
+    },
+    "duration_s": 42.6,
+    "review": "passed",
+    "buffer": {
+      "instagram": "6b16ad7ffc1c5fcb1c3face4",
+      "youtube": "6b16ad96bdbc5be186d183a8"
+    }
+  },
+  "rs-zfn05-19": {
+    "status": "published(ig)/scheduled(yt)",
+    "ai_label": true,
+    "voice": "ko-KR-Chirp3-HD-Algenib",
+    "media_commit": "4540473dfe0bfac31bdae4db3d1ee4a33d568a82",
+    "campaign": "유튜브 위주 바이럴(12/7)",
+    "scheduled_at": {
+      "instagram": "게시 12/7 21:58",
+      "youtube": "2026-12-09T18:05+09:00"
+    },
+    "duration_s": 45.3,
+    "review": "passed",
+    "buffer": {
+      "instagram": "6b16ad8aade6f29473f8bd7c",
+      "youtube": "6b16ad960ca02bf033a0e807"
+    }
   }
 }
