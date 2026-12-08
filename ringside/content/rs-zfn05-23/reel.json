@@ -1,0 +1,82 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "UFC 보너스 7번\n받은 쇼맨",
+      "seconds": 2.4,
+      "icon": "💰",
+      "say": "UFC에서 보너스만 일곱 번 받은 쇼맨이 한국에 와요.",
+      "body": "황인수의 상대"
+    },
+    {
+      "title": "UFC 16경기\n10승 6패",
+      "seconds": 2.8,
+      "icon": "🇧🇷",
+      "say": "미셸 페레이라. 이천십구 년 UFC에 들어와 열여섯 경기, 10승 6패.",
+      "kicker": "미셸 페레이라",
+      "body": "2019년 UFC 입성"
+    },
+    {
+      "title": "경기 후 보너스\n7번",
+      "seconds": 2.8,
+      "icon": "🏅",
+      "say": "SI 보도에 따르면 열여섯 경기에서 경기 후 보너스를 일곱 번 받았어요.",
+      "kicker": "SI 보도",
+      "body": "16경기 중"
+    },
+    {
+      "title": "미들급 13위\n웰터급 14위",
+      "seconds": 2.4,
+      "icon": "📈",
+      "say": "미들급 13위, 웰터급 14위까지 올랐죠.",
+      "kicker": "최고 순위"
+    },
+    {
+      "title": "샤라 마고메도프에게\n패배",
+      "seconds": 2.6,
+      "icon": "💔",
+      "say": "그런데 올해 6월 UFC 바쿠에서 샤라 마고메도프에게 졌어요.",
+      "kicker": "2026년 6월 · UFC 바쿠"
+    },
+    {
+      "title": "UFC 방출",
+      "seconds": 2.8,
+      "icon": "🚪",
+      "say": "그리고 7월, 약 7년 만에 UFC에서 방출됐다는 보도가 나왔어요.",
+      "kicker": "2026년 7월",
+      "body": "약 7년 만(보도: SI·agentmma)"
+    },
+    {
+      "title": "알렉스 페레이라도\n공개 비판",
+      "seconds": 3.2,
+      "icon": "🗣️",
+      "say": "이 경기를 두고 알렉스 페레이라가 공개적으로 비판했고, 미셸 페레이라는 판정 이의 제기에 나섰다는 보도도 있어요.",
+      "kicker": "논란",
+      "body": "판정 이의 제기 중(보도)"
+    },
+    {
+      "title": "ZFN 05\n메인이벤트",
+      "seconds": 2.6,
+      "icon": "🥊",
+      "say": "그런 그의 다음 무대가 ZFN 공오 메인이벤트. 상대는 황인수예요.",
+      "kicker": "다음 무대",
+      "body": "vs 황인수"
+    },
+    {
+      "title": "쇼맨 vs 황인수",
+      "seconds": 3,
+      "icon": "💬",
+      "say": "UFC 쇼맨 대 황인수. 승자를 댓글로 예측해 주세요.",
+      "kicker": "12월 19일(토) · 인천",
+      "body": "댓글로 승자 예측\n\n출처: SI, agentmma, heavy, 헤럴드경제"
+    }
+  ]
+}
