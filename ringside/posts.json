@@ -484,13 +484,13 @@
     }
   },
   "rs-zfn05-20": {
-    "status": "published(ig)/scheduled(x,yt)",
+    "status": "published(ig,x)/scheduled(yt)",
     "ai_label": true,
     "media_commit": "601b2cfca0e09b95766d6fa6ccf89ac26f07c825",
     "campaign": "최대 게시(12/7)",
     "scheduled_at": {
       "instagram": "게시 12/7 22:41",
-      "x": "2026-12-08T09:00+09:00 (즉시 게시 2회 오류 → 재예약)",
+      "x": "게시 12/8 09:01 (재예약분 정상 발송)",
       "youtube": "2026-12-10T18:10+09:00"
     },
     "duration_s": 44.4,
@@ -500,5 +500,24 @@
       "x": "6b16b7801479745dce584215",
       "youtube": "6b16b78755cdef4d6c394a09"
     }
+  },
+  "rs-zfn05-23": {
+    "status": "published(x)/sending(ig)/scheduled(yt)",
+    "ai_label": true,
+    "media_commit": "52cf2d689b6549a97ae4eb43e24cfdf988cae968",
+    "campaign": "유튜브 숏츠 위주(12/8)",
+    "scheduled_at": {
+      "instagram": "즉시 12/8 14:49",
+      "x": "게시 12/8 14:50",
+      "youtube": "2026-12-10T22:50+09:00"
+    },
+    "duration_s": 46.6,
+    "review": "passed(검수 3건 반영 후)",
+    "buffer": {
+      "instagram": "6b179a86a28b87b0a41ad994",
+      "x": "6b179a91eec48920d0ec1ee5",
+      "youtube": "6b179a86eec48920d0ec16aa"
+    },
+    "notes": "페레이라 이의 제기 결과가 바뀌면 장면 5·7과 캡션 재검토"
   }
 }
