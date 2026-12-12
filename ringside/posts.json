@@ -466,14 +466,14 @@
     }
   },
   "rs-zfn05-22": {
-    "status": "published(ig,x)/scheduled(yt)",
+    "status": "published(ig,x,yt)",
     "ai_label": true,
     "media_commit": "708b78dd3ab2f178227ffd524d52f6d463698f32",
     "campaign": "최대 게시(12/7)",
     "scheduled_at": {
       "instagram": "게시 12/7 22:36",
       "x": "게시 12/7 22:37(sent)",
-      "youtube": "2026-12-10T13:10+09:00"
+      "youtube": "12/10 13:10 예약분 Buffer 알 수 없는 오류 → 12/12 11:33 즉시 재게시 성공(https://www.youtube.com/watch?v=6iE-kCCTh7A)"
     },
     "duration_s": 53.9,
     "review": "passed(검수 반영 후)",
@@ -502,7 +502,7 @@
     }
   },
   "rs-zfn05-23": {
-    "status": "published(x)/sending(ig)/scheduled(yt)",
+    "status": "published(ig,x,yt)",
     "ai_label": true,
     "media_commit": "52cf2d689b6549a97ae4eb43e24cfdf988cae968",
     "campaign": "유튜브 숏츠 위주(12/8)",

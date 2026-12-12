@@ -1,0 +1,82 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "지면 끝,\n이기면 UFC?",
+      "seconds": 2.6,
+      "icon": "⚔️",
+      "say": "지면 끝, 이기면 UFC? 황인수의 단두대 매치예요.",
+      "body": "황인수의 단두대 매치"
+    },
+    {
+      "title": "로드FC\n미들급 챔피언",
+      "seconds": 2.8,
+      "icon": "🏆",
+      "say": "이천이십일 년 로드FC 미들급 챔피언. 작년 3월 1차 방어까지.",
+      "kicker": "2021년",
+      "body": "2025년 3월 1차 방어"
+    },
+    {
+      "title": "벨트를 내려놓고\nUFC 도전",
+      "seconds": 2.4,
+      "icon": "🎒",
+      "say": "그리고 벨트를 내려놓고 UFC에 도전했어요.",
+      "kicker": "결단"
+    },
+    {
+      "title": "UFC 컨텐더 시리즈\n판정패",
+      "seconds": 2.8,
+      "icon": "💔",
+      "say": "작년 9월 UFC 컨텐더 시리즈. 정찬성과 함께 갔지만 판정패.",
+      "kicker": "2025년 9월",
+      "body": "정찬성 동행"
+    },
+    {
+      "title": "3라운드\n펀치 TKO승",
+      "seconds": 2.8,
+      "icon": "👊",
+      "say": "올해 5월 ZFN 공사 메인이벤트에서 3라운드 펀치 TKO승으로 다시 일어섰죠.",
+      "kicker": "2026년 5월 · ZFN 04"
+    },
+    {
+      "title": "\"이게 마지막 도전\"",
+      "seconds": 2.8,
+      "icon": "🗣️",
+      "say": "정찬성 대표는 이번이 마지막 도전이라고 했어요. 이른바 단두대 매치.",
+      "kicker": "정찬성",
+      "body": "'단두대 매치'(보도)"
+    },
+    {
+      "title": "UFC 16경기\n미셸 페레이라",
+      "seconds": 2.8,
+      "icon": "🇧🇷",
+      "say": "상대는 UFC 열여섯 경기, 보너스만 일곱 번 받은 미셸 페레이라.",
+      "kicker": "상대",
+      "body": "보너스 7번(SI)"
+    },
+    {
+      "title": "인상적으로 이기면\nUFC 계약 가능성",
+      "seconds": 2.6,
+      "icon": "📝",
+      "say": "인상적으로 이기면 UFC 계약 가능성도 거론돼요.",
+      "kicker": "관측",
+      "body": "보도 기준"
+    },
+    {
+      "title": "황인수의\n마지막 기회",
+      "seconds": 2.8,
+      "icon": "💬",
+      "say": "황인수의 마지막 기회. 응원 한마디 남겨 주세요.",
+      "kicker": "12월 19일(토) · 인천",
+      "body": "응원 한마디 남겨 주세요\n\n출처: 네이트, UFC.com, 헤럴드경제, MK스포츠, SI"
+    }
+  ]
+}
