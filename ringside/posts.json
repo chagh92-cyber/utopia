@@ -519,5 +519,41 @@
       "youtube": "6b179a86eec48920d0ec16aa"
     },
     "notes": "페레이라 이의 제기 결과가 바뀌면 장면 5·7과 캡션 재검토"
+  },
+  "rs-zfn05-24": {
+    "status": "published(yt,x)/sending(ig)",
+    "ai_label": true,
+    "media_commit": "8dc8cc53e43495440f79dab7e1f4aead60bb856b",
+    "campaign": "유튜브 숏츠 위주(12/12, D-7)",
+    "scheduled_at": {
+      "youtube": "게시 12/12 18:10",
+      "instagram": "즉시 12/12 18:10",
+      "x": "게시 12/12 18:11"
+    },
+    "duration_s": 40.2,
+    "review": "passed(검수 반영 후)",
+    "buffer": {
+      "youtube": "6b1d0f83f30f22d706b84551",
+      "instagram": "6b1d0f986424bceeb209d5a3",
+      "x": "6b1d0fa5669944ad5fc45888"
+    }
+  },
+  "rs-zfn05-25": {
+    "status": "scheduled",
+    "ai_label": true,
+    "media_commit": "8dc8cc53e43495440f79dab7e1f4aead60bb856b",
+    "campaign": "유튜브 숏츠 위주(12/12)",
+    "scheduled_at": {
+      "instagram": "2026-12-12T21:05+09:00",
+      "x": "2026-12-12T21:10+09:00",
+      "youtube": "2026-12-13T12:00+09:00 (YT 하루 2건 한도로 다음 날)"
+    },
+    "duration_s": 47.5,
+    "review": "passed(검수 반영 후)",
+    "buffer": {
+      "instagram": "6b1d0fb1f30f22d706b85fe1",
+      "x": "6b1d0fb4eb81417f37fcd485",
+      "youtube": "6b1d0fc0bc9ba00e3258b60b"
+    }
   }
 }
