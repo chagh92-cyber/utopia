@@ -20,6 +20,8 @@
 //   "speakingRate": 1.12,                // 선택, 말 빠르기
 //   장면에 "image": "photos/a.jpg"(reel.json 기준 경로), "credit": "사진: ..." 를 넣으면 실사 배경(천천히 확대) + 출처 표기
 //   "style": "hype",                     // 선택: 충격 연출(제목 쾅, 화면 흔들림, 번쩍임, 속도선)
+//   "style": "cinema",                   // 선택: 영상미 강화(조명, 케이지, 입자, 그레인, 마스크 등장, 형광 강조, VS 화면, 효과음·비트). 아래 cinemaHtml 설명 참고
+//   "music": false,                      // 선택: cinema에서 효과음·배경 비트 끄기
 //   "scenes": [
 //     {
 //       "icon": "📺",                     // 선택. 이모지 그림(튀어나오며 등장, 둥실 움직임)
@@ -147,12 +149,157 @@ window.__seek = (t) => {
 </body></html>`;
 }
 
+
+// ── cinema 스타일: 영상미 강화(조명·케이지 실루엣·불씨 입자·필름 그레인·글자 마스크 등장·형광 강조·VS 분할 화면) ──
+// reel.json에 "style": "cinema"를 넣으면 쓴다. 장면 필드 추가:
+//   "big": "D-7"        배경에 크게 깔리는 글자(선택)
+//   제목/본문 안의 *단어*  강조색 형광펜으로 칠해진다
+//   "vs": { "left": {"name":"황인수","sub":"9승 2패","flag":"🇰🇷"}, "right": {...} }  좌우 대결 화면(선택)
+function cinemaHtml(spec, scene, index, total, duration, grainUrl) {
+  const isHex = (v) => /^#[0-9a-fA-F]{3,8}$/.test(v || '');
+  const bg = isHex(spec.bg) ? spec.bg : '#0b0d12';
+  const accent = isHex(spec.accent) ? spec.accent : '#f5b700';
+  const red = isHex(spec.accent2) ? spec.accent2 : '#c0392b';
+  const hook = index === 0;
+  const last = index === total - 1;
+  const mark = (t) => esc(t).replace(/\*(.+?)\*/g, '<b class="hl"><span>$1</span></b>');
+  const titleLines = String(scene.title).split('\n');
+  const bodyLines = scene.body ? String(scene.body).split('\n') : [];
+  const outAt = Math.max(0, duration - 0.2);
+  // 장면마다 고정된 무작위(같은 장면은 항상 같은 그림)
+  let seed = (index + 1) * 9973;
+  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const embers = Array.from({ length: 26 }, () => {
+    const x = Math.round(rnd() * W), sz = (2 + rnd() * 6).toFixed(1), d = (3 + rnd() * 5).toFixed(2), dl = (-rnd() * 8).toFixed(2), dx = Math.round((rnd() - 0.5) * 220);
+    return `<i style="left:${x}px;width:${sz}px;height:${sz}px;animation-duration:${d}s;animation-delay:${dl}s;--dx:${dx}px"></i>`;
+  }).join('');
+  const octa = (r) => {
+    const pts = Array.from({ length: 8 }, (_, k) => { const a = Math.PI / 8 + (k * Math.PI) / 4; return `${(500 + r * Math.cos(a)).toFixed(1)},${(500 + r * Math.sin(a)).toFixed(1)}`; }).join(' ');
+    return `<polygon points="${pts}"/>`;
+  };
+  const vs = scene.vs;
+  const side = (o, cls) => `<div class="side ${cls}"><div class="sflag">${esc(o.flag || '')}</div><div class="sname">${mark(o.name || '')}</div>${o.sub ? `<div class="ssub">${mark(o.sub)}</div>` : ''}</div>`;
+  return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
+${fontFaces()}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:${W}px;height:${H}px;overflow:hidden}
+body{background:${bg};color:#f6f6f8;font-family:"Pretendard","Noto Color Emoji",sans-serif;word-break:keep-all;overflow-wrap:anywhere;position:relative}
+.bgwrap{position:absolute;inset:-6%;animation:push ${duration}s linear both}
+@keyframes push{from{transform:scale(1.02) translateY(10px)}to{transform:scale(1.1) translateY(-20px)}}
+.grad{position:absolute;inset:0;background:radial-gradient(ellipse 80% 55% at 50% 38%,${accent}33 0%,transparent 60%),radial-gradient(ellipse 70% 50% at 85% 85%,${red}40 0%,transparent 65%),linear-gradient(180deg,#05060a 0%,${bg} 45%,#05060a 100%)}
+.beam{position:absolute;left:50%;top:-30%;width:1400px;height:2600px;margin-left:-700px;background:conic-gradient(from 180deg at 50% 0%,transparent 0deg,transparent 168deg,rgba(255,240,200,.16) 176deg,rgba(255,240,200,.28) 180deg,rgba(255,240,200,.16) 184deg,transparent 192deg);transform-origin:50% 0;animation:sweep ${Math.max(4, duration)}s ease-in-out both;filter:blur(6px)}
+@keyframes sweep{from{transform:rotate(-14deg)}to{transform:rotate(12deg)}}
+.cage{position:absolute;left:50%;top:44%;width:1500px;height:1500px;margin:-750px 0 0 -750px;opacity:.16;animation:spin 40s linear both}
+.cage svg{width:100%;height:100%}.cage polygon{fill:none;stroke:${accent};stroke-width:3}
+.cage polygon+polygon{stroke-width:1.5;stroke-dasharray:6 10}
+@keyframes spin{from{transform:rotate(${index * 9}deg) scale(.95)}to{transform:rotate(${index * 9 + 18}deg) scale(1.05)}}
+.big{position:absolute;left:-2%;right:-2%;top:30%;text-align:center;font-size:${scene.big && String(scene.big).length <= 3 ? 620 : 400}px;font-weight:800;line-height:1;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:3px ${accent}55;opacity:.9;white-space:nowrap;animation:bigin ${duration}s cubic-bezier(.1,.8,.2,1) both}
+@keyframes bigin{0%{transform:scale(1.35);opacity:0}12%{opacity:.9}100%{transform:scale(1);opacity:.75}}
+.embers i{position:absolute;bottom:-20px;border-radius:50%;background:radial-gradient(circle,#ffd27a 0%,${accent} 40%,transparent 70%);box-shadow:0 0 12px ${accent};animation:rise linear infinite}
+@keyframes rise{from{transform:translate(0,0);opacity:0}10%{opacity:.9}to{transform:translate(var(--dx),-${H + 80}px);opacity:0}}
+.grain{position:absolute;inset:-50%;background:url('${grainUrl}');opacity:.11;mix-blend-mode:overlay;animation:grain .5s steps(6) infinite;pointer-events:none}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-7%,4%)}40%{transform:translate(5%,-6%)}60%{transform:translate(-3%,8%)}80%{transform:translate(8%,2%)}100%{transform:translate(-5%,-3%)}}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,transparent 40%,rgba(0,0,0,.82) 100%);pointer-events:none}
+.bars{position:absolute;left:0;right:0;height:70px;background:#000}.bars.t{top:0}.bars.b{bottom:0}
+.wipe{position:absolute;inset:0;background:${accent};clip-path:polygon(0 0,0 0,0 100%,0 100%);animation:wipe .42s cubic-bezier(.7,0,.2,1) both;z-index:9}
+.wipe::after{content:"";position:absolute;inset:0;background:${red};clip-path:polygon(0 0,0 0,0 100%,0 100%);animation:wipe .42s cubic-bezier(.7,0,.2,1) .06s both}
+@keyframes wipe{0%{clip-path:polygon(0 0,0 0,-30% 100%,-30% 100%)}50%{clip-path:polygon(0 0,130% 0,100% 100%,-30% 100%)}100%{clip-path:polygon(130% 0,130% 0,100% 100%,100% 100%)}}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;animation:flash .35s ease-out .3s both;z-index:8;pointer-events:none;mix-blend-mode:overlay}
+@keyframes flash{0%{opacity:.55}100%{opacity:0}}
+.wrap{position:absolute;inset:0;padding:0 96px 0 84px;display:flex;flex-direction:column;animation:out .2s ease-in ${outAt}s forwards;z-index:5}
+@keyframes out{to{opacity:0;transform:scale(1.06);filter:blur(8px)}}
+.prog{margin-top:150px;height:8px;display:flex;gap:10px}
+.prog i{flex:1;border-radius:4px;background:rgba(255,255,255,.16);overflow:hidden}
+.prog i.done{background:${accent}}
+.prog i.now::after{content:"";display:block;height:100%;width:100%;background:${accent};transform-origin:left;animation:fill ${duration}s linear forwards;transform:scaleX(0)}
+@keyframes fill{to{transform:scaleX(1)}}
+.main{flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:${Math.round(H * 0.25)}px;animation:drift ${duration}s linear both}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.04)}}
+.icon{font-size:${hook ? 190 : 150}px;line-height:1;margin-bottom:34px;display:inline-block;filter:drop-shadow(0 0 30px ${accent}aa) drop-shadow(0 14px 18px rgba(0,0,0,.6));animation:pop .5s cubic-bezier(.2,1.6,.4,1) .28s both, float 2.6s ease-in-out .8s infinite alternate}
+@keyframes pop{from{transform:scale(0) rotate(-20deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+@keyframes float{to{transform:translateY(-16px) rotate(4deg)}}
+.kicker{align-self:flex-start;font-size:40px;font-weight:800;color:#0b0b0e;background:${accent};padding:10px 22px 12px;border-radius:6px;margin-bottom:30px;transform:skewX(-8deg);box-shadow:0 8px 30px ${accent}66;animation:kin .4s cubic-bezier(.2,1.2,.3,1) .34s both}
+@keyframes kin{from{opacity:0;transform:skewX(-8deg) translateX(-80px)}to{opacity:1;transform:skewX(-8deg)}}
+.title{font-size:${hook ? 116 : 92}px;font-weight:800;line-height:1.14;letter-spacing:-.04em;text-shadow:0 6px 30px rgba(0,0,0,.7)}
+.title .ln{display:block;overflow:hidden;padding:0 .04em .06em}
+.title .ln>span{display:inline-block;animation:rise2 .55s cubic-bezier(.15,.9,.25,1) both}
+@keyframes rise2{from{transform:translateY(110%) skewY(6deg);opacity:0}to{transform:none;opacity:1}}
+.hl{font-weight:inherit;position:relative;display:inline-block;color:#0b0b0e;padding:0 .12em;margin:0 -.04em}
+.hl::before{content:"";position:absolute;inset:.08em -.02em .02em;background:${accent};transform-origin:left;transform:scaleX(0) skewX(-6deg);animation:hl .45s cubic-bezier(.6,0,.2,1) ${hook ? '.45s' : '1s'} both;z-index:-1;box-shadow:0 0 40px ${accent}88}
+.hl>span{position:relative;color:#fff;animation:hlc .2s linear ${hook ? '.6s' : '1.15s'} both}
+@keyframes hlc{to{color:#0b0b0e}}
+@keyframes hl{to{transform:scaleX(1) skewX(-6deg)}}
+.body{margin-top:46px;font-size:50px;font-weight:700;line-height:1.5;color:#d9d9e2;letter-spacing:-.015em;border-left:8px solid ${accent};padding-left:28px}
+.body div{animation:up .45s cubic-bezier(.2,.9,.3,1) both}
+@keyframes up{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
+.foot{position:absolute;left:84px;bottom:${Math.round(H * 0.25) - 90}px;font-size:34px;font-weight:800;color:#fff;opacity:.85;letter-spacing:.01em}
+.foot::before{content:"";display:inline-block;width:16px;height:16px;border-radius:50%;background:${red};margin-right:12px;box-shadow:0 0 14px ${red};animation:rec 1s steps(2) infinite}
+@keyframes rec{50%{opacity:.2}}
+/* VS 화면 */
+.vs{position:absolute;inset:0;z-index:4}
+.vs .side{position:absolute;left:0;right:0;height:50%;display:flex;flex-direction:column;justify-content:center;padding:0 90px}
+.vs .l{top:0;background:linear-gradient(160deg,${red}dd,#2a0b0b 80%);clip-path:polygon(0 0,100% 0,100% 82%,0 100%);animation:inL .55s cubic-bezier(.2,1,.3,1) .2s both;padding-top:120px}
+.vs .r{bottom:0;background:linear-gradient(200deg,#1d4ed8dd,#08132e 80%);clip-path:polygon(0 18%,100% 0,100% 100%,0 100%);animation:inR .55s cubic-bezier(.2,1,.3,1) .3s both;align-items:flex-end;text-align:right;padding-bottom:${Math.round(H * 0.26)}px}
+@keyframes inL{from{transform:translateX(-110%)}to{transform:none}}
+@keyframes inR{from{transform:translateX(110%)}to{transform:none}}
+.sflag{font-size:120px;line-height:1;margin-bottom:18px}
+.sname{font-size:104px;font-weight:800;letter-spacing:-.04em;line-height:1.05;text-shadow:0 8px 30px rgba(0,0,0,.6)}
+.ssub{font-size:46px;font-weight:700;color:rgba(255,255,255,.85);margin-top:14px}
+.vsmark{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);font-size:230px;font-weight:800;font-style:italic;color:${accent};-webkit-text-stroke:6px #0b0b0e;text-shadow:0 0 60px ${accent},0 10px 0 #000;z-index:6;animation:vsin .4s cubic-bezier(.2,1.8,.4,1) .65s both}
+@keyframes vsin{from{transform:translate(-50%,-50%) scale(3) rotate(-20deg);opacity:0}to{transform:translate(-50%,-50%) scale(1) rotate(-8deg);opacity:1}}
+.vshead{position:absolute;left:84px;right:96px;top:190px;z-index:6;font-size:56px;font-weight:800;text-shadow:0 4px 20px #000;animation:up .4s ease-out 1s both}
+</style></head><body>
+<div class="bgwrap"><div class="grad"></div><div class="beam"></div><div class="cage"><svg viewBox="0 0 1000 1000">${octa(470)}${octa(400)}</svg></div>
+${scene.big ? `<div class="big">${esc(scene.big)}</div>` : ''}<div class="embers">${embers}</div></div>
+${vs ? `<div class="vs">${side(vs.left || {}, 'l')}${side(vs.right || {}, 'r')}</div><div class="vsmark">VS</div><div class="vshead">${mark(scene.kicker || '')}</div>` : ''}
+<div class="vig"></div><div class="grain"></div><div class="bars t"></div><div class="bars b"></div>
+<div class="wrap">
+<div class="prog">${Array.from({ length: total }, (_, i) => `<i class="${i < index ? 'done' : i === index ? 'now' : ''}"></i>`).join('')}</div>
+${vs ? '<div class="main"></div>' : `<div class="main">
+  ${scene.icon ? `<div><span class="icon">${esc(scene.icon)}</span></div>` : ''}
+  ${scene.kicker ? `<div class="kicker">${mark(scene.kicker)}</div>` : ''}
+  <div class="title">${titleLines.map((l, i) => `<span class="ln"><span style="animation-delay:${(hook ? -0.4 + i * 0.1 : 0.36 + i * 0.12).toFixed(2)}s">${mark(l)}</span></span>`).join('')}</div>
+  ${bodyLines.length ? `<div class="body">${bodyLines.map((l, i) => `<div style="animation-delay:${(0.75 + i * 0.22).toFixed(2)}s">${mark(l) || '&nbsp;'}</div>`).join('')}</div>` : ''}
+</div>`}
+<div class="foot">${esc(spec.brand)}</div>
+</div>
+${index > 0 ? '<div class="wipe"></div>' : ''}<div class="flash"></div>
+<script>
+window.__seek = (t) => { for (const a of document.getAnimations()) { a.pause(); a.currentTime = t * 1000; } };
+</script>
+</body></html>`;
+}
+
+// 효과음·배경 비트(직접 합성, 저작권 문제 없음)
+function buildSoundBed(outDir, durations) {
+  const total = durations.reduce((a, b) => a + b, 0);
+  const bpm = 96, beat = 60 / bpm;
+  const starts = []; let acc = 0; for (const d of durations) { starts.push(acc); acc += d; }
+  // 킥(낮은 음 하강) + 하이햇(잡음 짧게) + 낮은 드론
+  const kick = `0.9*sin(2*PI*(45+90*exp(-mod(t,${beat})*28))*mod(t,${beat}))*exp(-mod(t,${beat})*7)`;
+  const hat = `0.12*(random(0)*2-1)*exp(-mod(t+${beat / 2},${beat})*60)`;
+  const drone = `0.10*sin(2*PI*55*t)*(0.6+0.4*sin(2*PI*0.25*t))+0.05*sin(2*PI*82.4*t)`;
+  const bed = path.join(outDir, 'bed.wav');
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'lavfi', '-i', `aevalsrc='${kick}+${hat}+${drone}':s=44100:d=${total.toFixed(3)}`, '-af', 'lowpass=f=5000,afade=t=in:d=0.6,afade=t=out:st=' + Math.max(0, total - 1.2).toFixed(3) + ':d=1.2', '-ac', '2', bed]);
+  // 장면 전환 효과음: 휙(잡음 스윕) + 쿵(저음 하강)
+  const hit = path.join(outDir, 'hit.wav');
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'lavfi', '-i', `aevalsrc='0.5*(random(0)*2-1)*exp(-abs(t-0.12)*30)*lt(t,0.3)+1.0*sin(2*PI*(38+140*exp(-t*18))*t)*exp(-t*5)':s=44100:d=0.9`, '-af', 'lowpass=f=6000', '-ac', '2', hit]);
+  const inputs = ['-i', bed];
+  const parts = [];
+  starts.forEach((s, i) => { inputs.push('-i', hit); parts.push(`[${i + 1}]adelay=${Math.round(s * 1000)}|${Math.round(s * 1000)},volume=${i === 0 ? 0.5 : 0.32}[h${i}]`); });
+  const mix = path.join(outDir, 'sfx.wav');
+  const filter = `${parts.join(';')};[0]volume=0.16[b];[b]${starts.map((_, i) => `[h${i}]`).join('')}amix=inputs=${starts.length + 1}:normalize=0,alimiter=limit=0.9[o]`;
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...inputs, '-filter_complex', filter, '-map', '[o]', '-t', total.toFixed(3), mix]);
+  fs.rmSync(bed, { force: true }); fs.rmSync(hit, { force: true });
+  return mix;
+}
+
 function probeSeconds(file) {
   const out = execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', file]).toString();
   return parseFloat(out);
 }
 
-const sayText = (s) => s.say || [s.title.replace('{n}', s.count ? String(s.count.to) : ''), s.body || ''].join('. ').replace(/\n/g, ', ');
+const sayText = (s) => s.say || [s.title.replace('{n}', s.count ? String(s.count.to) : ''), s.body || ''].join('. ').replace(/\n/g, ', ').replace(/\*/g, '');
 
 async function main() {
   const input = process.argv[2];
@@ -204,6 +351,9 @@ async function main() {
   const write = (buf) => new Promise((res) => (ff.stdin.write(buf) ? res() : ff.stdin.once('drain', res)));
 
   const tmp = path.join(outDir, '.render.html');
+  const cinema = spec.style === 'cinema';
+  const grain = path.join(outDir, '.grain.png');
+  if (cinema) execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'lavfi', '-i', 'color=c=gray:s=512x512', '-vf', 'noise=alls=90:allf=u', '-frames:v', '1', grain]);
   const { chromium } = require('playwright');
   const browser = await chromium.launch();
   const overflowed = [];
@@ -211,7 +361,7 @@ async function main() {
     const page = await browser.newPage({ viewport: { width: W, height: H } });
     for (let i = 0; i < spec.scenes.length; i++) {
       const d = durations[i];
-      fs.writeFileSync(tmp, sceneHtml(spec, spec.scenes[i], i, spec.scenes.length, d));
+      fs.writeFileSync(tmp, cinema ? cinemaHtml(spec, spec.scenes[i], i, spec.scenes.length, d, pathToFileURL(grain).href) : sceneHtml(spec, spec.scenes[i], i, spec.scenes.length, d));
       await page.goto(pathToFileURL(tmp).href);
       await page.evaluate(() => document.fonts.ready);
       await page.evaluate((t) => window.__seek(t), d - 0.3);
@@ -234,6 +384,7 @@ async function main() {
     ff.stdin.end();
     await browser.close();
     fs.rmSync(tmp, { force: true });
+    fs.rmSync(grain, { force: true });
   }
   await ffDone;
   if (overflowed.length) {
@@ -253,8 +404,17 @@ async function main() {
     fs.writeFileSync(list, pads.map((p) => `file '${p}'`).join('\n'));
     const track = path.join(outDir, 'voice.wav');
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', track]);
-    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', silent, '-i', track, '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k',
-      '-shortest', '-movflags', '+faststart', out]);
+    if (cinema && spec.music !== false) {
+      const sfx = buildSoundBed(outDir, durations);
+      // 해설이 나올 때 배경을 눌러(사이드체인) 목소리가 잘 들리게 한다.
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', silent, '-i', track, '-i', sfx, '-filter_complex',
+        '[1]asplit=2[v][sc];[2][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=300[d];[v]volume=1.15[vv];[vv][d]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]',
+        '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
+      fs.rmSync(sfx, { force: true });
+    } else {
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', silent, '-i', track, '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k',
+        '-shortest', '-movflags', '+faststart', out]);
+    }
     for (const p of [...pads, list, track, ...audio.map((a) => a.file)]) fs.rmSync(p, { force: true });
   } else {
     // 인스타그램이 무음 트랙 없는 영상도 받지만, 일부 플레이어 호환을 위해 무음 오디오를 붙인다.
