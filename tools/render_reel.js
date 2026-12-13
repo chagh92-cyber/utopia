@@ -229,8 +229,9 @@ body{background:${bg};color:#f6f6f8;font-family:"Pretendard","Noto Color Emoji",
 .hl>span{position:relative;color:#fff;animation:hlc .2s linear ${hook ? '.6s' : '1.15s'} both}
 @keyframes hlc{to{color:#0b0b0e}}
 @keyframes hl{to{transform:scaleX(1) skewX(-6deg)}}
-.body{margin-top:46px;font-size:50px;font-weight:700;line-height:1.5;color:#d9d9e2;letter-spacing:-.015em;border-left:8px solid ${accent};padding-left:28px}
+.body{animation:bfade .25s ease-out ${hook ? '.3s' : '.7s'} both;margin-top:46px;font-size:50px;font-weight:700;line-height:1.5;color:#d9d9e2;letter-spacing:-.015em;border-left:8px solid ${accent};padding-left:28px}
 .body div{animation:up .45s cubic-bezier(.2,.9,.3,1) both}
+@keyframes bfade{from{opacity:0}to{opacity:1}}
 @keyframes up{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
 .foot{position:absolute;left:84px;bottom:${Math.round(H * 0.25) - 90}px;font-size:34px;font-weight:800;color:#fff;opacity:.85;letter-spacing:.01em}
 .foot::before{content:"";display:inline-block;width:16px;height:16px;border-radius:50%;background:${red};margin-right:12px;box-shadow:0 0 14px ${red};animation:rec 1s steps(2) infinite}
