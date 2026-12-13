@@ -555,5 +555,59 @@
       "x": "6b1d0fb4eb81417f37fcd485",
       "youtube": "6b1d0fc0bc9ba00e3258b60b"
     }
+  },
+  "rs-zfn05-26": {
+    "status": "published(x)/sending(ig)/manual(yt: Muse)",
+    "ai_label": true,
+    "media_commit": "4430548477e0e831397b35d9b7ba3844a16a85bc",
+    "duration_s": 29.4,
+    "review": "passed(검수 반영 후)",
+    "scheduled_at": {
+      "instagram": "즉시 12/13 11:21",
+      "x": "게시 12/13 11:21",
+      "youtube": "사용자 Muse 업로드(ringside/muse/2026-12-13.md)"
+    },
+    "buffer": {
+      "instagram": "6b1e0113cc218f1d977c11f6",
+      "x": "6b1e011ebee0e9daaeb4d9d2"
+    }
+  },
+  "rs-zfn05-27": {
+    "status": "held",
+    "review": "held: 'U23 세계선수권 금메달' 1차 기록 미확인, 게시 안 함",
+    "notes": "rs-zfn05-20(게시됨)도 같은 보도 기반 표현 — 사용자 판단 필요"
+  },
+  "rs-zfn05-28": {
+    "status": "scheduled(ig,x)/manual(yt: Muse)",
+    "ai_label": true,
+    "media_commit": "4430548477e0e831397b35d9b7ba3844a16a85bc",
+    "duration_s": 30.0,
+    "review": "passed",
+    "scheduled_at": {
+      "instagram": "2026-12-13T15:00+09:00",
+      "x": "2026-12-13T15:05+09:00",
+      "youtube": "사용자 Muse 업로드"
+    },
+    "buffer": {
+      "instagram": "6b1e01252efac0defcef47fb",
+      "x": "6b1e01254e5641fbcc973bf9"
+    }
+  },
+  "rs-zfn05-29": {
+    "status": "scheduled",
+    "ai_label": true,
+    "media_commit": "4430548477e0e831397b35d9b7ba3844a16a85bc",
+    "duration_s": 25.7,
+    "review": "passed",
+    "scheduled_at": {
+      "youtube": "2026-12-13T19:00+09:00",
+      "instagram": "2026-12-13T19:05+09:00",
+      "x": "2026-12-13T19:10+09:00"
+    },
+    "buffer": {
+      "youtube": "6b1e0112cc218f1d977c10ae",
+      "instagram": "6b1e01264e5641fbcc973bfa",
+      "x": "6b1e0127bee0e9daaeb4dd47"
+    }
   }
 }
