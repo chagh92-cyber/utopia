@@ -1,0 +1,60 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "황인수 vs 페레이라\n당신의 선택은?",
+      "seconds": 2.6,
+      "icon": "⚖️",
+      "say": "황인수 대 미셸 페레이라. 당신의 선택은?",
+      "body": "ZFN 05 메인이벤트"
+    },
+    {
+      "title": "통산 9승 2패",
+      "seconds": 2.8,
+      "icon": "🔴",
+      "say": "황인수. 통산 9승 2패, 전 로드FC 미들급 챔피언.",
+      "kicker": "🇰🇷 황인수",
+      "body": "전 로드FC 미들급 챔피언"
+    },
+    {
+      "title": "ZFN 04\n3라운드 펀치 TKO승",
+      "seconds": 2.6,
+      "icon": "👊",
+      "say": "올해 5월 ZFN 공사에서 3라운드 펀치 TKO승.",
+      "kicker": "🇰🇷 최근",
+      "body": "2026년 5월"
+    },
+    {
+      "title": "UFC 16경기\n10승 6패",
+      "seconds": 3,
+      "icon": "🔵",
+      "say": "미셸 페레이라. UFC 열여섯 경기 10승 6패, 미들급 13위까지 올랐던 파이터.",
+      "kicker": "🇧🇷 미셸 페레이라",
+      "body": "미들급 13위·웰터급 14위 출신"
+    },
+    {
+      "title": "UFC 경기 후\n보너스 7번",
+      "seconds": 2.4,
+      "icon": "💰",
+      "say": "UFC에서 경기 후 보너스만 일곱 번 받았어요.",
+      "kicker": "🇧🇷 특징",
+      "body": "SI 보도"
+    },
+    {
+      "title": "황인수? 페레이라?",
+      "seconds": 2.8,
+      "icon": "💬",
+      "say": "황인수냐 페레이라냐. 댓글에 이름 하나만 남겨 주세요.",
+      "kicker": "12월 19일(토) · 메인이벤트",
+      "body": "댓글에 이름 하나만!\n\n출처: 헤럴드경제, MK스포츠, SI"
+    }
+  ]
+}

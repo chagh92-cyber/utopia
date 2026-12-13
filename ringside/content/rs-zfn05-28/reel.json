@@ -1,0 +1,60 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "hype",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "UFC 출신을\n두 번 이겼다",
+      "seconds": 2.6,
+      "icon": "🇰🇷",
+      "say": "UFC 출신을 두 번 이긴 정찬성의 제자가 있어요.",
+      "body": "정찬성의 제자 장윤성"
+    },
+    {
+      "title": "사토 다카시",
+      "seconds": 3,
+      "icon": "1️⃣",
+      "say": "첫 번째, UFC 웰터급 일곱 경기에 나섰던 사토 다카시에게 판정승.",
+      "kicker": "2024년 12월 · ZFN",
+      "body": "UFC 웰터급 7경기 출전 · 판정승"
+    },
+    {
+      "title": "아베 다이치",
+      "seconds": 3,
+      "icon": "2️⃣",
+      "say": "두 번째, UFC 출신 아베 다이치에게 승리. 한일전 2연승이에요.",
+      "kicker": "2025년 4월 · ZFN 오리진 1",
+      "body": "UFC 1승 2패 출신 · 승리"
+    },
+    {
+      "title": "기노시타 유사쿠",
+      "seconds": 3,
+      "icon": "3️⃣",
+      "say": "그리고 세 번째 상대, 2023년 UFC에 나섰던 일본의 기노시타 유사쿠.",
+      "kicker": "ZFN 05 · 웰터급",
+      "body": "2023년 UFC 출전"
+    },
+    {
+      "title": "코리안좀비MMA",
+      "seconds": 2.4,
+      "icon": "🧟",
+      "say": "코리안좀비 MMA 소속, 정찬성 대표의 제자죠.",
+      "kicker": "소속",
+      "body": "정찬성 대표의 제자"
+    },
+    {
+      "title": "세 번째 한일전,\n결과는?",
+      "seconds": 2.8,
+      "icon": "💬",
+      "say": "UFC 출신과 세 번째 한일전. 결과는? 댓글로 예측해 주세요.",
+      "kicker": "12월 19일(토) · 인천",
+      "body": "댓글로 예측해 주세요\n\n출처: MK스포츠, 네이트, Sherdog"
+    }
+  ]
+}
