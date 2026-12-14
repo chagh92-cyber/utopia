@@ -573,9 +573,23 @@
     }
   },
   "rs-zfn05-27": {
-    "status": "passed",
-    "review": "passed(UWW 2017.11.22로 사실 확인 후 수정 반영)",
-    "notes": "게시된 박찬수 글 8개도 사실 확인됨, 수정 불필요"
+    "status": "scheduled",
+    "review": "passed",
+    "notes": "게시된 박찬수 글 8개도 사실 확인됨, 수정 불필요",
+    "ai_label": true,
+    "media_commit": "82362d144f310d36095bf36015a2b43ad9a96dca",
+    "duration_s": 32.1,
+    "scheduled_at": {
+      "youtube": "2026-12-14T12:10+09:00",
+      "instagram": "2026-12-14T09:33+09:00(shareNow)",
+      "x": "2026-12-14T10:05+09:00"
+    },
+    "buffer": {
+      "youtube": "6b1f393b409ff95798a0e436",
+      "instagram": "6b1f39475764005428ad5ef5",
+      "x": "6b1f3956409ff95798a0e91f"
+    },
+    "note": "YT shareNow hit daily limit (rolling 24h) -> rescheduled 12:10"
   },
   "rs-zfn05-28": {
     "status": "scheduled(ig,x)/manual(yt: Muse)",

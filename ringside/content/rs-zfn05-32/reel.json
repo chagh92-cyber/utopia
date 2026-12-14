@@ -1,0 +1,87 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "*5일* 뒤\n인천이 터진다",
+      "seconds": 2.4,
+      "icon": "⏳",
+      "say": "오 일 뒤, 인천이 터집니다.",
+      "body": "ZFN 05",
+      "big": "D-5"
+    },
+    {
+      "title": "황인수 vs 미셸 페레이라",
+      "kicker": "메인이벤트 · 미들급",
+      "vs": {
+        "left": {
+          "flag": "🇰🇷",
+          "name": "황인수",
+          "sub": "전 로드FC 챔피언"
+        },
+        "right": {
+          "flag": "🇧🇷",
+          "name": "미셸 페레이라",
+          "sub": "UFC 16경기"
+        }
+      },
+      "say": "메인이벤트. 전 로드FC 챔피언 황인수 대 UFC 열여섯 경기의 미셸 페레이라.",
+      "seconds": 3.2
+    },
+    {
+      "title": "ZFN *첫 벨트*",
+      "seconds": 2.6,
+      "icon": "🏆",
+      "say": "ZFN 첫 벨트. 초대 페더급 타이틀전, 박찬수 대 헤이날도 엑손.",
+      "kicker": "초대 페더급 타이틀전",
+      "body": "박찬수 vs 헤이날도 엑손"
+    },
+    {
+      "title": "*1,177일* 만의 복귀",
+      "seconds": 2.6,
+      "icon": "🔥",
+      "say": "천백칠십칠 일 만에 돌아온 함서희, 상대는 케이트 로터스.",
+      "kicker": "스트로급",
+      "body": "함서희 vs 케이트 로터스"
+    },
+    {
+      "title": "UFC 출신과\n*한일전*",
+      "seconds": 2.6,
+      "icon": "🇰🇷🇯🇵",
+      "say": "정찬성의 제자 장윤성은 UFC 출신 기노시타 유사쿠와 한일전.",
+      "kicker": "웰터급",
+      "body": "장윤성 vs 기노시타 유사쿠"
+    },
+    {
+      "title": "ZFN *3연승* 도전",
+      "seconds": 2.4,
+      "icon": "💥",
+      "say": "헤비급 강지원은 ZFN 삼연승에 도전해요.",
+      "kicker": "헤비급",
+      "body": "강지원 vs 이승준"
+    },
+    {
+      "title": "인스파이어 아레나",
+      "seconds": 3.2,
+      "icon": "📺",
+      "say": "십이월 십구일 토요일 인스파이어 아레나. 오후 세 시 치지직 무료 생중계, 여섯 시 메인카드는 UFC 파이트 패스.",
+      "kicker": "12월 19일(토)",
+      "body": "15:00 치지직 무료 · 18:00 UFC Fight Pass"
+    },
+    {
+      "title": "가장 기대되는\n*경기는?*",
+      "seconds": 2.6,
+      "icon": "💬",
+      "say": "가장 기대되는 경기, 댓글로 골라 주세요.",
+      "kicker": "D-5",
+      "body": "댓글로 골라 주세요\n\n출처: ZFN 공식 안내, 헤럴드경제, MK스포츠, 네이트"
+    }
+  ]
+}

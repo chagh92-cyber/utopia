@@ -1,0 +1,70 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "원챔피언십 4승도\n*KO*",
+      "seconds": 2.6,
+      "icon": "💥",
+      "say": "원챔피언십 네 번째 승리도 KO로 끝낸 헤비급.",
+      "body": "강지원",
+      "big": "KO"
+    },
+    {
+      "title": "*1라운드* TKO",
+      "seconds": 3,
+      "icon": "🥊",
+      "say": "올해 팔월 ZFN 오리진 공오, 이나다 마사시를 그라운드 앤드 파운드로 일 라운드 TKO.",
+      "kicker": "2026년 8월 · ZFN 오리진 05",
+      "body": "이나다 마사시 상대 · 그라운드 앤드 파운드"
+    },
+    {
+      "title": "ZFN *2연승*",
+      "seconds": 2.6,
+      "icon": "📈",
+      "say": "라이진 일승 일패의 이나다를 꺾고 ZFN 이연승.",
+      "kicker": "결과",
+      "body": "상대 이나다: 라이진 1승 1패"
+    },
+    {
+      "title": "8월 'ZFN 오리진 05'\n≠ 12월 'ZFN 05'",
+      "seconds": 2.8,
+      "icon": "⚠️",
+      "say": "헷갈리지 마세요. 팔월은 ZFN 오리진, 이번 십이월은 ZFN 공오.",
+      "kicker": "헷갈리지 마세요"
+    },
+    {
+      "title": "강지원 vs 이승준",
+      "kicker": "ZFN 05 헤비급",
+      "vs": {
+        "left": {
+          "flag": "🇰🇷",
+          "name": "강지원",
+          "sub": "원챔피언십 출신"
+        },
+        "right": {
+          "flag": "🇰🇷",
+          "name": "이승준",
+          "sub": "헤비급"
+        }
+      },
+      "say": "이번 상대는 헤비급 이승준.",
+      "seconds": 2.4
+    },
+    {
+      "title": "ZFN *3연승*?",
+      "seconds": 2.8,
+      "icon": "💬",
+      "say": "강지원의 ZFN 삼연승, 가능할까요? 댓글로 예측해 주세요.",
+      "kicker": "12월 19일(토) · 인천",
+      "body": "댓글로 승자 예측\n\n출처: MK스포츠, 무진, 싱글리스트, ZFN 공식 안내"
+    }
+  ]
+}
