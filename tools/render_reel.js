@@ -126,7 +126,7 @@ ${scene.image ? `<div class="photo" style="background-image:url('${scene.imageUr
 ${spec.notice ? `<div class="notice">${esc(spec.notice)}</div>` : ''}
 <div class="prog">${Array.from({ length: total }, (_, i) => `<i class="${i < index ? 'done' : i === index ? 'now' : ''}"></i>`).join('')}</div>
 <div class="main">
-  ${scene.icon ? `<div><span class="icon">${esc(scene.icon)}</span></div>` : ''}
+  ${scene.icon && !scene.art ? `<div><span class="icon">${esc(scene.icon)}</span></div>` : ''}
   ${scene.kicker ? `<div class="kicker">${esc(scene.kicker)}</div>` : ''}
   <div class="title">${titleHtml}</div>
   ${bodyLines.length ? `<div class="body">${bodyLines.map((l, i) => `<div style="animation-delay:${(0.55 + i * 0.28).toFixed(2)}s">${esc(l) || '&nbsp;'}</div>`).join('')}</div>` : ''}
@@ -155,6 +155,53 @@ window.__seek = (t) => {
 //   "big": "D-7"        배경에 크게 깔리는 글자(선택)
 //   제목/본문 안의 *단어*  강조색 형광펜으로 칠해진다
 //   "vs": { "left": {"name":"황인수","sub":"9승 2패","flag":"🇰🇷"}, "right": {...} }  좌우 대결 화면(선택)
+
+// ── 선수별 그래픽(코드로 그리는 네온 라인 일러스트, 실존 인물 얼굴·공식 이미지 없음) ──
+// 장면에 "art": {"type": ..., ...}를 넣으면 화면 아래쪽에 그려진다(아이콘 대신).
+//   medal   {label, sub}          메달(예: label "U23", sub "GOLD")
+//   belt    {label}               챔피언 벨트(가운데 판에 글자)
+//   counter {to, unit, label}     숫자가 0부터 올라가는 달력(출처 있는 숫자만)
+//   fist    {label}               주먹 + 충격 파열(예: "KO")
+//   scale   {label}               체급 저울
+//   stages  {items:["UFC",...]}   무대 기둥이 차례로 솟음
+//   rank    {label}               막대그래프 맨 위 1위
+//   streak  {items:["W","W","?"]} 연승 도장
+//   fighter {label}               파이팅 자세 실루엣(얼굴 없음)
+//   duo     {left, right}         마주 선 두 실루엣
+function artSvg(art, accent, red) {
+  const e = (t) => esc(String(t == null ? '' : t));
+  const L = (d, extra = '') => `<path class="dr" pathLength="1" d="${d}" ${extra}/>`;
+  const T = (x, y, t, size, cls = 'at', anchor = 'middle') => `<text class="${cls}" x="${x}" y="${y}" font-size="${size}" text-anchor="${anchor}">${e(t)}</text>`;
+  const figure = (x, flip, col) => `<g class="fig" transform="translate(${x},0) scale(${flip ? -1 : 1},1)" style="stroke:${col}">
+    <circle class="dr" pathLength="1" cx="0" cy="70" r="34"/>
+    ${L('M0 108 L-10 240')}${L('M-2 130 L55 160 L88 112')}<circle class="dr" pathLength="1" cx="96" cy="100" r="17"/>
+    ${L('M-2 130 L-45 170 L5 150')}${L('M-10 240 L-58 330 L-74 420')}${L('M-10 240 L42 330 L68 420')}</g>`;
+  switch (art.type) {
+    case 'medal': return `${L('M430 20 L500 200 L570 20', `style="stroke:${red}"`)}${L('M470 20 L500 110 L530 20', `style="stroke:${red}"`)}
+      <circle class="dr" pathLength="1" cx="500" cy="300" r="130"/><circle class="dr d2" pathLength="1" cx="500" cy="300" r="100"/>
+      ${T(500, 322, art.label || '', 74)}${art.sub ? T(500, 482, art.sub, 46, 'as') : ''}<g class="spark">${[0, 1, 2, 3, 4, 5].map((k) => { const a = k * Math.PI / 3; return L(`M${500 + 155 * Math.cos(a)} ${300 + 155 * Math.sin(a)} L${500 + 185 * Math.cos(a)} ${300 + 185 * Math.sin(a)}`); }).join('')}</g>`;
+    case 'belt': return `${L('M60 210 Q500 150 940 210 L940 330 Q500 270 60 330 Z')}
+      ${L('M330 140 L670 140 L700 240 L670 400 L330 400 L300 240 Z', `class="dr d2" style="fill:${accent}22"`)}
+      <circle class="dr d2" pathLength="1" cx="160" cy="265" r="40"/><circle class="dr d2" pathLength="1" cx="840" cy="265" r="40"/>
+      ${T(500, 292, art.label || 'CHAMP', 76)}`;
+    case 'counter': { const n = parseInt(art.to, 10) || 0; return `${L('M250 60 L750 60 L750 440 L250 440 Z')}${L('M250 140 L750 140', 'class="dr d2"')}
+      ${L('M330 30 L330 90', 'class="dr d2"')}${L('M670 30 L670 90', 'class="dr d2"')}
+      <foreignObject x="250" y="150" width="500" height="200"><div xmlns="http://www.w3.org/1999/xhtml" class="cnt" style="--to:${n}"></div></foreignObject>
+      ${T(500, 410, art.unit || '', 52, 'as')}${art.label ? T(500, 112, art.label, 40, 'ak') : ''}`; }
+    case 'fist': return `<g class="burst">${Array.from({ length: 12 }, (_, k) => { const a = k * Math.PI / 6; return L(`M${500 + 150 * Math.cos(a)} ${240 + 150 * Math.sin(a)} L${500 + 260 * Math.cos(a)} ${240 + 260 * Math.sin(a)}`, `style="stroke:${k % 2 ? red : accent}"`); }).join('')}</g>
+      ${L('M410 180 Q410 130 455 130 L560 130 Q600 130 600 175 L600 300 Q600 350 550 350 L450 350 Q410 350 410 300 Z', `style="fill:#0b0b0e"`)}${L('M455 130 L455 220 M505 130 L505 220 M555 130 L555 220', 'class="dr d2"')}${L('M410 260 L520 260 Q545 260 545 235', 'class="dr d2"')}
+      ${art.label ? T(500, 470, art.label, 80) : ''}`;
+    case 'scale': return `${L('M500 60 L500 400 M380 420 L620 420')}${L('M200 140 L800 140', 'class="dr swing"')}
+      ${L('M200 140 L140 290 L260 290 Z M800 140 L740 290 L860 290 Z', 'class="dr d2 swing"')}<circle class="dr" pathLength="1" cx="500" cy="60" r="18"/>
+      ${art.label ? T(500, 250, art.label, 60) : ''}`;
+    case 'stages': { const it = (art.items || []).slice(0, 4), n = it.length || 1, w = 800 / n; return it.map((t, k) => { const x = 100 + k * w + 20, h = 170 + k * 70; return `<g class="rise" style="animation-delay:${(0.5 + k * 0.25).toFixed(2)}s"><rect class="dr" pathLength="1" x="${x}" y="${440 - h}" width="${w - 40}" height="${h}" style="fill:${accent}${k === n - 1 ? '33' : '14'}"/>${T(x + (w - 40) / 2, 440 - h - 22, t, 54)}</g>`; }).join('') + L('M80 440 L920 440'); }
+    case 'rank': return [0.35, 0.55, 0.45, 1].map((v, k) => { const x = 170 + k * 180, h = 330 * v; return `<rect class="dr gro${k === 3 ? ' top' : ''}" pathLength="1" x="${x}" y="${420 - h}" width="120" height="${h}" style="animation-delay:${(0.4 + k * 0.15).toFixed(2)}s"/>`; }).join('') + T(770, 60, '#1', 80) + (art.label ? T(500, 490, art.label, 44, 'as') : '') + L('M120 420 L900 420');
+    case 'streak': { const it = (art.items || ['W', 'W', '?']).slice(0, 4), n = it.length; return it.map((t, k) => { const x = 500 + (k - (n - 1) / 2) * 230; return `<g class="stamp" style="animation-delay:${(0.5 + k * 0.3).toFixed(2)}s;transform-origin:${x}px 240px"><rect x="${x - 95}" y="145" width="190" height="190" rx="22" style="fill:${t === '?' ? '#0b0b0e' : accent};stroke:${accent};stroke-width:8"/>${T(x, 280, t, 120, t === '?' ? 'at' : 'aw')}</g>`; }).join('') + (art.label ? T(500, 450, art.label, 46, 'as') : ''); }
+    case 'duo': return `${figure(300, false, red)}${figure(700, true, '#3b82f6')}${T(300, 478, art.left || '', 46, 'as')}${T(700, 478, art.right || '', 46, 'as')}<g class="spark">${L('M480 140 L520 200 M520 140 L480 200')}</g>`;
+    case 'fighter': default: return `${figure(500, false, accent)}${art.label ? T(500, 478, art.label, 46, 'as') : ''}`;
+  }
+}
+
 function cinemaHtml(spec, scene, index, total, duration, grainUrl) {
   const isHex = (v) => /^#[0-9a-fA-F]{3,8}$/.test(v || '');
   const bg = isHex(spec.bg) ? spec.bg : '#0b0d12';
@@ -213,7 +260,7 @@ body{background:${bg};color:#f6f6f8;font-family:"Pretendard","Noto Color Emoji",
 .prog i.done{background:${accent}}
 .prog i.now::after{content:"";display:block;height:100%;width:100%;background:${accent};transform-origin:left;animation:fill ${duration}s linear forwards;transform:scaleX(0)}
 @keyframes fill{to{transform:scaleX(1)}}
-.main{flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:${Math.round(H * 0.25)}px;animation:drift ${duration}s linear both}
+.main{flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:${Math.round(H * (scene.art ? 0.5 : 0.25))}px;animation:drift ${duration}s linear both}
 @keyframes drift{from{transform:scale(1)}to{transform:scale(1.04)}}
 .icon{font-size:${hook ? 190 : 150}px;line-height:1;margin-bottom:34px;display:inline-block;filter:drop-shadow(0 0 30px ${accent}aa) drop-shadow(0 14px 18px rgba(0,0,0,.6));animation:pop .5s cubic-bezier(.2,1.6,.4,1) .28s both, float 2.6s ease-in-out .8s infinite alternate}
 @keyframes pop{from{transform:scale(0) rotate(-20deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
@@ -236,6 +283,30 @@ body{background:${bg};color:#f6f6f8;font-family:"Pretendard","Noto Color Emoji",
 .foot{position:absolute;left:84px;bottom:${Math.round(H * 0.25) - 90}px;font-size:34px;font-weight:800;color:#fff;opacity:.85;letter-spacing:.01em}
 .foot::before{content:"";display:inline-block;width:16px;height:16px;border-radius:50%;background:${red};margin-right:12px;box-shadow:0 0 14px ${red};animation:rec 1s steps(2) infinite}
 @keyframes rec{50%{opacity:.2}}
+/* 선수별 그래픽 */
+.art{position:absolute;left:40px;right:40px;top:${Math.round(H * 0.475)}px;height:500px;z-index:4;animation:artin .5s cubic-bezier(.2,1,.3,1) .45s both}
+.art svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 18px ${accent}aa) drop-shadow(0 0 40px ${accent}44)}
+.art .dr{fill:none;stroke:${accent};stroke-width:12;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.1s cubic-bezier(.5,0,.2,1) .5s forwards}
+.art .d2{stroke-width:7;animation-delay:.8s}
+.art .fig .dr{stroke:inherit}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes artin{from{opacity:0;transform:translateY(60px) scale(.9)}to{opacity:1;transform:none}}
+.art text{font-family:"Pretendard",sans-serif;font-weight:800;letter-spacing:-.02em;animation:up .4s ease-out 1.1s both}
+.art .at{fill:#fff}.art .aw{fill:#0b0b0e}.art .as{fill:#d9d9e2;font-weight:700}.art .ak{fill:${accent}}
+.art .spark,.art .burst{transform-origin:500px 260px;animation:pulse 1.2s ease-in-out 1.2s infinite alternate}
+@keyframes pulse{from{opacity:.5;transform:scale(.94)}to{opacity:1;transform:scale(1.06)}}
+.art .swing{transform-origin:500px 140px;animation:draw 1.1s cubic-bezier(.5,0,.2,1) .5s forwards,swing 2.4s ease-in-out 1.4s infinite alternate}
+@keyframes swing{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.art .rise{animation:risev .55s cubic-bezier(.2,1.2,.3,1) both;transform-box:fill-box;transform-origin:bottom}
+@keyframes risev{from{transform:scaleY(0);opacity:0}to{transform:none;opacity:1}}
+.art .gro{transform-box:fill-box;transform-origin:bottom;animation:risev .6s cubic-bezier(.2,1.2,.3,1) both;stroke-dashoffset:0}
+.art .gro.top{fill:${accent}55}
+.art .stamp{animation:stamp .35s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes stamp{from{transform:scale(2.4) rotate(-12deg);opacity:0}to{transform:scale(1) rotate(-3deg);opacity:1}}
+@property --n{syntax:"<integer>";inherits:false;initial-value:0}
+.art .cnt{--n:0;counter-reset:n var(--n);font:800 150px/200px "Pretendard",sans-serif;color:#fff;text-align:center;letter-spacing:-.04em;animation:count 1s cubic-bezier(.2,.8,.2,1) .5s forwards}
+.art .cnt::after{content:counter(n)}
+@keyframes count{to{--n:var(--to)}}
 /* VS 화면 */
 .vs{position:absolute;inset:0;z-index:4}
 .vs .side{position:absolute;left:0;right:0;height:50%;display:flex;flex-direction:column;justify-content:center;padding:0 90px}
@@ -253,11 +324,12 @@ body{background:${bg};color:#f6f6f8;font-family:"Pretendard","Noto Color Emoji",
 <div class="bgwrap"><div class="grad"></div><div class="beam"></div><div class="cage"><svg viewBox="0 0 1000 1000">${octa(470)}${octa(400)}</svg></div>
 ${scene.big ? `<div class="big">${esc(scene.big)}</div>` : ''}<div class="embers">${embers}</div></div>
 ${vs ? `<div class="vs">${side(vs.left || {}, 'l')}${side(vs.right || {}, 'r')}</div><div class="vsmark">VS</div><div class="vshead">${mark(scene.kicker || '')}</div>` : ''}
+${scene.art && !vs ? `<div class="art"><svg viewBox="0 0 1000 500">${artSvg(scene.art, accent, red)}</svg></div>` : ''}
 <div class="vig"></div><div class="grain"></div><div class="bars t"></div><div class="bars b"></div>
 <div class="wrap">
 <div class="prog">${Array.from({ length: total }, (_, i) => `<i class="${i < index ? 'done' : i === index ? 'now' : ''}"></i>`).join('')}</div>
 ${vs ? '<div class="main"></div>' : `<div class="main">
-  ${scene.icon ? `<div><span class="icon">${esc(scene.icon)}</span></div>` : ''}
+  ${scene.icon && !scene.art ? `<div><span class="icon">${esc(scene.icon)}</span></div>` : ''}
   ${scene.kicker ? `<div class="kicker">${mark(scene.kicker)}</div>` : ''}
   <div class="title">${titleLines.map((l, i) => `<span class="ln"><span style="animation-delay:${(hook ? -0.4 + i * 0.1 : 0.36 + i * 0.12).toFixed(2)}s">${mark(l)}</span></span>`).join('')}</div>
   ${bodyLines.length ? `<div class="body">${bodyLines.map((l, i) => `<div style="animation-delay:${(0.75 + i * 0.22).toFixed(2)}s">${mark(l) || '&nbsp;'}</div>`).join('')}</div>` : ''}
