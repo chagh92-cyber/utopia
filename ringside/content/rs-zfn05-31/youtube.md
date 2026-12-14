@@ -11,7 +11,7 @@
 
 ZFN 3연승, 가능할까요?
 
-12월 19일(토) 인천 인스파이어 아레나 · 메인카드 18:00(UFC Fight Pass)
+12월 19일(토) 인천 인스파이어 아레나 · 15:00 치지직 무료 · 18:00 메인카드 UFC Fight Pass
 
 티켓링크: https://www.ticketlink.co.kr/product/66997
 NOL: https://nol.yanolja.com/ticket/products/26016582

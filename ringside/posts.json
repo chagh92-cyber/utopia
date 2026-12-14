@@ -623,5 +623,57 @@
       "instagram": "6b1e01264e5641fbcc973bfa",
       "x": "6b1e0127bee0e9daaeb4dd47"
     }
+  },
+  "rs-zfn05-32": {
+    "status": "scheduled",
+    "ai_label": true,
+    "media_commit": "b7dd08fda999aece68999e12a94186e85369ceb2",
+    "duration_s": 39.4,
+    "review": "passed",
+    "style": "cinema",
+    "scheduled_at": {
+      "youtube": "2026-12-14T19:10+09:00",
+      "instagram": "2026-12-14T13:00+09:00",
+      "x": "2026-12-14T13:30+09:00"
+    },
+    "buffer": {
+      "youtube": "6b1f3f285f81751efe3cf67a",
+      "instagram": "6b1f3f295764005428aeb672",
+      "x": "6b1f3f2a4e5641fbccf58ad6"
+    }
+  },
+  "rs-zfn05-30": {
+    "status": "scheduled",
+    "ai_label": true,
+    "media_commit": "b7dd08fda999aece68999e12a94186e85369ceb2",
+    "duration_s": 32.8,
+    "review": "passed",
+    "style": "cinema",
+    "scheduled_at": {
+      "youtube": "Muse(사용자 업로드, ringside/muse/2026-12-14.md)",
+      "instagram": "2026-12-14T15:00+09:00",
+      "x": "2026-12-14T15:30+09:00"
+    },
+    "buffer": {
+      "instagram": "6b1f3f2abee0e9daae12c1a4",
+      "x": "6b1f3f2b409ff95798a213a3"
+    }
+  },
+  "rs-zfn05-31": {
+    "status": "scheduled",
+    "ai_label": true,
+    "media_commit": "b7dd08fda999aece68999e12a94186e85369ceb2",
+    "duration_s": 27.5,
+    "review": "passed",
+    "style": "cinema",
+    "scheduled_at": {
+      "youtube": "Muse(사용자 업로드, ringside/muse/2026-12-14.md)",
+      "instagram": "2026-12-14T21:00+09:00",
+      "x": "2026-12-14T21:30+09:00"
+    },
+    "buffer": {
+      "instagram": "6b1f3f2c409ff95798a213ba",
+      "x": "6b1f3f2dbee0e9daae12c1a6"
+    }
   }
 }
