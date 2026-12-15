@@ -1,0 +1,95 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "벨트를\n*내려놓은* 남자",
+      "seconds": 2.6,
+      "icon": "🥊",
+      "say": "챔피언 벨트를 스스로 내려놓은 남자가 있어요.",
+      "body": "황인수",
+      "big": "UFC"
+    },
+    {
+      "title": "로드FC 미들급\n*챔피언*",
+      "seconds": 3,
+      "say": "이천이십일 년 로드FC 미들급 챔피언. 이천이십오 년 삼월 일차 방어까지 성공.",
+      "kicker": "2021년",
+      "body": "2025년 3월 1차 방어 성공",
+      "art": {
+        "type": "belt",
+        "label": "ROAD FC"
+      }
+    },
+    {
+      "title": "벨트를 내려놓고\n*UFC 도전*",
+      "seconds": 2.4,
+      "icon": "✈️",
+      "say": "그리고 벨트를 내려놓고 UFC에 도전합니다.",
+      "kicker": "결단"
+    },
+    {
+      "title": "*판정패*",
+      "seconds": 2.8,
+      "icon": "📉",
+      "say": "이천이십오 년 구월 UFC 컨텐더 시리즈. 정찬성이 직접 동행했지만 결과는 판정패.",
+      "kicker": "2025년 9월 · UFC 컨텐더 시리즈",
+      "body": "정찬성 동행 · 상대 패디 맥코리"
+    },
+    {
+      "title": "*3라운드*\n펀치 TKO",
+      "seconds": 2.8,
+      "say": "올해 오월 ZFN 공사 메인이벤트, 미국의 앨릭스 에런 펄리지를 삼 라운드 펀치 TKO.",
+      "kicker": "2026년 5월 · ZFN 04",
+      "body": "미국 앨릭스 에런 펄리지 상대",
+      "art": {
+        "type": "fist",
+        "label": "TKO"
+      }
+    },
+    {
+      "title": "황인수 vs 미셸 페레이라",
+      "kicker": "ZFN 05 메인이벤트 · 미들급",
+      "vs": {
+        "left": {
+          "flag": "🇰🇷",
+          "name": "황인수",
+          "sub": "통산 9승 2패"
+        },
+        "right": {
+          "flag": "🇧🇷",
+          "name": "미셸 페레이라",
+          "sub": "UFC 16경기 10승 6패"
+        }
+      },
+      "say": "이번 상대는 UFC 열여섯 경기의 미셸 페레이라.",
+      "seconds": 2.8
+    },
+    {
+      "title": "\"이게\n*마지막 도전*\"",
+      "seconds": 2.6,
+      "say": "정찬성은 이번 경기를 마지막 도전이라고 했어요.",
+      "kicker": "정찬성",
+      "body": "'단두대 매치'(보도)",
+      "art": {
+        "type": "fighter",
+        "label": "미들급"
+      }
+    },
+    {
+      "title": "UFC로 가는\n*마지막 기회*",
+      "seconds": 2.8,
+      "icon": "🔥",
+      "say": "UFC로 가는 마지막 기회. 응원 한마디 남겨 주세요.",
+      "kicker": "12월 19일(토) · 인천",
+      "body": "응원 한마디 남겨 주세요\n\n출처: 네이트, UFC.com, 헤럴드경제, MK스포츠"
+    }
+  ]
+}

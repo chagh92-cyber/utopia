@@ -1,0 +1,98 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "UFC 보너스\n*7번*",
+      "seconds": 2.4,
+      "icon": "💰",
+      "say": "UFC에서 경기 후 보너스만 일곱 번 받은 남자.",
+      "body": "미셸 페레이라",
+      "big": "7"
+    },
+    {
+      "title": "UFC *16경기*",
+      "seconds": 2.8,
+      "say": "이천십구 년 UFC 입성. 열여섯 경기 십 승 육 패.",
+      "kicker": "2019년 UFC 입성",
+      "body": "10승 6패",
+      "art": {
+        "type": "counter",
+        "to": 16,
+        "unit": "UFC 경기",
+        "label": "2019 → 2026"
+      }
+    },
+    {
+      "title": "경기 후 보너스\n*7번*",
+      "seconds": 2.6,
+      "say": "스포츠 일러스트레이티드 보도로 열여섯 경기 중 보너스 일곱 번.",
+      "kicker": "SI 보도",
+      "body": "16경기 중",
+      "art": {
+        "type": "medal",
+        "label": "7",
+        "sub": "POST-FIGHT BONUS"
+      }
+    },
+    {
+      "title": "미들급 13위\n웰터급 *14위*",
+      "seconds": 2.6,
+      "say": "UFC 미들급 십삼 위, 웰터급 십사 위까지 올랐던 파이터.",
+      "kicker": "최고 순위",
+      "art": {
+        "type": "scale",
+        "label": "미들급 · 웰터급"
+      }
+    },
+    {
+      "title": "샤라 마고메도프에게\n*패배*",
+      "seconds": 2.8,
+      "icon": "📉",
+      "say": "올해 유월 UFC 바쿠에서 샤라 마고메도프에게 패배. 판정 이의 제기에 나섰다는 보도가 있었죠.",
+      "kicker": "2026년 6월 · UFC 바쿠",
+      "body": "판정 이의 제기 나섰다는 보도(7월)"
+    },
+    {
+      "title": "UFC *방출*",
+      "seconds": 2.4,
+      "icon": "🚪",
+      "say": "그리고 칠월, 약 칠 년 만에 UFC 방출.",
+      "kicker": "2026년 7월",
+      "body": "약 7년 만(보도: SI·agentmma)"
+    },
+    {
+      "title": "미셸 페레이라 vs 황인수",
+      "kicker": "ZFN 05 메인이벤트 · 미들급",
+      "vs": {
+        "left": {
+          "flag": "🇧🇷",
+          "name": "미셸 페레이라",
+          "sub": "UFC 16경기"
+        },
+        "right": {
+          "flag": "🇰🇷",
+          "name": "황인수",
+          "sub": "전 로드FC 챔피언"
+        }
+      },
+      "say": "다음 무대는 ZFN 공오 메인이벤트. 상대는 전 로드FC 챔피언 황인수.",
+      "seconds": 2.8
+    },
+    {
+      "title": "쇼맨 vs\n*황인수*",
+      "seconds": 2.6,
+      "icon": "💬",
+      "say": "쇼맨이냐, 황인수냐. 댓글로 승자를 예측해 주세요.",
+      "kicker": "12월 19일(토) · 인천",
+      "body": "댓글로 승자 예측\n\n출처: SI, agentmma, 헤럴드경제, MK스포츠"
+    }
+  ]
+}

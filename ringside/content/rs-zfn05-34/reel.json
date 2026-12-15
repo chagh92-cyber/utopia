@@ -1,0 +1,89 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "UFC 출신을\n*두 번* 이겼다",
+      "seconds": 2.6,
+      "icon": "🇰🇷",
+      "say": "UFC 출신을 두 번 이긴 한국 파이터가 있어요.",
+      "body": "장윤성",
+      "big": "2"
+    },
+    {
+      "title": "UFC 출신 상대\n*한일전 2연승*",
+      "seconds": 2.8,
+      "say": "정찬성의 제자 장윤성. UFC 출신 일본 선수를 상대로 한일전 이연승.",
+      "kicker": "장윤성",
+      "art": {
+        "type": "streak",
+        "items": [
+          "W",
+          "W",
+          "?"
+        ],
+        "label": "UFC 출신 상대 한일전"
+      }
+    },
+    {
+      "title": "사토 다카시\n*판정승*",
+      "seconds": 2.8,
+      "icon": "🥊",
+      "say": "이천이십사 년 십이월, UFC 웰터급 일곱 경기를 뛴 사토 다카시에게 판정승.",
+      "kicker": "2024년 12월 · ZFN",
+      "body": "UFC 웰터급 7경기 출전"
+    },
+    {
+      "title": "아베 다이치\n*승리*",
+      "seconds": 2.6,
+      "icon": "✅",
+      "say": "이천이십오 년 사월 ZFN 오리진 일, UFC 일승 이패 출신 아베 다이치에게 승리.",
+      "kicker": "2025년 4월 · ZFN 오리진 1",
+      "body": "UFC 1승 2패 출신"
+    },
+    {
+      "title": "코리안좀비MMA",
+      "seconds": 2.6,
+      "say": "소속은 코리안좀비 엠엠에이. 정찬성 대표의 제자예요.",
+      "kicker": "소속",
+      "body": "정찬성 대표의 *제자*",
+      "art": {
+        "type": "fighter",
+        "label": "웰터급"
+      }
+    },
+    {
+      "title": "장윤성 vs 기노시타 유사쿠",
+      "kicker": "ZFN 05 · 웰터급 한일전",
+      "vs": {
+        "left": {
+          "flag": "🇰🇷",
+          "name": "장윤성",
+          "sub": "UFC 출신 상대 2연승"
+        },
+        "right": {
+          "flag": "🇯🇵",
+          "name": "기노시타 유사쿠",
+          "sub": "2023년 UFC 출전"
+        }
+      },
+      "say": "이번 상대는 이천이십삼 년 UFC에 출전한 기노시타 유사쿠.",
+      "seconds": 2.8
+    },
+    {
+      "title": "세 번째 한일전,\n*결과는?*",
+      "seconds": 2.6,
+      "icon": "💬",
+      "say": "세 번째 한일전, 결과는? 댓글로 예측해 주세요.",
+      "kicker": "12월 19일(토) · 인천",
+      "body": "댓글로 예측해 주세요\n\n출처: MK스포츠, 네이트, Sherdog"
+    }
+  ]
+}
