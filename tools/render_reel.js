@@ -153,6 +153,8 @@ window.__seek = (t) => {
 // ── cinema 스타일: 영상미 강화(조명·케이지 실루엣·불씨 입자·필름 그레인·글자 마스크 등장·형광 강조·VS 분할 화면) ──
 // reel.json에 "style": "cinema"를 넣으면 쓴다. 장면 필드 추가:
 //   "big": "D-7"        배경에 크게 깔리는 글자(선택)
+//   "image": "img/1.png" AI 이미지 배경(선택, reel.json 기준 경로). 확대·이동·빛 줄기·흔들림으로 움직인다.
+//   "imageFocus": "top"|"center"|"bottom"  이미지에서 보일 위치(선택)
 //   제목/본문 안의 *단어*  강조색 형광펜으로 칠해진다
 //   "vs": { "left": {"name":"황인수","sub":"9승 2패","flag":"🇰🇷"}, "right": {...} }  좌우 대결 화면(선택)
 
@@ -283,6 +285,20 @@ body{background:${bg};color:#f6f6f8;font-family:"Pretendard","Noto Color Emoji",
 .foot{position:absolute;left:84px;bottom:${Math.round(H * 0.25) - 90}px;font-size:34px;font-weight:800;color:#fff;opacity:.85;letter-spacing:.01em}
 .foot::before{content:"";display:inline-block;width:16px;height:16px;border-radius:50%;background:${red};margin-right:12px;box-shadow:0 0 14px ${red};animation:rec 1s steps(2) infinite}
 @keyframes rec{50%{opacity:.2}}
+/* AI 이미지 장면(scene.image): 켄번스 확대·이동, 원근 흔들림, 빛 줄기, 입자, 색보정 */
+.photo{position:absolute;inset:0;z-index:1;overflow:hidden;animation:phin .7s cubic-bezier(.2,.9,.2,1) both}
+@keyframes phin{from{opacity:0;filter:blur(14px) brightness(1.8)}to{opacity:1;filter:none}}
+.photo .pimg{position:absolute;inset:-9%;background:center ${scene.imageFocus === 'top' ? '20%' : scene.imageFocus === 'bottom' ? '80%' : '50%'}/cover no-repeat url('${scene.imageUrl || ''}');animation:kb ${duration}s cubic-bezier(.25,.1,.25,1) both, sway 3.2s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.22) translate(${index % 2 ? '-3%' : '3%'},2%)}to{transform:scale(1.04) translate(${index % 2 ? '2%' : '-2%'},-1%)}}
+@keyframes sway{from{rotate:-.6deg}to{rotate:.6deg}}
+.photo .pglow{position:absolute;inset:-9%;background:inherit;background:center/cover no-repeat url('${scene.imageUrl || ''}');filter:blur(26px) saturate(1.6);opacity:.55;mix-blend-mode:screen;animation:kb ${duration}s cubic-bezier(.25,.1,.25,1) both, glow 1.6s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.25}to{opacity:.6}}
+.photo .psweep{position:absolute;inset:-20%;background:linear-gradient(110deg,transparent 35%,rgba(255,235,190,.22) 48%,rgba(255,255,255,.34) 50%,rgba(255,235,190,.22) 52%,transparent 65%);animation:psw ${Math.max(2.2, duration * 0.8)}s ease-in-out .5s both}
+@keyframes psw{from{transform:translateX(-70%)}to{transform:translateX(70%)}}
+.photo .pgrade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,10,.55) 0%,rgba(5,6,10,.15) 30%,rgba(5,6,10,.35) 55%,rgba(5,6,10,.92) 100%),radial-gradient(ellipse 90% 60% at 30% 40%,rgba(5,6,10,.55),transparent 70%)}
+.photo .ptint{position:absolute;inset:0;background:linear-gradient(160deg,${accent}22,transparent 40%,${red}33);mix-blend-mode:overlay}
+.photo .pshake{position:absolute;inset:0;animation:shake .35s steps(4) .05s both}
+@keyframes shake{0%{transform:translate(0,0)}25%{transform:translate(-10px,6px)}50%{transform:translate(8px,-8px)}75%{transform:translate(-5px,4px)}100%{transform:none}}
 /* 선수별 그래픽 */
 .art{position:absolute;left:40px;right:40px;top:${Math.round(H * 0.475)}px;height:500px;z-index:4;animation:artin .5s cubic-bezier(.2,1,.3,1) .45s both}
 .art svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 18px ${accent}aa) drop-shadow(0 0 40px ${accent}44)}
@@ -321,7 +337,8 @@ body{background:${bg};color:#f6f6f8;font-family:"Pretendard","Noto Color Emoji",
 @keyframes vsin{from{transform:translate(-50%,-50%) scale(3) rotate(-20deg);opacity:0}to{transform:translate(-50%,-50%) scale(1) rotate(-8deg);opacity:1}}
 .vshead{position:absolute;left:84px;right:96px;top:190px;z-index:6;font-size:56px;font-weight:800;text-shadow:0 4px 20px #000;animation:up .4s ease-out 1s both}
 </style></head><body>
-<div class="bgwrap"><div class="grad"></div><div class="beam"></div><div class="cage"><svg viewBox="0 0 1000 1000">${octa(470)}${octa(400)}</svg></div>
+${scene.imageUrl && !vs ? `<div class="photo"><div class="pshake"><div class="pimg"></div><div class="pglow"></div></div><div class="ptint"></div><div class="psweep"></div><div class="pgrade"></div></div>` : ''}
+<div class="bgwrap"${scene.imageUrl && !vs ? ' style="opacity:.55;mix-blend-mode:screen;z-index:2"' : ''}><div class="grad"></div><div class="beam"></div><div class="cage"><svg viewBox="0 0 1000 1000">${octa(470)}${octa(400)}</svg></div>
 ${scene.big ? `<div class="big">${esc(scene.big)}</div>` : ''}<div class="embers">${embers}</div></div>
 ${vs ? `<div class="vs">${side(vs.left || {}, 'l')}${side(vs.right || {}, 'r')}</div><div class="vsmark">VS</div><div class="vshead">${mark(scene.kicker || '')}</div>` : ''}
 ${scene.art && !vs ? `<div class="art"><svg viewBox="0 0 1000 500">${artSvg(scene.art, accent, red)}</svg></div>` : ''}
