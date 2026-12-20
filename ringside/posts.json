@@ -728,5 +728,60 @@
       "instagram": "6b2090d0cc963722843e4f3e",
       "x": "6b2090d08f61f5c2da434812"
     }
+  },
+  "rs-zfn05-39": {
+    "ai_label": true,
+    "media_commit": "80bdad038d3012712bd93e3e980076544ed92cf4",
+    "review": "passed",
+    "style": "cinema+art",
+    "status": "scheduled",
+    "duration_s": 30.7,
+    "topic": "ZFN 05 메인이벤트 결과",
+    "scheduled_at": {
+      "youtube": "2026-12-20T15:34+09:00 (shareNow, sent)",
+      "instagram": "2026-12-20T16:00+09:00",
+      "x": "2026-12-20T16:30+09:00"
+    },
+    "buffer": {
+      "youtube": "6b2776dfba690c34a1260eb7",
+      "instagram": "6b2776e3544619e160ea73f0",
+      "x": "6b2776e6ba690c34a1260f51"
+    }
+  },
+  "rs-zfn05-37": {
+    "ai_label": true,
+    "media_commit": "80bdad038d3012712bd93e3e980076544ed92cf4",
+    "review": "passed",
+    "style": "cinema+art",
+    "status": "scheduled",
+    "duration_s": 34.7,
+    "topic": "ZFN 05 결과 총정리",
+    "scheduled_at": {
+      "youtube": "데스크톱 세션 업로드 요청(2026-12-20, Buffer YT 일일 한도)",
+      "instagram": "2026-12-20T17:30+09:00",
+      "x": "2026-12-20T18:00+09:00"
+    },
+    "buffer": {
+      "instagram": "6b2776f2ba690c34a126120d",
+      "x": "6b2776f5ba690c34a12612a2"
+    }
+  },
+  "rs-zfn05-38": {
+    "ai_label": true,
+    "media_commit": "80bdad038d3012712bd93e3e980076544ed92cf4",
+    "review": "passed",
+    "style": "cinema+art",
+    "status": "scheduled",
+    "duration_s": 25.7,
+    "topic": "함서희 판정 논란, 당신의 채점은",
+    "scheduled_at": {
+      "youtube": "데스크톱 세션 업로드 요청(2026-12-20)",
+      "instagram": "2026-12-20T18:30+09:00",
+      "x": "2026-12-20T19:00+09:00"
+    },
+    "buffer": {
+      "instagram": "6b2776faba690c34a126136b",
+      "x": "6b2776fcc7a6e541bd166410"
+    }
   }
 }
