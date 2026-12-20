@@ -788,7 +788,18 @@
     "ai_label": true,
     "review": "passed",
     "style": "cinema+art",
-    "status": "held",
-    "topic": "황인수 UFC 진출, 이제 부를까"
+    "status": "scheduled",
+    "topic": "황인수 UFC 진출, 이제 부를까",
+    "media_commit": "952d9bbe0708afc605ba6aa9115ac899cdff1fb5",
+    "duration_s": 43.3,
+    "scheduled_at": {
+      "youtube": "Buffer 일일 한도로 실패(삭제) → 데스크톱 세션 업로드 요청(2026-12-21 00:34)",
+      "instagram": "2026-12-21T00:33+09:00 shareNow",
+      "x": "2026-12-21T00:33+09:00 shareNow (sent)"
+    },
+    "buffer": {
+      "instagram": "6b27f55a1ade8fa540a4e349",
+      "x": "6b27f5651ade8fa540a4e9f4"
+    }
   }
 }
