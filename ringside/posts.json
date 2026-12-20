@@ -731,16 +731,16 @@
   },
   "rs-zfn05-39": {
     "ai_label": true,
-    "media_commit": "80bdad038d3012712bd93e3e980076544ed92cf4",
+    "media_commit": "331e1762b4bad7347511501bc5605990111fdf27",
     "review": "passed",
     "style": "cinema+art",
     "status": "scheduled",
-    "duration_s": 30.7,
+    "duration_s": 37.4,
     "topic": "ZFN 05 메인이벤트 결과",
     "scheduled_at": {
-      "youtube": "2026-12-20T15:34+09:00 (shareNow, sent)",
-      "instagram": "2026-12-20T16:00+09:00",
-      "x": "2026-12-20T16:30+09:00"
+      "youtube": "v1 Buffer 2026-12-20T15:34+09:00 sent(다운 내용 없음) · v2(1R·2R 다운 추가) 데스크톱 세션 업로드 요청",
+      "instagram": "2026-12-20T17:00+09:00 (v2)",
+      "x": "2026-12-20T17:00+09:00 (v2)"
     },
     "buffer": {
       "youtube": "6b2776dfba690c34a1260eb7",
