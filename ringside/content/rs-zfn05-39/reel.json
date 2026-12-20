@@ -10,10 +10,10 @@
   "speakingRate": 1.15,
   "scenes": [
     {
-      "title": "UFC 10승 파이터를\n*잡았다*",
+      "title": "UFC 10승 파이터를\n*꺾었다*",
       "seconds": 2.6,
       "icon": "🔥",
-      "say": "UFC 십 승 파이터를 잡았습니다. 황인수가 해냈어요.",
+      "say": "UFC 십 승 파이터를 꺾었습니다. 황인수가 해냈어요.",
       "kicker": "ZFN 05 메인이벤트 결과",
       "body": "황인수 vs 미셸 페레이라"
     },
@@ -26,6 +26,16 @@
         "type": "duo",
         "left": "페레이라",
         "right": "황인수 WIN"
+      }
+    },
+    {
+      "title": "1R·2R\n*두 번 다운*",
+      "seconds": 3.0,
+      "say": "일 라운드에 한 번, 이 라운드에 또 한 번. 황인수가 페레이라를 두 번 다운시켰다는 보도예요.",
+      "kicker": "Bloody Elbow 보도",
+      "art": {
+        "type": "fist",
+        "label": "KNOCKDOWN x2"
       }
     },
     {
@@ -71,7 +81,7 @@
       "icon": "💬",
       "say": "댓글로 황인수의 다음 상대를 골라 주세요.",
       "kicker": "12.19 인천 인스파이어 아레나",
-      "body": "출처: 제민일보, 네이트스포츠, Tapology, Sherdog"
+      "body": "출처: 제민일보, 네이트스포츠, Bloody Elbow, Tapology, Sherdog"
     }
   ]
 }
