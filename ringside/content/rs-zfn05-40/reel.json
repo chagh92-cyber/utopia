@@ -1,0 +1,93 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "UFC,\n*이제 부를까?*",
+      "seconds": 2.6,
+      "icon": "🚪",
+      "say": "UFC, 이제 황인수를 부를까요?",
+      "kicker": "ZFN 05 이후",
+      "body": "황인수의 UFC 도전"
+    },
+    {
+      "title": "2025년 9월\n*컨텐더 시리즈 패배*",
+      "seconds": 2.8,
+      "say": "작년 구월, 데이나 화이트 컨텐더 시리즈에서 패디 맥코리에게 판정패. UFC 입성은 실패했죠.",
+      "kicker": "데이나 화이트 컨텐더 시리즈",
+      "body": "vs 패디 맥코리 · 판정패",
+      "art": {
+        "type": "scale",
+        "label": "UFC 입성 실패"
+      }
+    },
+    {
+      "title": "사실상\n*마지막 도전*",
+      "seconds": 2.6,
+      "say": "그래서 이번 경기는 사실상 마지막 UFC 도전이라는 보도가 나왔어요.",
+      "kicker": "보도(한국연예스포츠신문)",
+      "art": {
+        "type": "stages",
+        "items": [
+          "DWCS",
+          "ZFN 05",
+          "UFC?"
+        ]
+      }
+    },
+    {
+      "title": "UFC 10승을\n*꺾었다*",
+      "seconds": 2.8,
+      "say": "상대는 UFC 십 승 미셸 페레이라. 결과는 삼 대 영 판정승. 일, 이 라운드 두 번 다운시켰다는 보도도 있어요.",
+      "kicker": "29-28 · 30-29 · 30-28",
+      "body": "1R·2R 다운 보도(Bloody Elbow)",
+      "art": {
+        "type": "duo",
+        "left": "페레이라",
+        "right": "황인수 WIN"
+      }
+    },
+    {
+      "title": "그리고\n*눈물*",
+      "seconds": 2.6,
+      "icon": "😭",
+      "say": "판정승이 확정된 순간, 황인수는 주저앉아 눈물을 쏟았습니다.",
+      "kicker": "판정 확정 순간(보도)"
+    },
+    {
+      "title": "\"이기는 것만\n*집중했다*\"",
+      "seconds": 3.0,
+      "icon": "🎙️",
+      "say": "UFC 진출 가능성 때문에 오퍼를 수락한 건 맞지만, 우선은 이기는 것만 집중했다고 밝혔어요.",
+      "kicker": "황인수 경기 후 소감",
+      "body": "\"존경하는 페레이라와 싸울 수 있어 영광\""
+    },
+    {
+      "title": "UFC 진출\n*청신호*",
+      "seconds": 2.4,
+      "icon": "🚀",
+      "say": "언론은 UFC 진출 청신호라고 평가했습니다.",
+      "kicker": "제민일보·네이트",
+      "art": {
+        "type": "counter",
+        "to": 10,
+        "unit": "승",
+        "label": "10승 2패"
+      }
+    },
+    {
+      "title": "UFC 갈 수 있다?\n*못 간다?*",
+      "seconds": 2.6,
+      "icon": "💬",
+      "say": "황인수, UFC 갈 수 있다? 못 간다? 댓글로 남겨 주세요.",
+      "body": "출처: 한국연예스포츠신문, 제민일보, 헤럴드경제, Bloody Elbow"
+    }
+  ]
+}
