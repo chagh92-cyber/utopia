@@ -1,0 +1,79 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "ZFN 05\n*결과 총정리*",
+      "seconds": 2.4,
+      "icon": "🏆",
+      "say": "ZFN 공오 결과, 한 번에 정리합니다.",
+      "kicker": "12.19 인천 인스파이어 아레나"
+    },
+    {
+      "title": "황인수\n*판정승*",
+      "seconds": 2.8,
+      "say": "메인이벤트. 황인수가 미셸 페레이라에 만장일치 판정승.",
+      "kicker": "메인이벤트 · 미들급",
+      "body": "29-28 · 30-29 · 30-28",
+      "art": {
+        "type": "duo",
+        "left": "페레이라",
+        "right": "황인수 WIN"
+      }
+    },
+    {
+      "title": "박찬수\n*초대 챔피언*",
+      "seconds": 2.8,
+      "say": "박찬수는 헤이날도 엑손을 꺾고 ZFN 초대 페더급 챔피언에 올랐어요.",
+      "kicker": "페더급 타이틀전",
+      "body": "vs 헤이날도 엑손(대체 투입)",
+      "art": {
+        "type": "belt",
+        "label": "CHAMP"
+      }
+    },
+    {
+      "title": "장윤성\n*1R TKO*",
+      "seconds": 2.6,
+      "say": "장윤성은 기노시타 유사쿠를 일 라운드 TKO로 끝냈습니다.",
+      "kicker": "vs 기노시타 유사쿠",
+      "art": {
+        "type": "fist",
+        "label": "1R TKO"
+      }
+    },
+    {
+      "title": "함서희\n*2-0 판정승*",
+      "seconds": 2.8,
+      "say": "함서희는 케이트 로터스에 이 대 영 판정승. 판정을 두고는 갑론을박이 이어지고 있어요.",
+      "kicker": "vs 케이트 로터스",
+      "body": "29-28 · 29-28 · 29-29",
+      "art": {
+        "type": "scale",
+        "label": "갑론을박"
+      }
+    },
+    {
+      "title": "보너스\n*1,000만 원*",
+      "seconds": 2.4,
+      "icon": "💰",
+      "say": "함서희는 천만 원 보너스까지 받았다는 보도예요.",
+      "kicker": "보너스(보도)",
+      "body": "함서희(스포티비뉴스)"
+    },
+    {
+      "title": "오늘의 *MVP는?*",
+      "seconds": 2.6,
+      "icon": "💬",
+      "say": "여러분의 ZFN 공오 MVP는 누구인가요? 댓글로 알려 주세요.",
+      "body": "출처: 제민일보, 네이트, 스포티비뉴스, Tapology"
+    }
+  ]
+}
