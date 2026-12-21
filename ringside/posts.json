@@ -806,7 +806,18 @@
     "ai_label": true,
     "review": "passed",
     "style": "cinema+art",
-    "status": "held",
-    "topic": "황인수 승리 뒤 올라온 글들(함께 한 2년, 세계)"
+    "status": "scheduled",
+    "topic": "황인수 승리 뒤 올라온 글들(정찬성·하동호·황인수 인스타)",
+    "media_commit": "f253ac85fe6c467a189bb4b6476b859c9361c4e7",
+    "duration_s": 48.2,
+    "scheduled_at": {
+      "youtube": "데스크톱 세션 업로드 요청(2026-12-21 08:57, Buffer YT 한도)",
+      "instagram": "2026-12-21T08:57+09:00 shareNow",
+      "x": "2026-12-21T08:57+09:00 shareNow (sent)"
+    },
+    "buffer": {
+      "instagram": "6b286b5f69ca630ae25d01c7",
+      "x": "6b286b6a1ade8fa540d15281"
+    }
   }
 }
