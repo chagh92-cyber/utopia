@@ -811,13 +811,14 @@
     "media_commit": "f253ac85fe6c467a189bb4b6476b859c9361c4e7",
     "duration_s": 48.2,
     "scheduled_at": {
-      "youtube": "데스크톱 세션 업로드 요청(2026-12-21 08:57, Buffer YT 한도)",
+      "youtube": "Buffer 2026-12-21T15:40+09:00 예약(한도 해제 후 대비) · 데스크톱 세션 우선 업로드 요청(사용자 승인 대기)",
       "instagram": "2026-12-21T08:57+09:00 shareNow",
       "x": "2026-12-21T08:57+09:00 shareNow (sent)"
     },
     "buffer": {
       "instagram": "6b286b5f69ca630ae25d01c7",
-      "x": "6b286b6a1ade8fa540d15281"
+      "x": "6b286b6a1ade8fa540d15281",
+      "youtube": "6b287f50e5e3a1422b3e411f"
     }
   }
 }
