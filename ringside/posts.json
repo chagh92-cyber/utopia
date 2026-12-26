@@ -738,7 +738,7 @@
     "duration_s": 37.4,
     "topic": "ZFN 05 메인이벤트 결과",
     "scheduled_at": {
-      "youtube": "v1 Buffer 2026-12-20T15:34+09:00 sent(다운 내용 없음) · v2(1R·2R 다운 추가) 데스크톱 세션 업로드 요청 · v1 삭제 요청(사용자 요청 2026-12-20, 데스크톱 세션)",
+      "youtube": "데스크톱 세션 업로드 완료 2026-12-21 (공개) · v1(hDhNxOZyKHA, Buffer 12/20) 공개 유지, 삭제는 업로드 세션이 사용자 확인 대기",
       "instagram": "2026-12-20T17:00+09:00 (v2)",
       "x": "2026-12-20T17:00+09:00 (v2)"
     },
@@ -746,7 +746,8 @@
       "youtube": "6b2776dfba690c34a1260eb7",
       "instagram": "6b2776e3544619e160ea73f0",
       "x": "6b2776e6ba690c34a1260f51"
-    }
+    },
+    "youtube_url": "https://youtube.com/shorts/cU-UX5-tHwQ"
   },
   "rs-zfn05-37": {
     "ai_label": true,
@@ -757,14 +758,15 @@
     "duration_s": 34.7,
     "topic": "ZFN 05 결과 총정리",
     "scheduled_at": {
-      "youtube": "데스크톱 세션 업로드 요청(2026-12-20, Buffer YT 일일 한도)",
+      "youtube": "데스크톱 세션 업로드 완료 2026-12-21 (공개)",
       "instagram": "2026-12-20T17:30+09:00",
       "x": "2026-12-20T18:00+09:00"
     },
     "buffer": {
       "instagram": "6b2776f2ba690c34a126120d",
       "x": "6b2776f5ba690c34a12612a2"
-    }
+    },
+    "youtube_url": "https://youtube.com/shorts/i3qi2tDGZ1c"
   },
   "rs-zfn05-38": {
     "ai_label": true,
@@ -775,14 +777,15 @@
     "duration_s": 25.7,
     "topic": "함서희 판정 논란, 당신의 채점은",
     "scheduled_at": {
-      "youtube": "데스크톱 세션 업로드 요청(2026-12-20)",
+      "youtube": "데스크톱 세션 업로드 완료 2026-12-21 (공개)",
       "instagram": "2026-12-20T18:30+09:00",
       "x": "2026-12-20T19:00+09:00"
     },
     "buffer": {
       "instagram": "6b2776faba690c34a126136b",
       "x": "6b2776fcc7a6e541bd166410"
-    }
+    },
+    "youtube_url": "https://youtube.com/shorts/pm7-DGOpm4M"
   },
   "rs-zfn05-40": {
     "ai_label": true,
@@ -793,14 +796,15 @@
     "media_commit": "952d9bbe0708afc605ba6aa9115ac899cdff1fb5",
     "duration_s": 43.3,
     "scheduled_at": {
-      "youtube": "Buffer 일일 한도로 실패(삭제) → 데스크톱 세션 업로드 요청(2026-12-21 00:34)",
+      "youtube": "데스크톱 세션 업로드 완료 2026-12-21 (공개)",
       "instagram": "2026-12-21T00:33+09:00 shareNow",
       "x": "2026-12-21T00:33+09:00 shareNow (sent)"
     },
     "buffer": {
       "instagram": "6b27f55a1ade8fa540a4e349",
       "x": "6b27f5651ade8fa540a4e9f4"
-    }
+    },
+    "youtube_url": "https://youtube.com/shorts/vZ-XaTAMQP8"
   },
   "rs-hwang-ufc-1220": {
     "ai_label": true,
@@ -811,14 +815,14 @@
     "media_commit": "f253ac85fe6c467a189bb4b6476b859c9361c4e7",
     "duration_s": 48.2,
     "scheduled_at": {
-      "youtube": "Buffer 2026-12-21T15:40+09:00 예약(한도 해제 후 대비) · 데스크톱 세션 우선 업로드 요청(사용자 승인 대기)",
+      "youtube": "데스크톱 세션 업로드 완료 2026-12-21 (공개)",
       "instagram": "2026-12-21T08:57+09:00 shareNow",
       "x": "2026-12-21T08:57+09:00 shareNow (sent)"
     },
     "buffer": {
       "instagram": "6b286b5f69ca630ae25d01c7",
-      "x": "6b286b6a1ade8fa540d15281",
-      "youtube": "6b287f50e5e3a1422b3e411f"
-    }
+      "x": "6b286b6a1ade8fa540d15281"
+    },
+    "youtube_url": "https://youtube.com/shorts/EU3Qfi61o3Q"
   }
 }
