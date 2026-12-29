@@ -824,5 +824,20 @@
       "x": "6b286b6a1ade8fa540d15281"
     },
     "youtube_url": "https://youtube.com/shorts/EU3Qfi61o3Q"
+  },
+  "rs-park-ufc10": {
+    "status": "passed",
+    "topic": "박준용 한국인 두 번째 UFC 10승과 다음 목표",
+    "ai_label": true,
+    "duration_s": 34.0,
+    "review": "held→수정 반영 후 passed",
+    "style": "cinema+art",
+    "origin": "2026-12-29 정기 실행 원고를 옮겨 렌더"
+  },
+  "rs-zfn05-41": {
+    "status": "held",
+    "topic": "ZFN 05 1라운드 피니시 3경기",
+    "review": "held: 3:19·2:08·1:12 피니시 시간과 '웰터급' 출처 미확인. 언론 원문 확인 전 게시 안 함",
+    "origin": "2026-12-29 정기 실행 원고"
   }
 }

@@ -1,0 +1,94 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "한국인 *두 번째*\nUFC 10승",
+      "say": "한국인 두 번째 UFC 십 승. 박준용이 해냈습니다.",
+      "seconds": 2.6,
+      "icon": "🐢",
+      "kicker": "아이언 터틀 박준용"
+    },
+    {
+      "title": "박준용 vs 툴리우",
+      "say": "사우디 리야드에서 마르쿠 툴리우를 만났어요.",
+      "seconds": 2.6,
+      "kicker": "UFC 리야드 · 미들급",
+      "vs": {
+        "left": {
+          "name": "박준용",
+          "sub": "2-1 판정승",
+          "flag": "🇰🇷"
+        },
+        "right": {
+          "name": "툴리우",
+          "sub": "브라질",
+          "flag": "🇧🇷"
+        }
+      }
+    },
+    {
+      "title": "팔꿈치 수술 뒤\n*복귀전*",
+      "say": "팔꿈치 수술을 받고 일 년 이 개월 만에 치른 복귀전이었습니다.",
+      "seconds": 2.8,
+      "icon": "🩹",
+      "kicker": "1년 2개월 만"
+    },
+    {
+      "title": "그래플링 컨트롤\n*10분 21초*",
+      "say": "십오 분 중 십 분 이십일 초를 컨트롤했다는 보도예요.",
+      "seconds": 3.0,
+      "kicker": "15분 중 (노컷뉴스)",
+      "art": {
+        "type": "scale",
+        "label": "10:21 / 15:00"
+      }
+    },
+    {
+      "title": "통산 *20승 7패*",
+      "say": "통산 이십 승 칠 패, UFC에서는 십 승 사 패가 됐습니다.",
+      "seconds": 2.6,
+      "kicker": "UFC 10승 4패",
+      "art": {
+        "type": "counter",
+        "to": 10,
+        "unit": "승",
+        "label": "UFC 10승 4패"
+      }
+    },
+    {
+      "title": "위에는\n*김동현*뿐",
+      "say": "한국인 UFC 최다승은 김동현의 십삼 승. 그다음이 박준용입니다.",
+      "seconds": 2.8,
+      "kicker": "한국인 UFC 다승",
+      "art": {
+        "type": "stages",
+        "items": [
+          "박준용 10승",
+          "김동현 13승"
+        ]
+      }
+    },
+    {
+      "title": "다음 목표는\n*랭킹 진입*",
+      "say": "다음 목표는 랭킹 진입이라고 밝혔어요.",
+      "seconds": 2.8,
+      "icon": "🎯",
+      "kicker": "노컷뉴스 · 12/10 기자회견"
+    },
+    {
+      "title": "다음 상대, *누구?*",
+      "say": "다음 상대로 누가 좋을까요? 댓글로 남겨 주세요.",
+      "seconds": 2.6,
+      "icon": "💬",
+      "body": "출처: 노컷뉴스, 뉴스1, 재경일보,\n한국연예스포츠신문"
+    }
+  ]
+}

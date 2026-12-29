@@ -1,0 +1,86 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "1라운드 안에\n*끝났다*",
+      "say": "일 라운드 안에 끝난 경기만 모았습니다. ZFN 공오.",
+      "seconds": 2.6,
+      "icon": "⏱️",
+      "kicker": "ZFN 05 · 1라운드 피니시 3경기"
+    },
+    {
+      "title": "장윤성 vs 기노시타",
+      "say": "첫 번째. 웰터급 장윤성 대 기노시타 유사쿠.",
+      "seconds": 2.6,
+      "kicker": "웰터급",
+      "vs": {
+        "left": {
+          "name": "장윤성",
+          "sub": "1R TKO 승",
+          "flag": "🇰🇷"
+        },
+        "right": {
+          "name": "기노시타",
+          "sub": "UFC 출신",
+          "flag": "🇯🇵"
+        }
+      }
+    },
+    {
+      "title": "1R *3:19*\n파운딩 TKO",
+      "say": "일 라운드 삼 분 십구 초, 파운딩 TKO. 장윤성 승리.",
+      "seconds": 2.8,
+      "kicker": "장윤성 승",
+      "art": {
+        "type": "fist",
+        "label": "TKO"
+      }
+    },
+    {
+      "title": "1R *2:08*\n펀치 TKO",
+      "say": "두 번째. 라이트헤비급 최세훈이 안상일을 이 분 팔 초 만에 펀치 TKO로 꺾었어요.",
+      "seconds": 2.8,
+      "kicker": "최세훈 승 · 라이트헤비급",
+      "art": {
+        "type": "duo",
+        "left": "안상일",
+        "right": "최세훈 WIN"
+      }
+    },
+    {
+      "title": "1R *1:12*\n기요틴 초크",
+      "say": "세 번째는 더 빨랐습니다. 밴텀급 김영우, 김원기에게 기요틴 초크로 서브미션 승.",
+      "seconds": 2.8,
+      "kicker": "김영우 승 · 밴텀급",
+      "art": {
+        "type": "counter",
+        "to": 72,
+        "unit": "초",
+        "label": "1분 12초"
+      }
+    },
+    {
+      "title": "3:19 → 2:08\n→ *1:12*",
+      "say": "삼 분 십구 초, 이 분 팔 초, 그리고 일 분 십이 초.",
+      "seconds": 2.6,
+      "icon": "⚡",
+      "kicker": "세 경기 피니시 시간",
+      "big": "1R"
+    },
+    {
+      "title": "당신의 *픽은?*",
+      "say": "가장 인상적인 피니시는 누구였나요? 댓글로 남겨 주세요.",
+      "seconds": 2.6,
+      "icon": "💬",
+      "body": "장윤성 · 최세훈 · 김영우\n출처: 재경일보, MK스포츠, mmma.co.kr"
+    }
+  ]
+}
