@@ -1,0 +1,108 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "고석현이 부른\n*그 이름*",
+      "say": "UFC 삼 승을 채운 고석현이 이름 하나를 불렀습니다.",
+      "seconds": 2.6,
+      "icon": "📣",
+      "kicker": "웰터급 고석현"
+    },
+    {
+      "title": "고석현 vs 투르만",
+      "say": "십일월 팔 일 라스베이거스. 투르만에게 만장일치 판정승을 거뒀어요.",
+      "seconds": 2.6,
+      "kicker": "11월 8일 · UFC 웰터급",
+      "vs": {
+        "left": {
+          "name": "고석현",
+          "sub": "판정승",
+          "flag": "🇰🇷"
+        },
+        "right": {
+          "name": "투르만",
+          "sub": "브라질",
+          "flag": "🇧🇷"
+        }
+      }
+    },
+    {
+      "title": "세 심판 모두\n*30-27*",
+      "say": "세 심판 모두 삼십 대 이십칠. 유효타도 오십사 대 삼십육으로 앞섰습니다.",
+      "seconds": 2.8,
+      "kicker": "유효타 54-36",
+      "art": {
+        "type": "scale",
+        "label": "54 : 36"
+      }
+    },
+    {
+      "title": "첫 패배 뒤\n*바로 반등*",
+      "say": "칠월에 UFC 첫 패배를 당하고, 넉 달 만에 다시 이긴 거예요.",
+      "seconds": 2.8,
+      "kicker": "UFC 3승 1패",
+      "art": {
+        "type": "streak",
+        "items": [
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "label": "고석현 UFC 전적"
+      }
+    },
+    {
+      "title": "\"*닐 매그니*와\n싸워보고 싶다\"",
+      "say": "그리고 부른 이름이 닐 매그니. 예전부터 봐왔던 선수라고 했어요.",
+      "seconds": 2.8,
+      "icon": "🎯",
+      "kicker": "경기 뒤 인터뷰"
+    },
+    {
+      "title": "매그니의 상대는\n*돈첸코*",
+      "say": "그런데 매그니는 현지 시간 일월 이십삼 일, 돈첸코와 붙습니다.",
+      "seconds": 2.8,
+      "kicker": "1월 23일(현지) · 라스베이거스",
+      "vs": {
+        "left": {
+          "name": "매그니",
+          "sub": "미국",
+          "flag": "🇺🇸"
+        },
+        "right": {
+          "name": "돈첸코",
+          "sub": "우크라이나",
+          "flag": "🇺🇦"
+        }
+      }
+    },
+    {
+      "title": "매그니에겐\n*39번째* UFC 경기",
+      "say": "매그니에겐 서른아홉 번째 UFC 경기라는 보도예요.",
+      "seconds": 2.8,
+      "kicker": "Heavy 보도",
+      "art": {
+        "type": "counter",
+        "to": 39,
+        "unit": "번째",
+        "label": "매그니 UFC 경기"
+      }
+    },
+    {
+      "title": "고석현 다음 상대,\n*누구?*",
+      "say": "고석현의 다음 상대는 아직 확정 보도가 없어요. 누가 좋을까요?",
+      "seconds": 2.6,
+      "icon": "💬",
+      "body": "출처: 노컷뉴스, 재경일보, 뉴스플릭스,\n오마이스타, Yahoo Sports, Heavy"
+    }
+  ]
+}

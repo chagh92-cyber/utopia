@@ -1,0 +1,97 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "2연패 탈출,\n*시드니*에서?",
+      "say": "연패를 끊을 무대가 잡혔습니다. 좀비 주니어, 유주상.",
+      "seconds": 2.6,
+      "icon": "🥊",
+      "kicker": "좀비 주니어 유주상"
+    },
+    {
+      "title": "유주상 vs 라히키",
+      "say": "이월 칠 일, 호주 시드니. 상대는 모로코의 마르완 라히키예요.",
+      "seconds": 2.6,
+      "kicker": "2월 7일 · UFC 시드니 · 페더급",
+      "vs": {
+        "left": {
+          "name": "유주상",
+          "sub": "9승 2패",
+          "flag": "🇰🇷"
+        },
+        "right": {
+          "name": "라히키",
+          "sub": "9승 1패",
+          "flag": "🇲🇦"
+        }
+      }
+    },
+    {
+      "title": "UFC 데뷔전\n*28초 KO*",
+      "say": "유주상은 UFC 데뷔전을 이십팔 초 만에 KO로 끝냈습니다.",
+      "seconds": 2.8,
+      "kicker": "2025년 6월 · 사라기전",
+      "art": {
+        "type": "counter",
+        "to": 28,
+        "unit": "초",
+        "label": "데뷔전 KO"
+      }
+    },
+    {
+      "title": "그 뒤로\n*2연패*",
+      "say": "그런데 산토스에게 TKO, 애스웰 주니어에게 판정으로 두 번 연속 졌어요.",
+      "seconds": 2.8,
+      "kicker": "UFC 1승 2패",
+      "art": {
+        "type": "streak",
+        "items": [
+          "W",
+          "L",
+          "L",
+          "?"
+        ],
+        "label": "유주상 UFC 전적"
+      }
+    },
+    {
+      "title": "상대는 9승 중\n*8승이 KO*",
+      "say": "라히키는 구 승 가운데 팔 승이 KO인 타격가입니다.",
+      "seconds": 2.8,
+      "kicker": "마르완 라히키",
+      "art": {
+        "type": "fist",
+        "label": "8 KO"
+      }
+    },
+    {
+      "title": "라히키도\n*첫 패배* 직후",
+      "say": "라히키도 지난 구월, 맥밀런에게 판정으로 첫 패배를 당했어요.",
+      "seconds": 2.8,
+      "icon": "⚡",
+      "kicker": "둘 다 반등이 필요"
+    },
+    {
+      "title": "정찬성\n*\"자신 있다\"*",
+      "say": "정찬성 감독은 자신 있다고 말했다는 보도입니다.",
+      "seconds": 2.6,
+      "icon": "🎙️",
+      "kicker": "MK스포츠 · 12/29 보도"
+    },
+    {
+      "title": "당신의 *예상은?*",
+      "say": "유주상의 KO일까요, 판정일까요? 댓글로 남겨 주세요.",
+      "seconds": 2.6,
+      "icon": "💬",
+      "body": "출처: MK스포츠, 뉴스1, 머니투데이,\n마이데일리, 노컷뉴스"
+    }
+  ]
+}
