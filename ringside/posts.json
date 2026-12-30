@@ -849,5 +849,41 @@
     "topic": "ZFN 05 1라운드 피니시 3경기",
     "review": "held: 3:19·2:08·1:12 피니시 시간과 '웰터급' 출처 미확인. 언론 원문 확인 전 게시 안 함",
     "origin": "2026-12-29 정기 실행 원고"
+  },
+  "rs-yoo-ufc-sydney": {
+    "status": "scheduled(ig,x)/manual(yt: desktop)",
+    "topic": "유주상 2월 7일 시드니 라히키전, 2연패 탈출 도전",
+    "ai_label": true,
+    "duration_s": 37.8,
+    "review": "passed",
+    "style": "cinema+art",
+    "media_commit": "9220a08a9cb6b78f4e16e43774a93d719abd07f2",
+    "scheduled_at": {
+      "instagram": "2026-12-30T15:00+09:00",
+      "x": "2026-12-30T15:30+09:00",
+      "youtube": "데스크톱 업로드 대기, 희망 18:00 KST(Buffer 무료 요금제 YT 자동 게시 불가, 12/30 재시도도 거부)"
+    },
+    "buffer": {
+      "instagram": "6b348698131484acae512d1b",
+      "x": "6b3486a9131484acae51315b"
+    }
+  },
+  "rs-ko-magny": {
+    "status": "scheduled(ig,x)/manual(yt: desktop)",
+    "topic": "고석현 투르만전 승리 뒤 닐 매그니 지목, 매그니는 돈첸코전",
+    "ai_label": true,
+    "duration_s": 37.2,
+    "review": "held→수정 반영 후 passed",
+    "style": "cinema+art",
+    "media_commit": "9220a08a9cb6b78f4e16e43774a93d719abd07f2",
+    "scheduled_at": {
+      "instagram": "2026-12-30T19:00+09:00",
+      "x": "2026-12-30T19:30+09:00",
+      "youtube": "데스크톱 업로드 대기, 희망 21:00 KST(Buffer 무료 요금제 YT 자동 게시 불가, 12/30 재시도도 거부)"
+    },
+    "buffer": {
+      "instagram": "6b3486a9ee76f8b08e4b8295",
+      "x": "6b3486aa929979eff7986cf9"
+    }
   }
 }
