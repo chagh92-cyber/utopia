@@ -826,13 +826,23 @@
     "youtube_url": "https://youtube.com/shorts/EU3Qfi61o3Q"
   },
   "rs-park-ufc10": {
-    "status": "passed",
+    "status": "published(ig,x)/manual(yt: desktop)",
     "topic": "박준용 한국인 두 번째 UFC 10승과 다음 목표",
     "ai_label": true,
     "duration_s": 34.0,
     "review": "held→수정 반영 후 passed",
     "style": "cinema+art",
-    "origin": "2026-12-29 정기 실행 원고를 옮겨 렌더"
+    "origin": "2026-12-29 정기 실행 원고를 옮겨 렌더",
+    "buffer": {
+      "instagram": "6b34819aee76f8b08e498848",
+      "x": "6b3481a9131484acae4f95bf"
+    },
+    "scheduled_at": {
+      "instagram": "2026-12-30 12:59 KST shareNow",
+      "x": "2026-12-30 12:59 KST sent",
+      "youtube": "Buffer 무료 요금제 YT 자동 게시 불가 → 데스크톱 세션 요청(ringside/muse/2026-12-30.md)"
+    },
+    "media_commit": "28672f944764ce625ac87371c852d6431301d64d"
   },
   "rs-zfn05-41": {
     "status": "held",
