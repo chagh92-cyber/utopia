@@ -885,5 +885,59 @@
       "instagram": "6b3486a9ee76f8b08e4b8295",
       "x": "6b3486aa929979eff7986cf9"
     }
+  },
+  "rs-lim-rtf": {
+    "status": "published(ig,x)/manual(yt: desktop)",
+    "topic": "임동환 로드FC RTF 초대 챔피언, 정승호와 4년 만의 재대결",
+    "ai_label": true,
+    "duration_s": 38.0,
+    "review": "held→수정 반영 후 passed",
+    "style": "cinema+art",
+    "media_commit": "e3e5cd858255c59565f5d85945efce6a0b8ca23c",
+    "scheduled_at": {
+      "instagram": "2026-12-31T09:55+09:00 sent",
+      "x": "2026-12-31T09:54+09:00 sent",
+      "youtube": "데스크톱 업로드 대기, 희망 받는 즉시(업로드 세션 미연결로 요청 전달 실패, 파일은 사용자에게 전송. ringside/muse/2026-12-31.md)"
+    },
+    "buffer": {
+      "instagram": "6b35a7ad6fcef7f14c445983",
+      "x": "6b35a7be6fcef7f14c445fc3"
+    }
+  },
+  "rs-park-nabiev": {
+    "status": "scheduled(ig,x)/manual(yt: desktop)",
+    "topic": "박찬수 ZFN 페더급 첫 방어전 상대로 나비예프 지목",
+    "ai_label": true,
+    "duration_s": 38.2,
+    "review": "held→수정 반영 후 passed",
+    "style": "cinema+art",
+    "media_commit": "bb8166ed74c3e8a0c68d38e7338cfb69808549b6",
+    "scheduled_at": {
+      "instagram": "2026-12-31T12:00+09:00",
+      "x": "2026-12-31T12:30+09:00",
+      "youtube": "데스크톱 업로드 대기, 희망 15:00 KST(업로드 세션 미연결로 요청 전달 실패, 파일은 사용자에게 전송. ringside/muse/2026-12-31.md)"
+    },
+    "buffer": {
+      "instagram": "6b35aa60897ea29066cef78d",
+      "x": "6b35aa610ddb17bb3e2a89e6"
+    }
+  },
+  "rs-you-kimura": {
+    "status": "scheduled(ig,x)/manual(yt: desktop)",
+    "topic": "유수영 UFC 첫 피니시(코반첵전)와 토푸리아 지목 그 뒤",
+    "ai_label": true,
+    "duration_s": 36.9,
+    "review": "passed",
+    "style": "cinema+art",
+    "media_commit": "20b677cc4ae7a0d34ef0d50804a99d13afa3f42a",
+    "scheduled_at": {
+      "instagram": "2026-12-31T18:00+09:00",
+      "x": "2026-12-31T18:30+09:00",
+      "youtube": "데스크톱 업로드 대기, 희망 21:00 KST(업로드 세션 미연결로 요청 전달 실패, 파일은 사용자에게 전송. ringside/muse/2026-12-31.md)"
+    },
+    "buffer": {
+      "instagram": "6b35ac88bb0f54f22d9ac6b1",
+      "x": "6b35ac89897ea29066cfd938"
+    }
   }
 }
