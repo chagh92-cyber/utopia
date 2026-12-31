@@ -7,7 +7,7 @@
   "voice": true,
   "style": "cinema",
   "voiceName": "ko-KR-Chirp3-HD-Algenib",
-  "speakingRate": 1.15,
+  "speakingRate": 1.23,
   "scenes": [
     {
       "title": "UFC *첫 피니시*\n유짓수 유수영",
@@ -18,7 +18,7 @@
     },
     {
       "title": "유수영 vs 코반첵",
-      "say": "시월 십팔 일 캐나다 에드먼턴. 상대는 아홉 번 싸워 다 이긴 코반첵이었어요.",
+      "say": "시월 십팔 일 캐나다. 상대는 아홉 번 싸워 다 이긴 코반첵이었어요.",
       "seconds": 2.8,
       "kicker": "10월 18일 · UFC 밴텀급",
       "vs": {
