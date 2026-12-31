@@ -1,0 +1,108 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "UFC *첫 피니시*\n유짓수 유수영",
+      "say": "유짓수 유수영이 드디어 UFC 첫 피니시를 따냈습니다.",
+      "seconds": 2.6,
+      "icon": "🥋",
+      "kicker": "밴텀급 유수영"
+    },
+    {
+      "title": "유수영 vs 코반첵",
+      "say": "시월 십팔 일 캐나다 에드먼턴. 상대는 아홉 번 싸워 다 이긴 코반첵이었어요.",
+      "seconds": 2.8,
+      "kicker": "10월 18일 · UFC 밴텀급",
+      "vs": {
+        "left": {
+          "name": "유수영",
+          "sub": "서브미션 승",
+          "flag": "🇰🇷"
+        },
+        "right": {
+          "name": "코반첵",
+          "sub": "9전 전승이었다",
+          "flag": "🇨🇦"
+        }
+      }
+    },
+    {
+      "title": "테이크다운\n*6번*",
+      "say": "테이크다운만 여섯 번. 경기 시간 대부분을 그라운드에서 지배했습니다.",
+      "seconds": 2.8,
+      "kicker": "14분 19초 중 11분 49초 장악",
+      "art": {
+        "type": "counter",
+        "to": 6,
+        "unit": "번",
+        "label": "테이크다운"
+      }
+    },
+    {
+      "title": "3라운드 4분 19초\n*기무라*",
+      "say": "그리고 삼 라운드 사 분 십구 초, 기무라로 항복을 받아냈어요.",
+      "seconds": 2.8,
+      "kicker": "UFC 첫 피니시",
+      "art": {
+        "type": "fist",
+        "label": "3R 4:19"
+      }
+    },
+    {
+      "title": "첫 패배 뒤\n*바로 반등*",
+      "say": "삼월에 UFC 첫 패배를 당한 뒤, 다음 경기에서 바로 일어섰습니다.",
+      "seconds": 2.8,
+      "kicker": "UFC 3승 1패",
+      "art": {
+        "type": "streak",
+        "items": [
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "label": "유수영 UFC 전적"
+      }
+    },
+    {
+      "title": "부른 상대는\n*토푸리아의 형*",
+      "say": "경기 뒤 부른 이름은 알렉산드레 토푸리아. 일리아 토푸리아의 형입니다.",
+      "seconds": 2.8,
+      "icon": "🎯",
+      "kicker": "알렉산드레 토푸리아"
+    },
+    {
+      "title": "그런데 토푸리아가\n*졌다*",
+      "say": "그런데 토푸리아는 십일월 도하에서 산티아고 루나에게 판정으로 졌어요.",
+      "seconds": 2.8,
+      "kicker": "11월 21일(현지) · 스플릿 판정",
+      "vs": {
+        "left": {
+          "name": "루나",
+          "sub": "2-1 판정승",
+          "flag": "🇲🇽"
+        },
+        "right": {
+          "name": "토푸리아",
+          "sub": "판정패",
+          "flag": "🇬🇪"
+        }
+      }
+    },
+    {
+      "title": "그래도 토푸리아?\n*아니면 누구?*",
+      "say": "유수영의 다음 경기는 아직 확정 보도가 없어요. 누구와 붙으면 좋을까요?",
+      "seconds": 2.6,
+      "icon": "💬",
+      "body": "출처: 헤럴드경제, 일간스포츠, 마이데일리,\n톱스타뉴스, Cageside Press, MiddleEasy"
+    }
+  ]
+}

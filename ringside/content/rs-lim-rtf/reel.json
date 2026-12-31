@@ -1,0 +1,90 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "4년 만의 *재대결*\n이번엔 벨트",
+      "say": "사 년 만에 다시 만난 두 사람. 이번엔 벨트가 걸렸습니다.",
+      "seconds": 2.6,
+      "icon": "🔥",
+      "kicker": "로드FC RTF 초대 타이틀전"
+    },
+    {
+      "title": "임동환 vs 정승호",
+      "say": "강철 뭉치 임동환과 정승호. 십이월 이십육 일 서울에서 만났어요.",
+      "seconds": 2.8,
+      "kicker": "12월 26일 · 무제한급",
+      "vs": {
+        "left": {
+          "name": "임동환",
+          "sub": "31세",
+          "flag": "🇰🇷"
+        },
+        "right": {
+          "name": "정승호",
+          "sub": "25세",
+          "flag": "🇰🇷"
+        }
+      }
+    },
+    {
+      "title": "4년 전엔\n*임동환 판정승*",
+      "say": "이천이십이 년 첫 대결은 임동환의 판정승. 정승호는 설욕을 벼렸습니다.",
+      "seconds": 2.8,
+      "kicker": "2022년 ARC 008",
+      "art": {
+        "type": "duo",
+        "left": "임동환",
+        "right": "정승호"
+      }
+    },
+    {
+      "title": "챔피언은 자신\n*300% 확신*",
+      "say": "임동환은 삼백 퍼센트 자신이 챔피언이 된다고 했어요.",
+      "seconds": 2.8,
+      "kicker": "경기 전 임동환",
+      "icon": "🗣️"
+    },
+    {
+      "title": "2라운드 2분 24초\n*TKO*",
+      "say": "결과는 이 라운드 이 분 이십사 초. 펀치에 의한 TKO였습니다.",
+      "seconds": 2.8,
+      "kicker": "임동환 승",
+      "art": {
+        "type": "fist",
+        "label": "2R 2:24"
+      }
+    },
+    {
+      "title": "RTF\n*초대 챔피언*",
+      "say": "임동환이 RTF 초대 챔피언에 올랐어요.",
+      "seconds": 2.8,
+      "kicker": "레디 투 파이트 챔피언십",
+      "art": {
+        "type": "belt",
+        "label": "CHAMP"
+      }
+    },
+    {
+      "title": "벨트를 둘러주고\n싶었던 *팀 동료*",
+      "say": "원래 결승 상대는 같은 팀 진성훈. 맞대결을 원치 않아 빠졌고, 임동환은 그에게 고마움을 전했습니다.",
+      "seconds": 2.8,
+      "kicker": "같은 팀 진성훈",
+      "icon": "🤝"
+    },
+    {
+      "title": "다음 상대,\n*누가 좋을까?*",
+      "say": "챔피언 임동환의 다음 상대, 누가 좋을까요? 댓글로 남겨 주세요.",
+      "seconds": 2.6,
+      "icon": "💬",
+      "body": "출처: 스포츠동아, 스포츠경향,\n뉴스엔, 스포츠월드"
+    }
+  ]
+}

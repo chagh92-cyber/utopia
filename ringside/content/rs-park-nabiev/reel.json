@@ -1,0 +1,91 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "챔피언이\n*직접 불렀다*",
+      "say": "ZFN 첫 챔피언이 되자마자, 첫 방어전 상대를 직접 불렀습니다.",
+      "seconds": 2.6,
+      "icon": "📣",
+      "kicker": "ZFN 페더급 박찬수"
+    },
+    {
+      "title": "ZFN 초대\n*페더급 챔피언*",
+      "say": "박찬수는 십이월 십구 일 엑손을 꺾고 초대 페더급 챔피언이 됐어요.",
+      "seconds": 2.8,
+      "kicker": "12월 19일 · 인천",
+      "art": {
+        "type": "belt",
+        "label": "CHAMP"
+      }
+    },
+    {
+      "title": "부른 이름은\n*나비예프*",
+      "say": "그가 부른 이름은 나비 나비예프. 러시아 선수입니다.",
+      "seconds": 2.8,
+      "kicker": "첫 방어전 상대로 지목",
+      "icon": "🎯"
+    },
+    {
+      "title": "나비예프\n*7전 전승*",
+      "say": "프로 칠 전 전승. 아직 진 적이 없다는 보도예요.",
+      "seconds": 2.8,
+      "kicker": "제민일보 보도",
+      "art": {
+        "type": "counter",
+        "to": 7,
+        "unit": "전 전승",
+        "label": "나비예프 프로 전적"
+      }
+    },
+    {
+      "title": "같은 날\n*기요틴 초크*",
+      "say": "같은 날 로드 투 UFC 준우승자 하라구치 신을 삼 라운드 기요틴 초크로 잡았습니다.",
+      "seconds": 2.8,
+      "kicker": "하라구치 신전 · 3라운드",
+      "art": {
+        "type": "fist",
+        "label": "3R 서브미션"
+      }
+    },
+    {
+      "title": "진정한 왕좌의 주인은\n*자신*이라고 맞받아",
+      "say": "나비예프도 물러서지 않았어요. 진정한 왕좌의 주인은 자신이라고 맞받았습니다.",
+      "seconds": 2.8,
+      "kicker": "나비예프의 답(재경일보)",
+      "icon": "👑"
+    },
+    {
+      "title": "박찬수 vs 나비예프",
+      "say": "챔피언 박찬수, 그리고 무패의 나비예프. 아직 확정된 경기는 아닙니다.",
+      "seconds": 2.8,
+      "kicker": "성사 여부는 미정",
+      "vs": {
+        "left": {
+          "name": "박찬수",
+          "sub": "11승 3패 1무",
+          "flag": "🇰🇷"
+        },
+        "right": {
+          "name": "나비예프",
+          "sub": "7전 전승",
+          "flag": "🇷🇺"
+        }
+      }
+    },
+    {
+      "title": "붙는다면\n*누가 이길까?*",
+      "say": "두 선수가 붙는다면 누가 이길까요? 댓글로 남겨 주세요.",
+      "seconds": 2.6,
+      "icon": "💬",
+      "body": "출처: 제민일보, 재경일보,\nMK스포츠, mmma.co.kr"
+    }
+  ]
+}
