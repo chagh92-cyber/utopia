@@ -905,7 +905,7 @@
     }
   },
   "rs-park-nabiev": {
-    "status": "scheduled(ig,x)/manual(yt: desktop)",
+    "status": "published(ig,x)/manual(yt: desktop)",
     "topic": "박찬수 ZFN 페더급 첫 방어전 상대로 나비예프 지목",
     "ai_label": true,
     "duration_s": 38.2,
@@ -923,7 +923,7 @@
     }
   },
   "rs-you-kimura": {
-    "status": "scheduled(ig,x)/manual(yt: desktop)",
+    "status": "published(ig,x)/manual(yt: desktop)",
     "topic": "유수영 UFC 첫 피니시(코반첵전)와 토푸리아 지목 그 뒤",
     "ai_label": true,
     "duration_s": 36.9,
@@ -938,6 +938,60 @@
     "buffer": {
       "instagram": "6b35ac88bb0f54f22d9ac6b1",
       "x": "6b35ac89897ea29066cfd938"
+    }
+  },
+  "rs-ufc-nagoya": {
+    "status": "published(ig,x)/manual(yt: desktop)",
+    "topic": "UFC 10년 만의 일본(나고야) 대회와 로드 투 UFC 새 방식",
+    "ai_label": true,
+    "duration_s": 32.6,
+    "review": "passed",
+    "style": "cinema+art",
+    "media_commit": "1685c6d22a0721c86290841b753dd0b1e592cdf2",
+    "scheduled_at": {
+      "instagram": "2027-01-01T09:43+09:00 sent",
+      "x": "2027-01-01T09:42+09:00 sent",
+      "youtube": "데스크톱 업로드 대기, 희망 받는 즉시(업로드 세션 미연결로 요청 전달 실패, 파일은 사용자에게 전송. ringside/muse/2027-01-01.md)"
+    },
+    "buffer": {
+      "instagram": "6b36f6735871fb99d527acf3",
+      "x": "6b36f683bb0f54f22d29f20c"
+    }
+  },
+  "rs-jang-tko": {
+    "status": "scheduled(ig,x)/manual(yt: desktop)",
+    "topic": "장윤성, ZFN 05 기노시타전 1R 3:19 TKO",
+    "ai_label": true,
+    "duration_s": 31.7,
+    "review": "held→수정 반영 후 passed",
+    "style": "cinema+art",
+    "media_commit": "347983840e725ff471626a4ed0c1a695807a224f",
+    "scheduled_at": {
+      "instagram": "2027-01-01T12:00+09:00",
+      "x": "2027-01-01T12:30+09:00",
+      "youtube": "데스크톱 업로드 대기, 희망 15:00 KST(업로드 세션 미연결로 요청 전달 실패, 파일은 사용자에게 전송. ringside/muse/2027-01-01.md)"
+    },
+    "buffer": {
+      "instagram": "6b36f9fb57624d7ef77c0cee",
+      "x": "6b36f9fbbb0f54f22d2b4dd6"
+    }
+  },
+  "rs-park-allen": {
+    "status": "scheduled(ig,x)/manual(yt: desktop)",
+    "topic": "박준용이 그래플링 상대로 꼽은 앨런·에르난데스",
+    "ai_label": true,
+    "duration_s": 35.6,
+    "review": "held→수정 반영 후 passed",
+    "style": "cinema+art",
+    "media_commit": "347983840e725ff471626a4ed0c1a695807a224f",
+    "scheduled_at": {
+      "instagram": "2027-01-01T18:00+09:00",
+      "x": "2027-01-01T18:30+09:00",
+      "youtube": "데스크톱 업로드 대기, 희망 21:00 KST(업로드 세션 미연결로 요청 전달 실패, 파일은 사용자에게 전송. ringside/muse/2027-01-01.md)"
+    },
+    "buffer": {
+      "instagram": "6b36f9fc57624d7ef77c0cf0",
+      "x": "6b36f9fde2ea5b483696cde1"
     }
   }
 }
