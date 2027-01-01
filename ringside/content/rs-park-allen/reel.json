@@ -1,0 +1,84 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "박준용이 고른\n*두 이름*",
+      "say": "박준용이 그래플링으로 겨뤄 보고 싶은 두 사람을 꼽았습니다.",
+      "seconds": 2.7,
+      "kicker": "아이언 터틀 박준용",
+      "icon": "🎯"
+    },
+    {
+      "title": "첫 번째는\n*브렌던 앨런*",
+      "say": "첫 번째는 미들급 사 위, 브렌던 앨런.",
+      "seconds": 2.7,
+      "kicker": "UFC 미들급 4위",
+      "art": {
+        "type": "counter",
+        "to": 4,
+        "unit": "위",
+        "label": "UFC 미들급"
+      }
+    },
+    {
+      "title": "두 번째는\n*에르난데스*",
+      "say": "두 번째는 팔 위, 앤서니 에르난데스입니다.",
+      "seconds": 2.7,
+      "kicker": "UFC 미들급 8위",
+      "art": {
+        "type": "counter",
+        "to": 8,
+        "unit": "위",
+        "label": "UFC 미들급"
+      }
+    },
+    {
+      "title": "박준용 vs 에르난데스",
+      "say": "에르난데스는 이천십구 년, 박준용의 UFC 데뷔전 상대예요. 그때는 이 라운드 아나콘다 초크로 졌습니다.",
+      "seconds": 2.7,
+      "kicker": "2019년 UFC 데뷔전",
+      "vs": {
+        "left": {
+          "name": "박준용",
+          "sub": "UFC 데뷔전",
+          "flag": "🇰🇷"
+        },
+        "right": {
+          "name": "에르난데스",
+          "sub": "2R 초크 승",
+          "flag": "🇺🇸"
+        }
+      }
+    },
+    {
+      "title": "그래플링 우위 시간\n*누적 3위*",
+      "say": "박준용의 그래플링 우위 시간은 UFC 미들급 누적 삼 위라는 보도예요.",
+      "seconds": 2.7,
+      "kicker": "UFC 미들급 기록",
+      "icon": "🐢"
+    },
+    {
+      "title": "박준용과의 대결은\n*아직 미정*",
+      "say": "사 위 앨런, 팔 위 에르난데스. 박준용과의 대결은 둘 다 아직 확정되지 않았습니다.",
+      "seconds": 2.7,
+      "kicker": "1월 1일 기준",
+      "icon": "⏳"
+    },
+    {
+      "title": "박준용의 상대,\n*누가 좋을까?*",
+      "say": "둘 중 누구와 붙으면 좋을까요? 댓글로 남겨 주세요.",
+      "seconds": 2.7,
+      "kicker": "여러분의 선택",
+      "icon": "💬",
+      "body": "출처: MK스포츠, Cageside Press,\nSherdog"
+    }
+  ]
+}

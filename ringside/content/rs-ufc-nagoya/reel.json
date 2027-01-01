@@ -1,0 +1,88 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "UFC가\n*일본에 돌아온다*",
+      "say": "UFC가 십 년 만에 일본으로 돌아옵니다.",
+      "seconds": 2.7,
+      "kicker": "UFC 일본 대회",
+      "icon": "🗾"
+    },
+    {
+      "title": "*10년* 만의\n일본 대회",
+      "say": "마지막 일본 대회는 이천십칠 년 구월, 사이타마였어요.",
+      "seconds": 2.7,
+      "kicker": "직전 대회는 2017년 9월",
+      "art": {
+        "type": "counter",
+        "to": 10,
+        "unit": "년 만",
+        "label": "UFC 일본 대회"
+      }
+    },
+    {
+      "title": "3월 *27일*과\n*28일* 이틀",
+      "say": "삼월 이십칠 일은 로드 투 UFC, 이십팔 일은 UFC 파이트 나이트입니다.",
+      "seconds": 2.7,
+      "kicker": "나고야 IG 아레나",
+      "art": {
+        "type": "stages",
+        "items": [
+          "RTU",
+          "UFC"
+        ]
+      }
+    },
+    {
+      "title": "토너먼트 vs 한 경기",
+      "say": "달라진 건 로드 투 UFC예요. 토너먼트가 사라지고, 한 경기로 평가받습니다.",
+      "seconds": 2.7,
+      "kicker": "로드 투 UFC가 바뀐다",
+      "vs": {
+        "left": {
+          "name": "토너먼트",
+          "sub": "지난 시즌까지",
+          "flag": "🏆"
+        },
+        "right": {
+          "name": "한 경기",
+          "sub": "2027년부터",
+          "flag": "🥊"
+        }
+      }
+    },
+    {
+      "title": "눈에 들면\n*바로 계약* 기회",
+      "say": "인상을 남기면 대회 직후 계약할 수 있어요. 다만 이긴다고 보장되는 건 아닙니다.",
+      "seconds": 2.7,
+      "kicker": "이겨도 보장은 아니다",
+      "icon": "📝"
+    },
+    {
+      "title": "한국 선수 출전은\n*아직 미정*",
+      "say": "대진은 아직 나오지 않았어요. 한국 선수 출전도 미정입니다.",
+      "seconds": 2.7,
+      "kicker": "1월 1일 기준",
+      "art": {
+        "type": "fighter",
+        "label": "출전 선수 미정"
+      }
+    },
+    {
+      "title": "나고야에서\n*누굴 보고 싶나?*",
+      "say": "나고야에서 보고 싶은 한국 선수, 댓글로 남겨 주세요.",
+      "seconds": 2.7,
+      "kicker": "여러분의 선택",
+      "icon": "💬",
+      "body": "출처: UFC.com, 이데일리,\nCageside Press, Sherdog"
+    }
+  ]
+}

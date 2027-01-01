@@ -1,0 +1,90 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "*1라운드*에\n끝냈다",
+      "say": "정찬성의 제자가 UFC 출신을 일 라운드에 끝냈습니다.",
+      "seconds": 2.7,
+      "kicker": "ZFN 05 웰터급",
+      "icon": "⚡"
+    },
+    {
+      "title": "장윤성 vs 기노시타",
+      "say": "장윤성과 일본의 기노시타 유사쿠. UFC 출신 일본 선수와는 세 번째 대결이었어요.",
+      "seconds": 2.7,
+      "kicker": "12월 19일 · 인천",
+      "vs": {
+        "left": {
+          "name": "장윤성",
+          "sub": "코리안좀비MMA",
+          "flag": "🇰🇷"
+        },
+        "right": {
+          "name": "기노시타",
+          "sub": "UFC 출신",
+          "flag": "🇯🇵"
+        }
+      }
+    },
+    {
+      "title": "1라운드\n*3분 19초*",
+      "say": "결과는 일 라운드 삼 분 십구 초, 파운딩에 의한 TKO.",
+      "seconds": 2.7,
+      "kicker": "파운딩 TKO",
+      "art": {
+        "type": "fist",
+        "label": "1R 3:19"
+      }
+    },
+    {
+      "title": "UFC 출신 일본 선수\n*세 번째 승리*",
+      "say": "사토 다카시, 아베 다이치에 이어 UFC 출신 일본 선수에게 거둔 세 번째 승리입니다.",
+      "seconds": 2.7,
+      "kicker": "사토 · 아베 · 기노시타",
+      "art": {
+        "type": "streak",
+        "items": [
+          "W",
+          "W",
+          "W"
+        ],
+        "label": "UFC 출신 일본 선수 상대"
+      }
+    },
+    {
+      "title": "보너스\n*1,000만 원*",
+      "say": "대회 보너스 천만 원도 받았어요. 함서희도 함께 받았습니다.",
+      "seconds": 2.7,
+      "kicker": "함서희와 나란히 수상",
+      "art": {
+        "type": "counter",
+        "to": 1000,
+        "unit": "만 원",
+        "label": "대회 보너스"
+      }
+    },
+    {
+      "title": "다음 경기는\n*아직 미정*",
+      "say": "다음 경기는 아직 확정 보도가 없습니다.",
+      "seconds": 2.7,
+      "kicker": "1월 1일 기준",
+      "icon": "⏳"
+    },
+    {
+      "title": "다음 상대,\n*누가 좋을까?*",
+      "say": "장윤성의 다음 상대, 누가 좋을까요? 댓글로 남겨 주세요.",
+      "seconds": 2.7,
+      "kicker": "여러분의 선택",
+      "icon": "💬",
+      "body": "출처: 재경일보, 제민일보,\nMK스포츠, mmma.co.kr"
+    }
+  ]
+}
