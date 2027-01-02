@@ -993,5 +993,59 @@
       "instagram": "6b36f9fc57624d7ef77c0cf0",
       "x": "6b36f9fde2ea5b483696cde1"
     }
+  },
+  "rs-kang-3win": {
+    "status": "published(ig,x)/manual(yt: desktop)",
+    "topic": "강지원, ZFN 05 이승준전 판정승으로 ZFN 3연승",
+    "ai_label": true,
+    "duration_s": 35.8,
+    "review": "held→수정 반영 후 passed",
+    "style": "cinema+art",
+    "media_commit": "c34986150a371dfc6b5599701d93aee1de26cd3a",
+    "scheduled_at": {
+      "instagram": "2027-01-02T09:50+09:00 sent",
+      "x": "2027-01-02T09:49+09:00 sent",
+      "youtube": "데스크톱 업로드 대기, 희망 받는 즉시(업로드 세션 미연결로 요청 전달 실패, 파일은 사용자에게 전송. ringside/muse/2027-01-02.md)"
+    },
+    "buffer": {
+      "instagram": "6b3849955491fab35070d8c6",
+      "x": "6b3849ad5491fab35070e3e9"
+    }
+  },
+  "rs-kim-suda": {
+    "status": "scheduled(ig,x)/manual(yt: desktop)",
+    "topic": "김소율, DEEP JEWELS 55 스다 모에리전 판정 3-0 승",
+    "ai_label": true,
+    "duration_s": 38.2,
+    "review": "held→수정 반영 후 passed",
+    "style": "cinema+art",
+    "media_commit": "c34986150a371dfc6b5599701d93aee1de26cd3a",
+    "scheduled_at": {
+      "instagram": "2027-01-02T12:00+09:00",
+      "x": "2027-01-02T12:30+09:00",
+      "youtube": "데스크톱 업로드 대기, 희망 15:00 KST(업로드 세션 미연결로 요청 전달 실패, 파일은 사용자에게 전송. ringside/muse/2027-01-02.md)"
+    },
+    "buffer": {
+      "instagram": "6b3849b385d68a419c812097",
+      "x": "6b3849b34ded4d9c913ea902"
+    }
+  },
+  "rs-choi-nagoya": {
+    "status": "scheduled(ig,x)/manual(yt: desktop)",
+    "topic": "최두호의 일본 전적 9승 1패와 UFC 나고야 대회 태그",
+    "ai_label": true,
+    "duration_s": 36.2,
+    "review": "held→수정 반영 후 passed",
+    "style": "cinema+art",
+    "media_commit": "e741f3d60bd4c79277bdd043596e26d836027363",
+    "scheduled_at": {
+      "instagram": "2027-01-02T18:00+09:00",
+      "x": "2027-01-02T18:30+09:00",
+      "youtube": "데스크톱 업로드 대기, 희망 21:00 KST(업로드 세션 미연결로 요청 전달 실패, 파일은 사용자에게 전송. ringside/muse/2027-01-02.md)"
+    },
+    "buffer": {
+      "instagram": "6b384b314ded4d9c913f4730",
+      "x": "6b384b3285d68a419c81b3fa"
+    }
   }
 }
