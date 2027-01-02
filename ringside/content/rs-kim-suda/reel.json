@@ -1,0 +1,85 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "UFC 데뷔가\n*무산된 선수*",
+      "say": "UFC 데뷔가 무산됐던 김소율, 일본에서 완승을 거뒀습니다.",
+      "seconds": 2.7,
+      "kicker": "김소율",
+      "icon": "🥊"
+    },
+    {
+      "title": "2023년 UFC 영입\n그런데 *데뷔 무산*",
+      "say": "이천이십삼 년 UFC에 영입됐지만, 원챔피언십이 계약이 남아 있다고 주장하면서 데뷔는 무산됐어요.",
+      "seconds": 2.7,
+      "kicker": "2025년 3월 로스터 제외",
+      "icon": "📄"
+    },
+    {
+      "title": "김소율 vs 스다 모에리",
+      "say": "작년 십일월 도쿄에서 만난 상대는 스다 모에리. 파이트 매트릭스 세계 삼 위까지 올랐던 선수입니다.",
+      "seconds": 2.7,
+      "kicker": "11월 23일 · 도쿄 DEEP JEWELS 55",
+      "vs": {
+        "left": {
+          "name": "김소율",
+          "sub": "MOB 트레이닝센터",
+          "flag": "🇰🇷"
+        },
+        "right": {
+          "name": "스다 모에리",
+          "sub": "파이트 매트릭스 전 3위",
+          "flag": "🇯🇵"
+        }
+      }
+    },
+    {
+      "title": "세 심판 모두\n*30-27*",
+      "say": "결과는 판정 삼 대 영. 세 심판 모두 세 라운드를 전부 김소율에게 줬습니다.",
+      "seconds": 2.7,
+      "kicker": "판정 3-0 승",
+      "art": {
+        "type": "streak",
+        "items": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "label": "세 라운드 모두 김소율"
+      }
+    },
+    {
+      "title": "3라운드 태클도\n*막아냈다*",
+      "say": "삼 라운드에 스다가 세 번 태클을 시도했지만, 이것도 막아냈어요.",
+      "seconds": 2.7,
+      "kicker": "49kg 이하 · 5분 3라운드",
+      "art": {
+        "type": "fighter",
+        "label": "태클 방어"
+      }
+    },
+    {
+      "title": "복귀 후\n*2승 1패*",
+      "say": "이천이십오 년 복귀 후 이승 일패. 다음 경기는 아직 확정 보도가 없습니다.",
+      "seconds": 2.7,
+      "kicker": "1월 2일 기준 · 다음 경기 미정",
+      "icon": "📈"
+    },
+    {
+      "title": "UFC에서\n*볼 날이 올까?*",
+      "say": "김소율, UFC 무대에서 볼 날이 올까요? 댓글로 남겨 주세요.",
+      "seconds": 2.7,
+      "kicker": "여러분의 생각은",
+      "icon": "💬",
+      "body": "출처: MK스포츠, eFight,\n도쿄스포츠, MMAPLANET"
+    }
+  ]
+}

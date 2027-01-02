@@ -1,0 +1,82 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "최두호가\n*태그한 두 계정*",
+      "say": "최두호가 UFC 본사와 UFC 저팬을 태그했습니다.",
+      "seconds": 2.7,
+      "kicker": "코리안 슈퍼보이",
+      "icon": "📲"
+    },
+    {
+      "title": "3월 28일\n*나고야*",
+      "say": "삼월 이십팔 일 나고야에서 열리는 UFC 대회 발표 이미지였어요.",
+      "seconds": 2.7,
+      "kicker": "UFC 대회 일정 · 최두호 출전은 미정",
+      "icon": "🗾"
+    },
+    {
+      "title": "일본에서만\n*9승 1패*",
+      "say": "최두호에게 일본은 특별합니다. 이천십 년부터 이천십삼 년까지 종합격투기 구승 일패.",
+      "seconds": 2.7,
+      "kicker": "2010~2013년 일본 종합격투기",
+      "art": {
+        "type": "counter",
+        "to": 9,
+        "unit": "승 1패",
+        "label": "일본 종합격투기 전적"
+      }
+    },
+    {
+      "title": "그중 *7번*이 KO",
+      "say": "구승 가운데 일곱 번이 KO였어요.",
+      "seconds": 2.7,
+      "kicker": "일본 종합격투기 경기 기준",
+      "art": {
+        "type": "fist",
+        "label": "7 KO"
+      }
+    },
+    {
+      "title": "최두호 vs 핏불",
+      "say": "다만 지난 구월 UFC 삼삼일에서는 핏불에게 일 라운드 TKO로 졌습니다.",
+      "seconds": 2.7,
+      "kicker": "2026년 9월 UFC 331",
+      "vs": {
+        "left": {
+          "name": "최두호",
+          "sub": "3연승 마감",
+          "flag": "🇰🇷"
+        },
+        "right": {
+          "name": "핏불",
+          "sub": "1R TKO 승",
+          "flag": "🇧🇷"
+        }
+      }
+    },
+    {
+      "title": "나고야 출전은\n*아직 미정*",
+      "say": "나고야 출전은 아직 확정되지 않았어요. 일본 중계사의 자국 선수 중심 기조가 변수라는 분석도 있습니다.",
+      "seconds": 2.7,
+      "kicker": "1월 2일 기준",
+      "icon": "⏳"
+    },
+    {
+      "title": "나고야에서\n*보고 싶나요?*",
+      "say": "최두호의 복귀전, 나고야에서 보고 싶으신가요? 댓글로 남겨 주세요.",
+      "seconds": 2.7,
+      "kicker": "여러분의 생각은",
+      "icon": "💬",
+      "body": "출처: MK스포츠, 마이데일리,\n네이트 스포츠, UFC.com"
+    }
+  ]
+}

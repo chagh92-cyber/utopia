@@ -1,0 +1,88 @@
+{
+  "brand": "@ringside.note",
+  "theme": "dark",
+  "accent": "#f5b700",
+  "bg": "#0d1117",
+  "accent2": "#c0392b",
+  "voice": true,
+  "style": "cinema",
+  "voiceName": "ko-KR-Chirp3-HD-Algenib",
+  "speakingRate": 1.15,
+  "scenes": [
+    {
+      "title": "헤비급 강지원\n*ZFN 3연승*",
+      "say": "헤비급 강지원이 ZFN 삼연승을 달성했습니다.",
+      "seconds": 2.7,
+      "kicker": "ZFN 05 결과",
+      "icon": "🔥"
+    },
+    {
+      "title": "강지원 vs 이승준",
+      "say": "상대는 이승준. 십이월 십구 일, 인천에서 열린 ZFN 공오 헤비급 경기였어요.",
+      "seconds": 2.7,
+      "kicker": "12월 19일 · 인천",
+      "vs": {
+        "left": {
+          "name": "강지원",
+          "sub": "원챔피언십 출신",
+          "flag": ""
+        },
+        "right": {
+          "name": "이승준",
+          "sub": "헤비급",
+          "flag": ""
+        }
+      }
+    },
+    {
+      "title": "계체부터\n*6kg 차이*",
+      "say": "계체에서는 이승준이 육 킬로그램 더 무거웠습니다.",
+      "seconds": 2.7,
+      "kicker": "111.85kg vs 117.85kg",
+      "art": {
+        "type": "scale",
+        "label": "6kg"
+      }
+    },
+    {
+      "title": "1라운드\n*급소 가격 경고*",
+      "say": "강지원은 일 라운드에 급소 가격으로 경고를 받았어요.",
+      "seconds": 2.7,
+      "kicker": "경고를 받은 쪽은 강지원",
+      "icon": "⚠️"
+    },
+    {
+      "title": "결과는\n*만장일치 판정승*",
+      "say": "하지만 결과는 심판 전원일치 판정승. 세 심판 모두 강지원이었습니다.",
+      "seconds": 2.7,
+      "kicker": "30-28 · 30-27 · 30-28",
+      "art": {
+        "type": "fighter",
+        "label": "3-0"
+      }
+    },
+    {
+      "title": "8월엔 TKO\n12월엔 *판정*",
+      "say": "팔월 이나다 마사시전 일 라운드 TKO에 이어, ZFN에서 세 번 연속 이겼습니다.",
+      "seconds": 2.7,
+      "kicker": "ZFN에서만 3연승",
+      "art": {
+        "type": "streak",
+        "items": [
+          "W",
+          "W",
+          "W"
+        ],
+        "label": "ZFN 대회 기준"
+      }
+    },
+    {
+      "title": "다음 상대,\n*누가 좋을까?*",
+      "say": "다음 경기는 아직 미정이에요. 누구와 붙으면 좋을까요? 댓글로 남겨 주세요.",
+      "seconds": 2.7,
+      "kicker": "1월 2일 기준 · 다음 경기 미정",
+      "icon": "💬",
+      "body": "출처: 재경일보, 제민일보,\nMK스포츠, 랭크파이브, 무진"
+    }
+  ]
+}
